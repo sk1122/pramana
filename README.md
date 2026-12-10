@@ -275,3 +275,10 @@ checked only for definitions, such as CrPC s.2(u) -> BNSS s.2(1)(v)). India Code
 official copies and may lag behind amendments, so a dead citation should be confirmed against the latest amending
 Acts. Citations of the 1898 Code are counted but not mapped. A chain reader only takes designators directly before
 the code's name, so a citation worded another way ("the said Code, section 309") is missed.
+
+## Licence
+
+Our own work here (the Lean kernel and proofs, the tools, the hand-made readings in `data/`, and the site) is
+dedicated to the public domain under [CC0 1.0](LICENSE). The texts of the law that the model is generated from are
+official texts of the Government of India, which section 52(1)(q) of the Copyright Act, 1957 allows anyone to
+reproduce; the central Acts come through [lexifina/india-law](https://github.com/lexifina/india-law), also CC0.
