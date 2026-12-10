@@ -1,0 +1,11 @@
+import IndiaLaw.CorpusKernel
+import IndiaLaw.Corpus.A.ProhibitionOfElectronicCigarettesProductionManufactureImportExportTransportSaleDistributionStorageAndAdvertisementAct2019
+
+namespace IndiaLaw.Corpus.R.ProhibitionOfElectronicCigarettesProductionManufactureImportExportTransportSaleDistributionStorageAndAdvertisementAct2019
+open IndiaLaw.Corpus
+
+/-- The Acts this Act's references point into. -/
+def ix : Index := [IndiaLaw.Corpus.A.ProhibitionOfElectronicCigarettesProductionManufactureImportExportTransportSaleDistributionStorageAndAdvertisementAct2019.index]
+
+
+end IndiaLaw.Corpus.R.ProhibitionOfElectronicCigarettesProductionManufactureImportExportTransportSaleDistributionStorageAndAdvertisementAct2019

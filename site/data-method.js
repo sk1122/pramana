@@ -1,0 +1,1 @@
+const D={"as_on":"2026-09-10","acts":842,"today":"2026-12-10","theorems":19579,"rules_total":154900,"refs_ok":57408,"stale":{"n":1470},"old_total":1735,"mutants":4940,"survivors":0,"quotes":724,"replay":{"proved":396,"changed":181,"in_force":471,"sx":325,"s56":10,"s8":1,"sx_in_force":336,"s7":190,"s7_in_force":209,"stops":51,"differ":16,"noscan":4,"fn":84,"fn_ins":71}};

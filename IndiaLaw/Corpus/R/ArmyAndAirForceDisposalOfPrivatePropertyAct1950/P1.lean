@@ -1,0 +1,62 @@
+import IndiaLaw.Corpus.R.ArmyAndAirForceDisposalOfPrivatePropertyAct1950
+
+namespace IndiaLaw.Corpus.R.ArmyAndAirForceDisposalOfPrivatePropertyAct1950
+open IndiaLaw.Corpus
+
+def ok1 : List Ref := [
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "2", "(1)"⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "4", ""⟩, "section 4"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "3", "(3)"⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "3", "(2)"⟩, "sub-section (2)"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "3", "(4)"⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "3", "(1)"⟩, "sub-sections (1) and (2)"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "3", "(4)"⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "3", "(2)"⟩, "sub-sections (1) and (2)"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "3", "(5)"⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "3", "(4)"⟩, "sub-section (4)"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "3", "(5)"⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "10", ""⟩, "section 10"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "3", "(6)"⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "3", "(1)"⟩, "sub-sections (1), (2) and (5)"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "3", "(6)"⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "3", "(2)"⟩, "sub-sections (1), (2) and (5)"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "3", "(6)"⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "3", "(5)"⟩, "sub-sections (1), (2) and (5)"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "3", "(7)"⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "3", "(6)"⟩, "sub-section (6)"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "3", "(7)(a)"⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "4", ""⟩, "section 4"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "4", ""⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "3", ""⟩, "section 3"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "4", "(i)"⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "3", ""⟩, "section 3"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "4", "(ii)"⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "3", "(6)"⟩, "sub-section (6) of section 3"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "6", ""⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "3", ""⟩, "section 3 or section 4"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "6", ""⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "4", ""⟩, "section 3 or section 4"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "7", "(1)"⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "3", ""⟩, "section 3 or section 4"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "7", "(1)"⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "4", ""⟩, "section 3 or section 4"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "8", ""⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "3", "(7)"⟩, "sub-section (7) of section 3"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "8", ""⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "4", "(ii)"⟩, "clause (ii) of section 4"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "8", ""⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "7", "(4)"⟩, "sub-section (4) of section 7"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "8", "(b)"⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "10", ""⟩, "section 10"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "9", ""⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "3", "(7)"⟩, "sub-section (7) of section 3"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "9", ""⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "4", "(ii)"⟩, "clause (ii) of section 4"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "9", ""⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "8", ""⟩, "section 8"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "10", ""⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "3", ""⟩, "section 3 or section 4 or section 8"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "10", ""⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "4", ""⟩, "section 3 or section 4 or section 8"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "10", ""⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "8", ""⟩, "section 3 or section 4 or section 8"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "11", ""⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "3", ""⟩, "section 3, section 4, section 8, section 9 or section 10"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "11", ""⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "4", ""⟩, "section 3, section 4, section 8, section 9 or section 10"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "11", ""⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "8", ""⟩, "section 3, section 4, section 8, section 9 or section 10"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "11", ""⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "9", ""⟩, "section 3, section 4, section 8, section 9 or section 10"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "11", ""⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "10", ""⟩, "section 3, section 4, section 8, section 9 or section 10"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "12", ""⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "3", ""⟩, "section 3, section 4"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "12", ""⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "4", ""⟩, "section 3, section 4"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "12", ""⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "7", "(4)"⟩, "sub-section (4) of section 7"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "13", ""⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "3", "(7)"⟩, "sub-section (7) of section 3"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "13", ""⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "4", "(ii)"⟩, "clause (ii) of section 4"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "13", ""⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "3", ""⟩, "sections 3 and 4"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "13", ""⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "4", ""⟩, "sections 3 and 4"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "14", ""⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "3", ""⟩, "sections 3 to 13"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "14", ""⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "4", ""⟩, "sections 3 to 13"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "14", ""⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "5", ""⟩, "sections 3 to 13"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "14", ""⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "6", ""⟩, "sections 3 to 13"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "14", ""⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "7", ""⟩, "sections 3 to 13"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "14", ""⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "8", ""⟩, "sections 3 to 13"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "14", ""⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "9", ""⟩, "sections 3 to 13"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "14", ""⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "10", ""⟩, "sections 3 to 13"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "14", ""⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "11", ""⟩, "sections 3 to 13"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "14", ""⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "12", ""⟩, "sections 3 to 13"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "14", ""⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "13", ""⟩, "sections 3 to 13"⟩,
+  ⟨⟨"army-and-air-force-disposal-of-private-property-act-1950", "16", "(2)(f)"⟩, ⟨"army-and-air-force-disposal-of-private-property-act-1950", "8", ""⟩, "section 8"⟩]
+
+theorem ok1_resolve : ok1.all (Ref.resolves ix) = true := by decide +kernel
+
+end IndiaLaw.Corpus.R.ArmyAndAirForceDisposalOfPrivatePropertyAct1950

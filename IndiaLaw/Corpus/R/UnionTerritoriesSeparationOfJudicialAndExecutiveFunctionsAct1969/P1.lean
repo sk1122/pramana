@@ -1,0 +1,61 @@
+import IndiaLaw.Corpus.R.UnionTerritoriesSeparationOfJudicialAndExecutiveFunctionsAct1969
+
+namespace IndiaLaw.Corpus.R.UnionTerritoriesSeparationOfJudicialAndExecutiveFunctionsAct1969
+open IndiaLaw.Corpus
+
+def ok1 : List Ref := [
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "2", ""⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "3", ""⟩, "sections 3 to 9"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "2", ""⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "4", ""⟩, "sections 3 to 9"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "2", ""⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "5", ""⟩, "sections 3 to 9"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "2", ""⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "6", ""⟩, "sections 3 to 9"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "2", ""⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "7", ""⟩, "sections 3 to 9"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "2", ""⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "8", ""⟩, "sections 3 to 9"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "2", ""⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "9", ""⟩, "sections 3 to 9"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "6", ""⟩, ⟨"general-clauses-act-1897", "6", ""⟩, "section 6 of the General Clauses Act, 1897"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "6", ""⟩, ⟨"punjab-reorganisation-act-1966", "5", "(1)"⟩, "sub-section (1) of section 5 of the Punjab Reorganisation Act, 1966"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "8", "(2)"⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "8", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "9", ""⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "3", ""⟩, "section 3"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "9", ""⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "6", ""⟩, "section 6"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "9", "(5)"⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "7", ""⟩, "section 7"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "9", "(5)"⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "9", "(2)"⟩, "sub-sections (2) and (3)"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "9", "(5)"⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "9", "(3)"⟩, "sub-sections (2) and (3)"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "9", "(3)"⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "9", "(2)"⟩, "sub-section (2)"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "9", "(3)"⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "9", ""⟩, "section 9"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "9", "(3)(i)"⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "9", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "9", "(3)(ii)"⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "9", "(2)"⟩, "sub-section (2)"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "9", "(3)(iii)"⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "9", "(3)"⟩, "sub-section (3)"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "9", "(3)(iii)"⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "9", "(4)"⟩, "sub-section (4)"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "9", "(3)(iii)"⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "10", ""⟩, "section 10"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "9", "(3)(ii)"⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "9", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "9", "(3)(iii)"⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "9", "(2)"⟩, "sub-section (2)"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "9", "(2B)(iv)"⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "9", "(3)"⟩, "sub-section (3)"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "9", "(2B)(iv)"⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "88", ""⟩, "section 88"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "9", "(2B)(iv)"⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "9", "(2B)"⟩, "sub-sections (2B) and (3)"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "9", "(2B)(iv)"⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "9", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "9", "(2B)(iv)"⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "9", "(2)"⟩, "sub-sections (2) and (2A)"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "9", "(4)"⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "9", "(1)"⟩, "sub-sections (1), (2) or (3)"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "9", "(4)"⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "9", "(2)"⟩, "sub-sections (1), (2) or (3)"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "9", "(4)"⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "9", "(3)"⟩, "sub-sections (1), (2) or (3)"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "19", ""⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "32", ""⟩, "section 32"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "19", "(b)(ii)"⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "19", "(a)"⟩, "clause (a)"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "19", "(b)(ii)"⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "19", "(b)"⟩, "clause (b)"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "19", "(b)(iii)"⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "19", "(c)"⟩, "clause (c)"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "19", "(c)"⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "33", ""⟩, "section 33"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "19", "(c)(iii)"⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "19", "(b)"⟩, "clause (b)"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "19", "(c)(iii)"⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "39", ""⟩, "section 39"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "19", "(c)(iii)"⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "1", ""⟩, "section (1)"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "22", "(ii)"⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "3", ""⟩, "section (3)"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "73", "(3)"⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "73", "(2)"⟩, "sub-section (2)"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "73", "(5)"⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "73", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "73", "(5)"⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "73", "(2)"⟩, "sub-section (2)"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "89", "(1)"⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "64", ""⟩, "section 64"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "89", "(2)"⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "65", ""⟩, "section 65"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "89", "(3)"⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "83", ""⟩, "sections 83, 84 and 86"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "89", "(3)"⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "86", ""⟩, "sections 83, 84 and 86"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "89", "(4)"⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "87", ""⟩, "section 87"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "89", "(5)"⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "88", ""⟩, "section 88"⟩,
+  ⟨⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "89", "(6)"⟩, ⟨"union-territories-separation-of-judicial-and-executive-functions-act-1969", "89", ""⟩, "section 89"⟩]
+
+theorem ok1_resolve : ok1.all (Ref.resolves ix) = true := by decide +kernel
+
+end IndiaLaw.Corpus.R.UnionTerritoriesSeparationOfJudicialAndExecutiveFunctionsAct1969

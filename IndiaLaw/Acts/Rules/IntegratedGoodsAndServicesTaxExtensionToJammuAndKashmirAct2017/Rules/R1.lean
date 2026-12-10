@@ -1,0 +1,19 @@
+import IndiaLaw.Acts.Rules.IntegratedGoodsAndServicesTaxExtensionToJammuAndKashmirAct2017.RuleKinds
+
+namespace IndiaLaw.Acts.Rules.IntegratedGoodsAndServicesTaxExtensionToJammuAndKashmirAct2017
+open IndiaLaw.Txt
+
+def R1_s1 : T := txt!"(1) This Act may be called the Integrated Goods and Services Tax (Extension to Jammu and Kashmir) Act, 2017. (2) It shall be deemed to have come into force on the 8th day of July, 2017."
+def R1_s2 : T := txt!"(1) The Integrated Goods and Services Tax Act, 2017 (13 of 2017) (hereinafter referred to as the principal Act) and all rules, notifications, schemes and orders made thereunder by the Central Government are hereby extended to, and shall be in force in, the State of Jammu and Kashmir*. (2) With effect from the date of commencement of this Act, in the principal Act, in section 1, in sub-section (2), the words “except the State of Jammu and Kashmir*” shall be omitted."
+def R1_s3 : T := txt!"(1) The Integrated Goods and Services Tax (Extension to Jammu and Kashmir) Ordinance, 2017 (Ord. 4 of 2017) is hereby repealed. (2) Notwithstanding such repeal, anything done or any action taken under the said Ordinance shall be deemed to have been done or taken under the corresponding provisions of this Act. *. Vide notification No. S.O. 3912(E), dated 30th October, 2019, this Act is made applicable to the Union territory of Jammu and Kashmir and the Union territory of Ladakh. STATEMENT OF OBJECTS AND REASONS The Integrated Goods and Services Tax Act, 2017 (IGST Act) was enacted with a view to make a provision for levy and collection of tax on inter-State supply of goods or services or both by the Central Government and for matters connected therewith or incidental thereto. 2. Sub-section (2) of section 1 of the IGST Act provides that the said Act extends to the whole of India except the State of Jammu and Kashmir. 3. On 5th July, 2017, the Legislative Assembly of the State of Jammu and Kashmir passed a resolution adapting the Constitution (One Hundred and First Amendment) Act, 2016. Consequently on 6th July, 2017, the Constitution (Application to Jammu and Kashmir) Amendment Order, 2017 was issued by the President extending the provisions of the Constitution (One Hundred and First Amendment) Act, 2016 to the State of Jammu and Kashmir. 4. The State of Jammu and Kashmir passed the Jammu and Kashmir Goods and Services Tax Act, 2017 which came into force on 8th July, 2017 and the integrated tax levied under the IGST Act had to be imposed on inter-State supplies in the State to avoid any anomalous situation that may go against the very spirit of the goods and services tax. 5. In view of the above, it had become necessary to extend the provisions of the IGST Act to the State of Jammu and Kashmir by amending sub-section (2) of section 1 of the said Act omitting the words “except the State of Jammu and Kashmir”. 6. As Parliament was not in session and an urgent legislation was required to be made, the President promulgated the Integrated Goods and Services Tax (Extension to Jammu and Kashmir) Ordinance, 2017 (Ord. 4 of 2017) on the 8th day of July, 2017. 7. The Bill seeks to replace the aforesaid Ordinance. ARUN JAITLEY. N EW D ELHI; The 24th July, 2017."
+
+def rulesR1 : List Rule := [
+  ⟨R1_s1, 13, txt!"may", txt!"may", .power, .nobody, .nobody, 1⟩,
+  ⟨R1_s1, 116, txt!"shall be deemed", txt!"shall be deemed", .definition, .nobody, .nobody, 1⟩,
+  ⟨R1_s2, 231, txt!"shall", txt!"shall", .duty, .nobody, .state, 1⟩,
+  ⟨R1_s2, 421, txt!"the State of Jammu and Kashmir*” shall", txt!"shall", .duty, .state, .nobody, 1⟩,
+  ⟨R1_s3, 220, txt!"shall be deemed", txt!"shall be deemed", .definition, .nobody, .nobody, 1⟩]
+
+theorem rulesR1_ok : rulesR1.all Rule.ok = true := by decide +kernel
+
+end IndiaLaw.Acts.Rules.IntegratedGoodsAndServicesTaxExtensionToJammuAndKashmirAct2017

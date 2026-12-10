@@ -1,0 +1,62 @@
+import IndiaLaw.Corpus.R.IndianChristianMarriageAct1872
+
+namespace IndiaLaw.Corpus.R.IndianChristianMarriageAct1872
+open IndiaLaw.Corpus
+
+def ok1 : List Ref := [
+  ⟨⟨"indian-christian-marriage-act-1872", "3", ""⟩, ⟨"indian-christian-marriage-act-1872", "1", ""⟩, "section 1"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "14", ""⟩, ⟨"indian-christian-marriage-act-1872", "12", ""⟩, "section 12"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "15", ""⟩, ⟨"indian-christian-marriage-act-1872", "13", ""⟩, "section 13"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "18", ""⟩, ⟨"indian-christian-marriage-act-1872", "17", ""⟩, "section 17"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "20", ""⟩, ⟨"indian-christian-marriage-act-1872", "19", ""⟩, "section 19"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "22", ""⟩, ⟨"indian-christian-marriage-act-1872", "19", ""⟩, "section 19"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "23", ""⟩, ⟨"indian-christian-marriage-act-1872", "17", ""⟩, "section 17"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "31", ""⟩, ⟨"indian-christian-marriage-act-1872", "29", ""⟩, "section 29"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "37", ""⟩, ⟨"indian-christian-marriage-act-1872", "28", ""⟩, "sections 28 to 36"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "37", ""⟩, ⟨"indian-christian-marriage-act-1872", "29", ""⟩, "sections 28 to 36"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "37", ""⟩, ⟨"indian-christian-marriage-act-1872", "30", ""⟩, "sections 28 to 36"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "37", ""⟩, ⟨"indian-christian-marriage-act-1872", "31", ""⟩, "sections 28 to 36"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "37", ""⟩, ⟨"indian-christian-marriage-act-1872", "32", ""⟩, "sections 28 to 36"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "37", ""⟩, ⟨"indian-christian-marriage-act-1872", "33", ""⟩, "sections 28 to 36"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "37", ""⟩, ⟨"indian-christian-marriage-act-1872", "34", ""⟩, "sections 28 to 36"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "37", ""⟩, ⟨"indian-christian-marriage-act-1872", "35", ""⟩, "sections 28 to 36"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "37", ""⟩, ⟨"indian-christian-marriage-act-1872", "36", ""⟩, "sections 28 to 36"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "42", ""⟩, ⟨"indian-christian-marriage-act-1872", "41", ""⟩, "section 41"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "43", ""⟩, ⟨"indian-christian-marriage-act-1872", "41", ""⟩, "section 41"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "44", ""⟩, ⟨"indian-christian-marriage-act-1872", "19", ""⟩, "section 19"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "48", ""⟩, ⟨"indian-christian-marriage-act-1872", "44", ""⟩, "section 44"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "49", ""⟩, ⟨"indian-christian-marriage-act-1872", "44", ""⟩, "section 44"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "49", ""⟩, ⟨"indian-christian-marriage-act-1872", "45", ""⟩, "section 45 or 46"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "49", ""⟩, ⟨"indian-christian-marriage-act-1872", "46", ""⟩, "section 45 or 46"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "50", ""⟩, ⟨"indian-christian-marriage-act-1872", "41", ""⟩, "section 41"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "51", ""⟩, ⟨"indian-christian-marriage-act-1872", "40", ""⟩, "section 40"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "59", ""⟩, ⟨"indian-christian-marriage-act-1872", "37", ""⟩, "section 37"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "60", ""⟩, ⟨"indian-christian-marriage-act-1872", "9", ""⟩, "section 9"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "61", ""⟩, ⟨"indian-christian-marriage-act-1872", "60", ""⟩, "section 60"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "62", "(1)"⟩, ⟨"indian-christian-marriage-act-1872", "9", ""⟩, "section 9"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "63", ""⟩, ⟨"indian-christian-marriage-act-1872", "62", ""⟩, "section 62"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "64", ""⟩, ⟨"indian-christian-marriage-act-1872", "62", ""⟩, "sections 62 and 63"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "64", ""⟩, ⟨"indian-christian-marriage-act-1872", "63", ""⟩, "sections 62 and 63"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "64", ""⟩, ⟨"indian-christian-marriage-act-1872", "37", ""⟩, "section 37"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "65", ""⟩, ⟨"indian-christian-marriage-act-1872", "62", ""⟩, "sections 62 and 63"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "65", ""⟩, ⟨"indian-christian-marriage-act-1872", "63", ""⟩, "sections 62 and 63"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "65", ""⟩, ⟨"indian-christian-marriage-act-1872", "64", ""⟩, "section 64"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "69", ""⟩, ⟨"indian-christian-marriage-act-1872", "10", ""⟩, "section 10"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "71", ""⟩, ⟨"indian-christian-marriage-act-1872", "40", ""⟩, "section 40"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "82", ""⟩, ⟨"indian-christian-marriage-act-1872", "63", ""⟩, "sections 63 and 79"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "82", ""⟩, ⟨"indian-christian-marriage-act-1872", "79", ""⟩, "sections 63 and 79"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "83", "(1)"⟩, ⟨"indian-christian-marriage-act-1872", "82", ""⟩, "section 82"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "88", ""⟩, ⟨"indian-christian-marriage-act-1872", "12", ""⟩, "sections 12 and 38"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "88", ""⟩, ⟨"indian-christian-marriage-act-1872", "38", ""⟩, "sections 12 and 38"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "88", ""⟩, ⟨"indian-christian-marriage-act-1872", "24", ""⟩, "sections 24 and 50"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "88", ""⟩, ⟨"indian-christian-marriage-act-1872", "50", ""⟩, "sections 24 and 50"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "88", ""⟩, ⟨"indian-christian-marriage-act-1872", "17", ""⟩, "section 17 or 41 of the Indian Christian Marriage Act, 1872"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "88", ""⟩, ⟨"indian-christian-marriage-act-1872", "41", ""⟩, "section 17 or 41 of the Indian Christian Marriage Act, 1872"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "88", ""⟩, ⟨"indian-christian-marriage-act-1872", "28", ""⟩, "sections 28 and 31"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "88", ""⟩, ⟨"indian-christian-marriage-act-1872", "31", ""⟩, "sections 28 and 31"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "88", ""⟩, ⟨"indian-christian-marriage-act-1872", "32", ""⟩, "sections 32 and 54"⟩,
+  ⟨⟨"indian-christian-marriage-act-1872", "88", ""⟩, ⟨"indian-christian-marriage-act-1872", "54", ""⟩, "sections 32 and 54"⟩]
+
+theorem ok1_resolve : ok1.all (Ref.resolves ix) = true := by decide +kernel
+
+end IndiaLaw.Corpus.R.IndianChristianMarriageAct1872

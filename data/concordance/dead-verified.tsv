@@ -1,0 +1,17 @@
+# Dead citations checked against later amending law, so that a lag in India Code's consolidated text is ruled out.
+# Checked 2026-12-08 against:
+#   - the 29 amending Acts of 2024-2026 held in lexifina/india-law (central/amending-acts), incl. the Repealing and
+#     Amending Act, 2025: none names any of these Acts
+#   - the Jan Vishwas (Amendment of Provisions) Act, 2026 (Act 8 of 2026; assent 7 April 2026; Gazette
+#     CG-DL-E-08042026-271642): amends 79 Acts, incl. the Railways Act, 1989 (ss.60-179) and the Legal Metrology Act,
+#     2009 (ss.2-53), but not Railways s.188 or Legal Metrology s.51; does not amend the Mental Healthcare Act or the
+#     Immoral Traffic (Prevention) Act
+#   - Bills passed in the Monsoon Session 2026 (20 July - 13 August; PIB, PRS): none amends these Acts
+# Not checked: the Winter Session 2026 (under way); the Immoral Traffic (Prevention) Amendment Bill, 2025 (introduced
+# in the Rajya Sabha, December 2025; not passed as far as found).
+act	section	cites	india_code_as_on	result
+mental-healthcare-act-2017	115	IPC s.309	2026-07-01	still dead
+mental-healthcare-act-2017	2(l)(i)	CrPC s.2(k)	2026-07-01	still dead
+immoral-traffic-prevention-act-1956	22A	CrPC s.16(1)	2026-06-15	still dead
+legal-metrology-act-2009	51	CrPC s.153	2026-05-07	still dead
+railways-act-1989	188(2)	IPC s.161	2026-06-19	still dead

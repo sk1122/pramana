@@ -1,0 +1,13 @@
+# downloads: the tools fetch these again
+/sources/
+/src/
+# build output and Lean's cache
+/build/
+/.lake/
+# local only
+.DS_Store
+/.claude/
+/ops/
+/docs/vs-leanvidhan.md
+__pycache__/
+*.pyc

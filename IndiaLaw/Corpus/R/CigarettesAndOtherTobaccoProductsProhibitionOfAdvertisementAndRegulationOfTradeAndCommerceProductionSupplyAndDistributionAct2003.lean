@@ -1,0 +1,11 @@
+import IndiaLaw.CorpusKernel
+import IndiaLaw.Corpus.A.CigarettesAndOtherTobaccoProductsProhibitionOfAdvertisementAndRegulationOfTradeAndCommerceProductionSupplyAndDistributionAct2003
+
+namespace IndiaLaw.Corpus.R.CigarettesAndOtherTobaccoProductsProhibitionOfAdvertisementAndRegulationOfTradeAndCommerceProductionSupplyAndDistributionAct2003
+open IndiaLaw.Corpus
+
+/-- The Acts this Act's references point into. -/
+def ix : Index := [IndiaLaw.Corpus.A.CigarettesAndOtherTobaccoProductsProhibitionOfAdvertisementAndRegulationOfTradeAndCommerceProductionSupplyAndDistributionAct2003.index]
+
+
+end IndiaLaw.Corpus.R.CigarettesAndOtherTobaccoProductsProhibitionOfAdvertisementAndRegulationOfTradeAndCommerceProductionSupplyAndDistributionAct2003

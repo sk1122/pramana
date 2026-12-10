@@ -1,0 +1,62 @@
+import IndiaLaw.Corpus.R.PresidentialAndVicePresidentialElectionsAct1952
+
+namespace IndiaLaw.Corpus.R.PresidentialAndVicePresidentialElectionsAct1952
+open IndiaLaw.Corpus
+
+def ok1 : List Ref := [
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "2", "(ff)"⟩, ⟨"negotiable-instruments-act-1881", "25", ""⟩, "section 25 of the Negotiable Instruments Act, 1881"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "2", "(g)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "3", "(2)"⟩, "sub-section (2) of section 3"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "4", "(2)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "4", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "4", "(3)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "4", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "4", "(4)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "4", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "5", ""⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "4", "(1)"⟩, "sub-section (1) of section 4"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "5B", "(1)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "4", "(1)(a)"⟩, "clause (a) of sub-section (1) of section 4"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "5B", "(1)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "5", ""⟩, "section 5"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "5B", "(4)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "4", "(1)(a)"⟩, "clause (a) of sub-section (1) of section 4"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "5B", "(4)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "5B", "(2)"⟩, "sub-section (2)"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "5C", "(2)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "5C", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "5C", "(2)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "5B", "(1)"⟩, "sub-section (1) of section 5B"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "5D", "(b)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "5D", "(a)"⟩, "clause (a)"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "5E", "(1)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "4", "(1)"⟩, "sub-section (1) of section 4"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "5E", "(1)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "5B", "(4)"⟩, "sub-section (4) of section 5B"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "5E", "(2)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "5B", "(4)"⟩, "sub-section (4) of section 5B"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "5E", "(3)(a)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "5B", "(1)"⟩, "sub-section (1) of section 5B"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "5E", "(3)(a)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "5B", ""⟩, "section 5B or section 5C"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "5E", "(3)(a)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "5C", ""⟩, "section 5B or section 5C"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "5E", "(6)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "4", "(1)(b)"⟩, "clause (b) of sub-section (1) of section 4"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "5E", "(8)"⟩, ⟨"representation-of-the-people-act-1950", "16", ""⟩, "section 16 of the Representation of the People Act, 1950"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "6", "(1)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "4", "(1)(c)"⟩, "clause (c) of sub-section (1) of section 4"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "6", "(2)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "6", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "6", "(3)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "6", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "7", ""⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "6", "(1)"⟩, "sub-section (1) of section 6"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "8", ""⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "6", "(1)"⟩, "sub-section (1) of section 6"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "8", "(c)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "4", "(1)"⟩, "sub-section (1) of section 4"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "13", "(c)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "12", ""⟩, "section 12"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "14", "(1)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "14", "(2)"⟩, "sub-section (2)"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "14A", "(1)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "18", "(1)"⟩, "sub-section (1) of section 18"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "14A", "(1)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "19", ""⟩, "section 19"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "14A", "(2)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "12", ""⟩, "section 12"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "17", "(2)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "17", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "20", ""⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "17", ""⟩, "section 17"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "20A", "(1)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "5C", ""⟩, "section 5C"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "20A", "(3)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "8", "(b)"⟩, "clause (b) of section 8"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "20A", "(4)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "20A", "(3)"⟩, "sub-section (3)"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "21", "(2)(cc)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "5", ""⟩, "section 5"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "22", "(2)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "22", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "23", "(2)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "5", ""⟩, "section 5"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "23", "(2)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "5B", "(1)"⟩, "sub-section (1) of section 5B"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "23", "(1)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "6", "(1)"⟩, "sub-section (1) of section 6"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "23", "(2)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "8", "(b)"⟩, "clause (b) of section 8"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "23", "(2)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "6", "(1)"⟩, "sub-section (1) of section 6"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "23", "(2)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "23", "(2)(b)"⟩, "clause (b)"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "27", "(2)(a)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "27", "(2)(a)"⟩, "clauses (a) and (b)"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "39", ""⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "22", ""⟩, "section 22"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "41", "(1)(a)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "41", "(1)(a)"⟩, "clauses (a), (b) and (c)"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "45", "(1)(b)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "12", ""⟩, "section 12"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "51", "(vii)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "5B", "(4)"⟩, "sub-section (4) of section 5B"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "51", "(vii)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "6", ""⟩, "section 6"⟩,
+  ⟨⟨"presidential-and-vice-presidential-elections-act-1952", "51", "(2)(a)"⟩, ⟨"presidential-and-vice-presidential-elections-act-1952", "51", "(2)(a)"⟩, "clause (a)"⟩]
+
+theorem ok1_resolve : ok1.all (Ref.resolves ix) = true := by decide +kernel
+
+end IndiaLaw.Corpus.R.PresidentialAndVicePresidentialElectionsAct1952

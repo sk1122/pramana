@@ -1,0 +1,62 @@
+import IndiaLaw.Corpus.R.DelhiApartmentOwnershipAct1986
+
+namespace IndiaLaw.Corpus.R.DelhiApartmentOwnershipAct1986
+open IndiaLaw.Corpus
+
+def ok1 : List Ref := [
+  ⟨⟨"delhi-apartment-ownership-act-1986", "3", "(f)(i)"⟩, ⟨"delhi-apartment-ownership-act-1986", "3", "(f)(ii)"⟩, "sub-clause (ii)"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "3", "(n)"⟩, ⟨"delhi-apartment-ownership-act-1986", "13", ""⟩, "section 13"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "3", "(s)"⟩, ⟨"delhi-apartment-ownership-act-1986", "2", ""⟩, "section 2"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "4", "(1)"⟩, ⟨"delhi-apartment-ownership-act-1986", "6", ""⟩, "section 6"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "4", "(2)"⟩, ⟨"delhi-apartment-ownership-act-1986", "6", ""⟩, "section 6"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "4", "(3)"⟩, ⟨"delhi-apartment-ownership-act-1986", "4", "(1)"⟩, "sub-section (1) or sub-section (2)"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "4", "(3)"⟩, ⟨"delhi-apartment-ownership-act-1986", "4", "(2)"⟩, "sub-section (1) or sub-section (2)"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "5", ""⟩, ⟨"delhi-apartment-ownership-act-1986", "6", ""⟩, "section 6"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "8", "(2)"⟩, ⟨"delhi-apartment-ownership-act-1986", "8", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "8", "(3)"⟩, ⟨"delhi-apartment-ownership-act-1986", "8", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "8", "(4)"⟩, ⟨"delhi-apartment-ownership-act-1986", "8", "(3)"⟩, "sub-section (3)"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "8", "(6)"⟩, ⟨"delhi-apartment-ownership-act-1986", "8", "(3)"⟩, "sub-section (3)"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "8", "(7)(i)"⟩, ⟨"delhi-apartment-ownership-act-1986", "8", "(3)"⟩, "sub-section (3)"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "8", "(7)(i)(a)"⟩, ⟨"delhi-apartment-ownership-act-1986", "8", "(4)"⟩, "sub-section (4)"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "8", "(7)(i)(a)"⟩, ⟨"delhi-apartment-ownership-act-1986", "8", "(3)"⟩, "sub-section (3)"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "8", "(8)"⟩, ⟨"delhi-apartment-ownership-act-1986", "8", "(4)"⟩, "sub-section (4)"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "8", "(9)"⟩, ⟨"delhi-apartment-ownership-act-1986", "8", "(7)"⟩, "sub-section (7)"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "8", "(10)"⟩, ⟨"delhi-apartment-ownership-act-1986", "8", "(7)"⟩, "sub-section (7)"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "8", "(11)"⟩, ⟨"delhi-apartment-ownership-act-1986", "8", "(2)"⟩, "sub-section (2) or sub-section (3) or sub-section (7)"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "8", "(11)"⟩, ⟨"delhi-apartment-ownership-act-1986", "8", "(3)"⟩, "sub-section (2) or sub-section (3) or sub-section (7)"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "8", "(11)"⟩, ⟨"delhi-apartment-ownership-act-1986", "8", "(7)"⟩, "sub-section (2) or sub-section (3) or sub-section (7)"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "8", "(11)"⟩, ⟨"delhi-apartment-ownership-act-1986", "8", "(4)"⟩, "sub-section (4)"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "8", "(11)"⟩, ⟨"delhi-apartment-ownership-act-1986", "8", "(6)"⟩, "sub-section (6) and sub-section (8)"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "8", "(11)"⟩, ⟨"delhi-apartment-ownership-act-1986", "8", "(8)"⟩, "sub-section (6) and sub-section (8)"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "8", "(11)"⟩, ⟨"delhi-apartment-ownership-act-1986", "8", "(10)"⟩, "sub-section (10)"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "8", "(12)"⟩, ⟨"delhi-apartment-ownership-act-1986", "11", ""⟩, "section 11"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "8", "(12)"⟩, ⟨"state-bank-of-india-act-1955", "3", ""⟩, "section 3 of the State Bank of India Act, 1955"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "12", "(3)"⟩, ⟨"delhi-apartment-ownership-act-1986", "12", "(4)"⟩, "sub-section (4)"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "12", "(5)"⟩, ⟨"delhi-apartment-ownership-act-1986", "12", "(4)"⟩, "sub-section (4)"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "13", "(2)(a)"⟩, ⟨"delhi-apartment-ownership-act-1986", "14", ""⟩, "section 14"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "13", "(3)"⟩, ⟨"delhi-apartment-ownership-act-1986", "13", "(2)"⟩, "sub-section (2)"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "13", "(3)"⟩, ⟨"delhi-apartment-ownership-act-1986", "14", ""⟩, "section 14"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "13", "(5)"⟩, ⟨"delhi-apartment-ownership-act-1986", "13", "(4)"⟩, "sub-section (4)"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "13", "(5)"⟩, ⟨"delhi-apartment-ownership-act-1986", "14", ""⟩, "section 14"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "14", "(3)"⟩, ⟨"delhi-apartment-ownership-act-1986", "13", "(2)"⟩, "sub-section (2) of section 13"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "15", "(2)"⟩, ⟨"delhi-apartment-ownership-act-1986", "15", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "15", "(3)"⟩, ⟨"delhi-apartment-ownership-act-1986", "15", "(2)"⟩, "sub-section (2)"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "15", "(4)"⟩, ⟨"delhi-apartment-ownership-act-1986", "15", "(2)"⟩, "sub-section (2)"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "16", "(4)"⟩, ⟨"delhi-apartment-ownership-act-1986", "16", "(1)"⟩, "sub-sections (1) to (3)"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "16", "(4)"⟩, ⟨"delhi-apartment-ownership-act-1986", "16", "(2)"⟩, "sub-sections (1) to (3)"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "16", "(4)"⟩, ⟨"delhi-apartment-ownership-act-1986", "16", "(3)"⟩, "sub-sections (1) to (3)"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "22", "(1)"⟩, ⟨"delhi-apartment-ownership-act-1986", "2", ""⟩, "section 2"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "22", "(2)"⟩, ⟨"delhi-apartment-ownership-act-1986", "22", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "23", "(2)"⟩, ⟨"delhi-apartment-ownership-act-1986", "23", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "25", "(1)(b)"⟩, ⟨"delhi-apartment-ownership-act-1986", "25", "(1)(a)"⟩, "clause (a)"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "25", "(2)"⟩, ⟨"delhi-apartment-ownership-act-1986", "25", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "27", "(2)(a)"⟩, ⟨"delhi-apartment-ownership-act-1986", "2", ""⟩, "section 2"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "27", "(2)(b)"⟩, ⟨"delhi-apartment-ownership-act-1986", "3", "(c)"⟩, "clause (c) of section 3"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "27", "(2)(c)"⟩, ⟨"delhi-apartment-ownership-act-1986", "3", "(j)(vii)"⟩, "sub-clause (vii) of clause (j) of section 3"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "27", "(2)(d)"⟩, ⟨"delhi-apartment-ownership-act-1986", "8", ""⟩, "section 8"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "27", "(2)(e)"⟩, ⟨"delhi-apartment-ownership-act-1986", "8", "(7)"⟩, "sub-section (7) of section 8"⟩,
+  ⟨⟨"delhi-apartment-ownership-act-1986", "27", "(2)(g)"⟩, ⟨"delhi-apartment-ownership-act-1986", "14", "(2)"⟩, "sub-section (2) of section 14"⟩]
+
+theorem ok1_resolve : ok1.all (Ref.resolves ix) = true := by decide +kernel
+
+end IndiaLaw.Corpus.R.DelhiApartmentOwnershipAct1986

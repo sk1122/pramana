@@ -1,0 +1,5 @@
+// Time limits of 1950
+(()=>{const L=D.limits;if(!L)return;const st=L.filter(r=>r.today==='stands').length;
+ $('limlede').innerHTML=`The Constitution of 1950 set ${L.length} periods counted from its commencement, in ${new Set(L.map(r=>r.art)).size} articles. Every one has run out. The words of ${st} are still printed today; Lean proves for each whether its words stand in today's text, and for ${L.filter(r=>r.exact).length} it also proves the 1950 words (the rest are read from the 1949 scan). Proved in Lean: <code>Cases.Limits1949</code>.`;
+ const T={stands:'still printed, spent',gone:'changed or removed',"article omitted":'article omitted'};
+ $('limt').innerHTML='<tr><th>Article</th><th>The words of 1950</th><th>Ran out</th><th>Today</th></tr>'+L.map(r=>`<tr><td>${r.art}</td><td class="q">“${r.words}”${r.exact?'':' <span class="soft">(scan)</span>'}</td><td>${r.ended.slice(0,4)}</td><td>${T[r.today]}</td></tr>`).join('')})();

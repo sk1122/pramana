@@ -1,0 +1,63 @@
+import IndiaLaw.Corpus.R.PressAndRegistrationOfPeriodicalsAct2023
+
+namespace IndiaLaw.Corpus.R.PressAndRegistrationOfPeriodicalsAct2023
+open IndiaLaw.Corpus
+
+def ok1 : List Ref := [
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "2", "(i)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "5", "(1)"⟩, "sub-section (1) of section 5"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "2", "(o)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "5", "(3)(b)"⟩, "clause (b) of sub-section (3) of section 5"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "5", "(3)(g)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "5", "(3)(a)"⟩, "clauses (a) to (f)"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "5", "(3)(g)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "5", "(3)(b)"⟩, "clauses (a) to (f)"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "5", "(3)(g)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "5", "(3)(c)"⟩, "clauses (a) to (f)"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "5", "(3)(g)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "5", "(3)(d)"⟩, "clauses (a) to (f)"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "5", "(3)(g)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "5", "(3)(e)"⟩, "clauses (a) to (f)"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "5", "(3)(g)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "5", "(3)(f)"⟩, "clauses (a) to (f)"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "7", "(3)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "7", "(2)"⟩, "sub-section (2)"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "7", "(4)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "7", "(2)"⟩, "sub-section (2)"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "7", "(5)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "7", "(2)"⟩, "sub-section (2)"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "7", "(5)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "7", "(4)"⟩, "sub-section (4)"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "8", "(2)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "8", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "9", "(1)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "7", ""⟩, "section 7"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "9", "(3)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "9", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "9", "(4)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "9", "(3)"⟩, "sub-section (3)"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "9", "(4)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "7", ""⟩, "section 7"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "10", "(2)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "10", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "10", "(2)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "5", "(3)(b)"⟩, "clause (b) of sub-section (3) of section 5"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "11", "(1)(a)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "7", "(2)"⟩, "sub-section (2) of section 7"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "11", "(2)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "11", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "11", "(3)(a)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "7", "(3)"⟩, "sub-section (3) of section 7"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "11", "(7)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "7", "(3)"⟩, "sub-section (3) of section 7"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "11", "(8)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "7", ""⟩, "section 7"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "14", "(1)(a)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "7", ""⟩, "section 7"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "14", "(1)(b)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "12", ""⟩, "section 12"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "14", "(2)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "7", ""⟩, "section 7"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "14", "(3)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "14", "(1)(b)"⟩, "clause (b) of sub-section (1)"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "14", "(4)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "14", "(2)"⟩, "sub-section (2)"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "14", "(4)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "7", ""⟩, "section 7"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "15", "(1)"⟩, ⟨"press-council-act-1978", "5", "(3)(d)"⟩, "clause (d) or clause (e) of sub-section (3) of section 5 of the Press Council Act, 1978"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "15", "(1)"⟩, ⟨"press-council-act-1978", "5", "(3)(e)"⟩, "clause (d) or clause (e) of sub-section (3) of section 5 of the Press Council Act, 1978"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "15", "(2)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "7", "(5)"⟩, "sub-section (5) of section 7"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "15", "(2)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "11", ""⟩, "section 11"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "15", "(2)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "14", ""⟩, "section 14"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "19", "(2)(a)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "3", ""⟩, "section 3"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "19", "(2)(b)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "4", "(3)"⟩, "sub-section (3) of section 4"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "19", "(2)(c)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "6", "(b)"⟩, "clause (b) of section 6"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "19", "(2)(d)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "7", "(2)"⟩, "sub-section (2) of section 7"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "19", "(2)(e)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "7", "(5)"⟩, "sub-section (5) of section 7"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "19", "(2)(f)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "8", "(1)"⟩, "sub-section (1) of section 8"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "19", "(2)(h)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "11", "(7)"⟩, "sub-section (7) of section 11"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "19", "(2)(i)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "12", ""⟩, "section 12"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "19", "(4)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "19", "(3)"⟩, "sub-section (3)"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "22", "(3)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "22", "(2)(a)"⟩, "clauses (a) to (h) of sub-section (2)"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "22", "(3)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "22", "(2)(b)"⟩, "clauses (a) to (h) of sub-section (2)"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "22", "(3)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "22", "(2)(c)"⟩, "clauses (a) to (h) of sub-section (2)"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "22", "(3)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "22", "(2)(d)"⟩, "clauses (a) to (h) of sub-section (2)"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "22", "(3)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "22", "(2)(e)"⟩, "clauses (a) to (h) of sub-section (2)"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "22", "(3)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "22", "(2)(f)"⟩, "clauses (a) to (h) of sub-section (2)"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "22", "(3)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "22", "(2)(g)"⟩, "clauses (a) to (h) of sub-section (2)"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "22", "(3)"⟩, ⟨"press-and-registration-of-periodicals-act-2023", "22", "(2)(h)"⟩, "clauses (a) to (h) of sub-section (2)"⟩,
+  ⟨⟨"press-and-registration-of-periodicals-act-2023", "22", "(3)"⟩, ⟨"general-clauses-act-1897", "6", ""⟩, "section 6 of the General Clauses Act, 1897"⟩]
+
+theorem ok1_resolve : ok1.all (Ref.resolves ix) = true := by decide +kernel
+
+end IndiaLaw.Corpus.R.PressAndRegistrationOfPeriodicalsAct2023

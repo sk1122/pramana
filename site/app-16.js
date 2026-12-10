@@ -1,0 +1,17 @@
+// Who holds the powers, day by day
+(()=>{const P=D.powers;if(!P)return;const S=P.series,T=P.today_proved||{},sh=P.share_today||{};
+ const first=n=>(S[n].may[0]||[0,0])[1], now=n=>T[n+'|may']||0;
+ const names=Object.keys(S).filter(n=>now(n)||first(n)).sort((a,b)=>now(b)-now(a));
+ const top=names.slice(0,5), cols=['#b3261e','#1f5fa8','#2e7d32','#8a5a00','#6b4fa0'];
+ const grow=names.slice().sort((a,b)=>(now(b)-first(b))-(now(a)-first(a)))[0];
+ const lab={"State Legislature":"State legislatures"};$('powh').textContent=`Since 1950 ${lab[grow]||'the '+grow} gained the most powers, from ${first(grow)} to ${now(grow)}; the President holds the most, ${now('President')}`;
+ $('powlede').innerHTML=`A power here is a rule that names its holder just before “may” (“the President may”, “Parliament may by law”); a duty, before “shall”. We counted them in the text in force on every day since 26 January 1950. The President held ${first('President')} powers in 1950 and holds ${now('President')} today; Parliament ${first('Parliament')} and ${now('Parliament')}; State legislatures ${first('State Legislature')} and ${now('State Legislature')}, most of the rise in April 1993, when the Panchayats were added (an Act brought into force on a date the Government notified is dated here by its assent).`;
+ const svg=$('powsvg'),W=1000,H=360,x0=60,x1=980,y0=320,y1=20,d0=19500126,dN=+String(D.today||'').replace(/-/g,'')||20261210;
+ const yr=d=>Math.floor(d/10000)+((Math.floor(d/100)%100)-1)/12, X=d=>x0+(yr(d)-1950)/(yr(dN)-1950)*(x1-x0);
+ const mx=Math.max(...top.map(now),...top.map(n=>Math.max(...S[n].may.map(v=>v[1]))));const Y=v=>y0-(v/mx)*(y0-y1);
+ let g='';for(let y=1950;y<=2020;y+=10)g+=`<line x1="${X(y*10000+101)}" x2="${X(y*10000+101)}" y1="${y1}" y2="${y0}" stroke="#ddd"/><text x="${X(y*10000+101)}" y="${y0+18}" font-size="12" text-anchor="middle" fill="#777">${y}</text>`;
+ top.forEach((n,i)=>{const pts=S[n].may;let dd=`M${X(pts[0][0])},${Y(pts[0][1])}`;for(let k=1;k<pts.length;k++)dd+=`H${X(pts[k][0])}V${Y(pts[k][1])}`;dd+=`H${X(dN)}`;
+  g+=`<path d="${dd}" fill="none" stroke="${cols[i]}" stroke-width="2.2"/><text x="${X(dN)+4}" y="${Y(pts[pts.length-1][1])+4}" font-size="12" fill="${cols[i]}" text-anchor="end" dy="-6">${n} ${pts[pts.length-1][1]}</text>`});
+ svg.innerHTML=g;
+ $('powt').innerHTML='<tr><th>Office</th><th>Powers (“may”) 1950</th><th>today</th><th>Duties (“shall”) 1950</th><th>today</th></tr>'+names.map(n=>`<tr><td>${n}</td><td>${first(n)}</td><td><b>${now(n)}</b></td><td>${(S[n].shall[0]||[0,0])[1]}</td><td>${T[n+'|shall']||0}</td></tr>`).join('');
+ $('powproof').innerHTML=`Today's counts are proved in Lean, phrase by phrase in each article of the official text (<code>Cases.Powers</code>). The days before are read: ${P.tiers.exact} articles from <code>Replay1950</code>, whose every version Lean proves, and ${P.tiers.approximate} from the 1950 scan up to the last Amendment Act that changed them (dated from the print's notes or the Act itself), today's text from then. ${sh.exact||0} of today's ${(sh.exact||0)+(sh.approximate||0)} rules are in articles with the exact history. Left out of the chart because no source we hold dates them: articles ${(P.undated_inserted||[]).join(', ')}.`})();

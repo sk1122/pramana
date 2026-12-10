@@ -1,0 +1,60 @@
+import IndiaLaw.Corpus.R.CoalMinesProvidentFundAndMiscellaneousProvisionsAct1948
+
+namespace IndiaLaw.Corpus.R.CoalMinesProvidentFundAndMiscellaneousProvisionsAct1948
+open IndiaLaw.Corpus
+
+def ok1 : List Ref := [
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "2", "(fa)"⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "3G", "(2)"⟩, "sub-section (2) of section 3G"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "3", "(1A)"⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "3A", ""⟩, "section 3A"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "3", "(2)"⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "3", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "3A", "(2)"⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "3G", ""⟩, "section 3E and section 3G"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "3B", ""⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "3", ""⟩, "section 3"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "3C", "(3)"⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "3C", "(1)"⟩, "sub-sections (1) and (2)"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "3C", "(3)"⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "3C", "(2)"⟩, "sub-sections (1) and (2)"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "3D", "(2)"⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "3", ""⟩, "section 3"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "3D", "(2)(a)"⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "10D", "(1)"⟩, "sub-section (1) of section 10D"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "3D", "(5)"⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "3D", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "3G", "(3)"⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "3G", "(2)"⟩, "sub-section (2)"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "3G", "(6)"⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "3G", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "5", "(2)"⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "5", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "7B", "(2)"⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "7B", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "7B", "(3)"⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "7B", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "8", "(3)"⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "8", "(1)"⟩, "sub-section (1) and sub-section (2)"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "8", "(3)"⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "8", "(2)"⟩, "sub-section (1) and sub-section (2)"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "9", "(2)"⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "9", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "9A", ""⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "9", ""⟩, "section 9"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "9B", "(1)"⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "9A", ""⟩, "section 9A"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "9B", "(4)"⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "9B", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "9B", "(5)"⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "9A", ""⟩, "section 9A"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "10", "(2)(a)"⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "10E", ""⟩, "section 10E"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "10", "(2)(c)"⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "10E", ""⟩, "section 10E"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "10", "(2A)"⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "10", "(2)(a)"⟩, "clause (a) or clause (b) of sub-section (2)"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "10", "(2A)"⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "10", "(2)(b)"⟩, "clause (a) or clause (b) of sub-section (2)"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "10", "(2B)"⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "10", "(2)"⟩, "sub-section (2)"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "10A", ""⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "3D", "(1)"⟩, "sub-section (1) or sub-section (3) of section 3D"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "10A", ""⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "3D", "(3)"⟩, "sub-section (1) or sub-section (3) of section 3D"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "10A", ""⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "10F", ""⟩, "section 10F"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "10D", "(3)"⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "10D", "(2)"⟩, "sub-section (2)"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "10D", "(4)"⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "10A", ""⟩, "section 10A"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "10E", "(1)"⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "10A", ""⟩, "section 10A"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "10E", "(2)"⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "10E", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "10E", "(3)"⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "10E", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "10F", ""⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "3D", ""⟩, "section 3D"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "11", ""⟩, ⟨"provincial-insolvency-act-1920", "61", ""⟩, "section 61 of the Provincial Insolvency Act, 1920"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "11C", "(2)"⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "11C", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "11C", "(4)(a)"⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "11C", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "11C", "(4)(a)"⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "11C", "(3)"⟩, "sub-section (3)"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "11C", "(4)(b)"⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "11C", "(2)"⟩, "sub-section (2)"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "11C", "(4)(b)"⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "11C", "(3)"⟩, "sub-section (3)"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "11C", "(5)"⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "11C", "(1)"⟩, "sub-section (1) or sub-section (2)"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "11C", "(5)"⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "11C", "(2)"⟩, "sub-section (1) or sub-section (2)"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "11E", "(2)(a)"⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "9A", ""⟩, "section 9A"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "11E", "(2)(b)"⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "9B", "(1)"⟩, "sub-section (1) of section 9B"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "12", "(2)"⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "3", ""⟩, "section 3"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "12", "(2)"⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "3D", ""⟩, "section 3D"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "12", "(2)"⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "3G", ""⟩, "section 3G"⟩,
+  ⟨⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "12", "(2)"⟩, ⟨"coal-mines-provident-fund-and-miscellaneous-provisions-act-1948", "5", ""⟩, "section 5"⟩]
+
+theorem ok1_resolve : ok1.all (Ref.resolves ix) = true := by decide +kernel
+
+end IndiaLaw.Corpus.R.CoalMinesProvidentFundAndMiscellaneousProvisionsAct1948

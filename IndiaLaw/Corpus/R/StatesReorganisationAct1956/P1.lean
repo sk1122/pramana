@@ -1,0 +1,63 @@
+import IndiaLaw.Corpus.R.StatesReorganisationAct1956
+
+namespace IndiaLaw.Corpus.R.StatesReorganisationAct1956
+open IndiaLaw.Corpus
+
+def ok1 : List Ref := [
+  ⟨⟨"states-reorganisation-act-1956", "4", "(1)(a)"⟩, ⟨"states-reorganisation-act-1956", "4", ""⟩, "section 4"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "4", "(2)"⟩, ⟨"states-reorganisation-act-1956", "4", "(1)(b)"⟩, "clause (b) of sub-section (1)"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(1)(a)"⟩, ⟨"states-reorganisation-act-1956", "8", "(1)(c)"⟩, "clause (c) of sub-section (1) of section 8"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(2)"⟩, ⟨"states-reorganisation-act-1956", "8", "(1)(c)"⟩, "clauses (c) and (d) of sub-section (1)"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(2)"⟩, ⟨"states-reorganisation-act-1956", "8", "(1)(d)"⟩, "clauses (c) and (d) of sub-section (1)"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(2)(a)"⟩, ⟨"andhra-state-act-1953", "3", "(1)"⟩, "sub-section (1) of section 3 of the Andhra State Act, 1953"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(2)(a)"⟩, ⟨"states-reorganisation-act-1956", "8", "(1)"⟩, "sub-section (1) of section 8 of the States Reorganisation Act, 1956"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(2)(a)"⟩, ⟨"states-reorganisation-act-1956", "9", "(1)"⟩, "sub-section (1) of section 9 of the States Reorganisation Act, 1956"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(2)(a)"⟩, ⟨"states-reorganisation-act-1956", "4", ""⟩, "section 4 of the States Reorganisation Act, 1956"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(2)(a)"⟩, ⟨"andhra-state-act-1953", "4", "(1)"⟩, "sub-section (1) of section 4 of the Andhra State Act, 1953"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(2)(a)"⟩, ⟨"states-reorganisation-act-1956", "8", "(b)"⟩, "clause (b)"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(2)"⟩, ⟨"states-reorganisation-act-1956", "8", "(1)(a)"⟩, "clause (a) of sub-section (1)"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(2)"⟩, ⟨"states-reorganisation-act-1956", "8", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(3)"⟩, ⟨"states-reorganisation-act-1956", "8", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(8)"⟩, ⟨"states-reorganisation-act-1956", "8", "(1)"⟩, "sub-sections (1), (3), (5) and (7)"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(8)"⟩, ⟨"states-reorganisation-act-1956", "8", "(3)"⟩, "sub-sections (1), (3), (5) and (7)"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(8)"⟩, ⟨"states-reorganisation-act-1956", "8", "(5)"⟩, "sub-sections (1), (3), (5) and (7)"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(8)"⟩, ⟨"states-reorganisation-act-1956", "8", "(7)"⟩, "sub-sections (1), (3), (5) and (7)"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(4)"⟩, ⟨"representation-of-the-people-act-1950", "27A", ""⟩, "section 27A of the Representation of the People Act, 1950"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(5)"⟩, ⟨"states-reorganisation-act-1956", "8", "(4)"⟩, "sub-section (4)"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(2)(b)"⟩, ⟨"states-reorganisation-act-1956", "8", "(d)"⟩, "sub-clause (d)"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(2)(a)"⟩, ⟨"states-reorganisation-act-1956", "8", "(1)(b)"⟩, "clauses (b), (c), (d) and (e) of sub-section (1) of section 8"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(2)(a)"⟩, ⟨"states-reorganisation-act-1956", "8", "(1)(c)"⟩, "clauses (b), (c), (d) and (e) of sub-section (1) of section 8"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(2)(a)"⟩, ⟨"states-reorganisation-act-1956", "8", "(1)(d)"⟩, "clauses (b), (c), (d) and (e) of sub-section (1) of section 8"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(1)(b)"⟩, ⟨"states-reorganisation-act-1956", "8", "(d)"⟩, "sub-clause (d)"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(2)(b)"⟩, ⟨"states-reorganisation-act-1956", "4", ""⟩, "section 4"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(5)"⟩, ⟨"states-reorganisation-act-1956", "8", "(3)"⟩, "sub-section (3)"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(5)"⟩, ⟨"states-reorganisation-act-1956", "8", "(2)"⟩, "sub-section (2)"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(7)"⟩, ⟨"states-reorganisation-act-1956", "8", "(6)"⟩, "sub-section (6)"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(2)(b)"⟩, ⟨"states-reorganisation-act-1956", "8", ""⟩, "section 8"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(1)"⟩, ⟨"states-reorganisation-act-1956", "8", "(2)(a)"⟩, "clauses (a) to (e) of sub-section (2) of section 8"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(1)"⟩, ⟨"states-reorganisation-act-1956", "8", "(2)(b)"⟩, "clauses (a) to (e) of sub-section (2) of section 8"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(1)"⟩, ⟨"states-reorganisation-act-1956", "8", "(2)(c)"⟩, "clauses (a) to (e) of sub-section (2) of section 8"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(1)"⟩, ⟨"states-reorganisation-act-1956", "8", "(2)(d)"⟩, "clauses (a) to (e) of sub-section (2) of section 8"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(4)"⟩, ⟨"states-reorganisation-act-1956", "8", "(5)"⟩, "sub-section (5)"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(3)"⟩, ⟨"states-reorganisation-act-1956", "8", "(2)"⟩, "sub-section (1) or sub-section (2)"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(4)"⟩, ⟨"states-reorganisation-act-1956", "8", "(1)"⟩, "sub-sections (1) and (2)"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(4)"⟩, ⟨"states-reorganisation-act-1956", "8", "(2)"⟩, "sub-sections (1) and (2)"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(5)(a)"⟩, ⟨"states-reorganisation-act-1956", "8", "(3)"⟩, "sub-section (3)"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(5)(a)"⟩, ⟨"states-reorganisation-act-1956", "8", "(4)"⟩, "sub-section (4)"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(5)(a)"⟩, ⟨"states-reorganisation-act-1956", "8", "(2)"⟩, "sub-section (2)"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(4)"⟩, ⟨"states-reorganisation-act-1956", "8", "(3)"⟩, "sub-section (2) or sub-section (3)"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(4)(a)"⟩, ⟨"states-reorganisation-act-1956", "8", "(2)"⟩, "sub-section (2)"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(4)(a)"⟩, ⟨"states-reorganisation-act-1956", "8", "(3)"⟩, "sub-section (3)"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(2)(a)"⟩, ⟨"states-reorganisation-act-1956", "8", "(3)"⟩, "sub-section (3)"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(5)"⟩, ⟨"public-debt-act-1944", "2", "(2)"⟩, "clause (2) of section 2 of the Public Debt Act, 1944"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(1)(b)"⟩, ⟨"states-reorganisation-act-1956", "8", "(c)"⟩, "clause (c)"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(3)(b)"⟩, ⟨"states-reorganisation-act-1956", "8", "(c)"⟩, "clause (c)"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(2)(b)"⟩, ⟨"states-reorganisation-act-1956", "8", "(2)"⟩, "sub-section (2)"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(2)(c)"⟩, ⟨"states-reorganisation-act-1956", "8", "(4)"⟩, "sub-section (4)"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(2)(c)"⟩, ⟨"states-reorganisation-act-1956", "8", "(5)"⟩, "sub-section (5)"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(7)"⟩, ⟨"states-reorganisation-act-1956", "8", "(1)"⟩, "sub-section (1) or sub-section (2)"⟩,
+  ⟨⟨"states-reorganisation-act-1956", "8", "(7)"⟩, ⟨"states-reorganisation-act-1956", "8", "(2)"⟩, "sub-section (1) or sub-section (2)"⟩]
+
+theorem ok1_resolve : ok1.all (Ref.resolves ix) = true := by decide +kernel
+
+end IndiaLaw.Corpus.R.StatesReorganisationAct1956

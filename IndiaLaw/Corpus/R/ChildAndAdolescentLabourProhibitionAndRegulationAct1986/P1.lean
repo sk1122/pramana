@@ -1,0 +1,60 @@
+import IndiaLaw.Corpus.R.ChildAndAdolescentLabourProhibitionAndRegulationAct1986
+
+namespace IndiaLaw.Corpus.R.ChildAndAdolescentLabourProhibitionAndRegulationAct1986
+open IndiaLaw.Corpus
+
+def ok1 : List Ref := [
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "2", "(viii)"⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "18", ""⟩, "section 18"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "3", "(2)"⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "3", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "3", "(2)(c)"⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "3", "(2)(b)"⟩, "clause (b) of sub-section (2)"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "6", ""⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "3A", ""⟩, "section 3A"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "7", "(3)"⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "7", "(2)"⟩, "sub-section (2)"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "9", "(2)"⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "9", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "9", "(2)"⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "9", "(2)"⟩, "sub-sections (1) and (2)"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "9", "(3)"⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "7", ""⟩, "sections 7, 8 and 9"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "9", "(3)"⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "8", ""⟩, "sections 7, 8 and 9"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "9", "(3)"⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "9", ""⟩, "sections 7, 8 and 9"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "12", ""⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "3A", ""⟩, "sections 3A and 14"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "12", ""⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "14", ""⟩, "sections 3A and 14"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "14", "(1)"⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "3", ""⟩, "section 3"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "14", "(1A)"⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "3A", ""⟩, "section 3A"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "14", "(1B)"⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "14", "(1)"⟩, "sub-sections (1) and (1A)"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "14", "(1B)"⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "14", "(1A)"⟩, "sub-sections (1) and (1A)"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "14", "(1B)"⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "3", ""⟩, "section 3 or section 3A"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "14", "(1B)"⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "3A", ""⟩, "section 3 or section 3A"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "14", "(2)"⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "3", ""⟩, "section 3 or section 3A"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "14", "(2)"⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "3A", ""⟩, "section 3 or section 3A"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "14", "(2A)"⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "14", "(2)"⟩, "sub-section (2)"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "14", "(2A)"⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "3", ""⟩, "section 3 or section 3A"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "14", "(2A)"⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "3A", ""⟩, "section 3 or section 3A"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "14", "(3)"⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "14", ""⟩, "section 14"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "14", "(3)"⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "14", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "14", "(3)(ii)"⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "14", "(1A)"⟩, "sub-section (1A)"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "14A", ""⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "3", ""⟩, "section 3 or section 3A"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "14A", ""⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "3A", ""⟩, "section 3 or section 3A"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "14A", "(2)"⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "14A", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "14A", "(3)"⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "14A", "(1)"⟩, "sub-sections (1) and (2)"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "14A", "(3)"⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "14A", "(2)"⟩, "sub-sections (1) and (2)"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "14A", "(4)"⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "14A", "(3)"⟩, "sub-section (3)"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "14D", "(1)"⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "14", "(3)"⟩, "sub-section (3) of section 14"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "14D", "(4)"⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "14D", ""⟩, "section 14D"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "14D", "(4)"⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "14D", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "15", "(1)"⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "15", "(2)"⟩, "sub-section (2)"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "15", "(1)"⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "14", "(1)"⟩, "sub-sections (1) and (2) of section 14"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "15", "(1)"⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "14", "(2)"⟩, "sub-sections (1) and (2) of section 14"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "15", "(2)"⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "15", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "17A", ""⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "17A", ""⟩, "section 17A"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "18", "(2)(a)"⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "18", "(2)(b)"⟩, "clause (b) of sub-section (2)"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "18", "(2)(a)"⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "3", "(2)"⟩, "sub-section (2) of section 3"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "18", "(2)(b)"⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "5", "(5)"⟩, "sub-section (5) of section 5"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "18", "(2)(b)"⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "1", ""⟩, "section (1) of section 7"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "18", "(2)(e)"⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "11", ""⟩, "section 11"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "18", "(2)(g)"⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "14D", "(1)"⟩, "sub-section (1) of section 14D"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "18", "(2)(h)"⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "17A", ""⟩, "section 17A"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "19", "(1)"⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "4", ""⟩, "section 4"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "20", ""⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "15", ""⟩, "section 15"⟩,
+  ⟨⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "22", "(2)"⟩, ⟨"child-and-adolescent-labour-prohibition-and-regulation-act-1986", "3A", ""⟩, "section 3A"⟩]
+
+theorem ok1_resolve : ok1.all (Ref.resolves ix) = true := by decide +kernel
+
+end IndiaLaw.Corpus.R.ChildAndAdolescentLabourProhibitionAndRegulationAct1986

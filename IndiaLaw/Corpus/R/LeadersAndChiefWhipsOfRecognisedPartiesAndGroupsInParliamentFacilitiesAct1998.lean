@@ -1,0 +1,13 @@
+import IndiaLaw.CorpusKernel
+import IndiaLaw.Corpus.A.LeadersAndChiefWhipsOfRecognisedPartiesAndGroupsInParliamentFacilitiesAct1998
+import IndiaLaw.Corpus.A.SalariesAndAllowancesOfMinistersAct1952
+import IndiaLaw.Corpus.A.SalaryAndAllowancesOfLeadersOfOppositionInParliamentAct1977
+
+namespace IndiaLaw.Corpus.R.LeadersAndChiefWhipsOfRecognisedPartiesAndGroupsInParliamentFacilitiesAct1998
+open IndiaLaw.Corpus
+
+/-- The Acts this Act's references point into. -/
+def ix : Index := [IndiaLaw.Corpus.A.LeadersAndChiefWhipsOfRecognisedPartiesAndGroupsInParliamentFacilitiesAct1998.index, IndiaLaw.Corpus.A.SalariesAndAllowancesOfMinistersAct1952.index, IndiaLaw.Corpus.A.SalaryAndAllowancesOfLeadersOfOppositionInParliamentAct1977.index]
+
+
+end IndiaLaw.Corpus.R.LeadersAndChiefWhipsOfRecognisedPartiesAndGroupsInParliamentFacilitiesAct1998

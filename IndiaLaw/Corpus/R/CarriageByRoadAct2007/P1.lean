@@ -1,0 +1,61 @@
+import IndiaLaw.Corpus.R.CarriageByRoadAct2007
+
+namespace IndiaLaw.Corpus.R.CarriageByRoadAct2007
+open IndiaLaw.Corpus
+
+def ok1 : List Ref := [
+  ⟨⟨"carriage-by-road-act-2007", "2", "(f)"⟩, ⟨"carriage-by-road-act-2007", "8", ""⟩, "section 8"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "2", "(g)"⟩, ⟨"carriage-by-road-act-2007", "9", ""⟩, "section 9"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "2", "(j)"⟩, ⟨"motor-vehicles-act-1988", "68", ""⟩, "section 68 of the Motor Vehicles Act, 1988"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "2", "(k)"⟩, ⟨"carriage-by-road-act-2007", "4", "(5)"⟩, "sub-section (5) of section 4"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "4", "(2)"⟩, ⟨"carriage-by-road-act-2007", "4", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "4", "(5)"⟩, ⟨"carriage-by-road-act-2007", "4", "(2)"⟩, "sub-section (2) or sub-section (3)"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "4", "(5)"⟩, ⟨"carriage-by-road-act-2007", "4", "(3)"⟩, "sub-section (2) or sub-section (3)"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "4", "(5)"⟩, ⟨"carriage-by-road-act-2007", "4", "(4)"⟩, "sub-section (4)"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "4", "(6)"⟩, ⟨"carriage-by-road-act-2007", "4", "(5)"⟩, "sub-section (5)"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "4", "(6)"⟩, ⟨"carriage-by-road-act-2007", "4", "(3)"⟩, "sub-section (3)"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "5", "(1)"⟩, ⟨"carriage-by-road-act-2007", "4", "(7)"⟩, "sub-section (7) of section 4"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "5", "(3)"⟩, ⟨"carriage-by-road-act-2007", "4", "(8)"⟩, "sub-section (8) of section 4"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "5", "(3)"⟩, ⟨"motor-vehicles-act-1988", "194", ""⟩, "section 194 of the Motor Vehicles Act, 1988"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "5", "(4)"⟩, ⟨"carriage-by-road-act-2007", "5", "(1)"⟩, "sub-sections (1) and (2)"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "5", "(4)"⟩, ⟨"carriage-by-road-act-2007", "5", "(2)"⟩, "sub-sections (1) and (2)"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "5", "(5)"⟩, ⟨"carriage-by-road-act-2007", "5", "(1)"⟩, "sub-sections (1) and (2)"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "5", "(5)"⟩, ⟨"carriage-by-road-act-2007", "5", "(2)"⟩, "sub-sections (1) and (2)"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "6", "(1)"⟩, ⟨"motor-vehicles-act-1988", "89", "(2)"⟩, "sub-section (2) of section 89 of the Motor Vehicles Act, 1988"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "6", "(2)"⟩, ⟨"carriage-by-road-act-2007", "6", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "6", "(3)"⟩, ⟨"carriage-by-road-act-2007", "6", "(1)"⟩, "sub-sections (1) and (2)"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "6", "(3)"⟩, ⟨"carriage-by-road-act-2007", "6", "(2)"⟩, "sub-sections (1) and (2)"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "6", "(3)"⟩, ⟨"motor-vehicles-act-1988", "89", "(1)"⟩, "sub-sections (1) and (2) of section 89 of the Motor Vehicles Act, 1988"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "6", "(3)"⟩, ⟨"motor-vehicles-act-1988", "89", "(2)"⟩, "sub-sections (1) and (2) of section 89 of the Motor Vehicles Act, 1988"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "7", ""⟩, ⟨"carriage-by-road-act-2007", "4", "(7)(c)"⟩, "clause (c) of sub-section (7) of section 4"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "9", "(4)"⟩, ⟨"carriage-by-road-act-2007", "10", ""⟩, "section 10 or section 11"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "9", "(4)"⟩, ⟨"carriage-by-road-act-2007", "11", ""⟩, "section 10 or section 11"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "10", "(1)"⟩, ⟨"carriage-by-road-act-2007", "11", ""⟩, "section 11"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "10", "(2)"⟩, ⟨"carriage-by-road-act-2007", "10", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "10", "(2)"⟩, ⟨"carriage-by-road-act-2007", "11", ""⟩, "section 11"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "15", "(2)"⟩, ⟨"carriage-by-road-act-2007", "15", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "15", "(3)"⟩, ⟨"carriage-by-road-act-2007", "15", "(2)"⟩, "sub-section (2)"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "18", "(1)"⟩, ⟨"carriage-by-road-act-2007", "13", ""⟩, "section 13"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "18", "(1)"⟩, ⟨"carriage-by-road-act-2007", "14", ""⟩, "section 14"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "18", "(1)"⟩, ⟨"carriage-by-road-act-2007", "3", ""⟩, "section 3"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "18", "(3)"⟩, ⟨"carriage-by-road-act-2007", "18", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "19", "(1)"⟩, ⟨"carriage-by-road-act-2007", "18", ""⟩, "section 18"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "19", "(2)"⟩, ⟨"carriage-by-road-act-2007", "19", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "20", "(2)(a)"⟩, ⟨"carriage-by-road-act-2007", "4", "(2)"⟩, "sub-sections (2) and (3) of section 4"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "20", "(2)(a)"⟩, ⟨"carriage-by-road-act-2007", "4", "(3)"⟩, "sub-sections (2) and (3) of section 4"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "20", "(2)(c)"⟩, ⟨"carriage-by-road-act-2007", "4", "(5)"⟩, "sub-section (5) of section 4"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "20", "(2)(d)"⟩, ⟨"carriage-by-road-act-2007", "4", "(7)(a)"⟩, "clause (a) of sub-section (7) of section 4"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "20", "(2)(e)"⟩, ⟨"carriage-by-road-act-2007", "4", "(7)(c)"⟩, "clause (c) of sub-section (7) of section 4"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "20", "(2)(f)"⟩, ⟨"carriage-by-road-act-2007", "6", "(2)"⟩, "sub-section (2) of section 6"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "20", "(2)(g)"⟩, ⟨"carriage-by-road-act-2007", "8", "(1)"⟩, "sub-section (1) of section 8"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "20", "(2)(h)"⟩, ⟨"carriage-by-road-act-2007", "9", "(1)"⟩, "sub-section (1) of section 9"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "20", "(2)(i)"⟩, ⟨"carriage-by-road-act-2007", "10", "(1)"⟩, "sub-section (1) of section 10"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "20", "(2)(j)"⟩, ⟨"carriage-by-road-act-2007", "13", "(1)"⟩, "sub-section (1) of section 13"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "20", "(2)(k)"⟩, ⟨"carriage-by-road-act-2007", "13", "(2)"⟩, "sub-section (2) of section 13"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "20", "(3)"⟩, ⟨"carriage-by-road-act-2007", "14", ""⟩, "section 14"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "21", "(2)"⟩, ⟨"carriage-by-road-act-2007", "21", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"carriage-by-road-act-2007", "22", "(3)"⟩, ⟨"general-clauses-act-1897", "6", ""⟩, "section 6 of the General Clauses Act, 1897"⟩]
+
+theorem ok1_resolve : ok1.all (Ref.resolves ix) = true := by decide +kernel
+
+end IndiaLaw.Corpus.R.CarriageByRoadAct2007

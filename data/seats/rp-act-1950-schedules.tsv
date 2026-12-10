@@ -1,0 +1,72 @@
+# Seats now, from the Representation of the People Act, 1950 (India Code PDF, sources/indiacode/the-representation-of-the-people-act-1950.pdf),
+# column 5 ("as subsequently constituted as per the Delimitation ... Order, 2008") of the First Schedule (House of the People)
+# and the Second Schedule (Legislative Assemblies), as printed. Transcribed by hand from the layout text; the First Schedule's
+# printed total (543) is proved in Lean as a check of the transcription. The Second Schedule prints no total.
+# house	kind	name	seats
+ls	state	Andhra Pradesh	25
+ls	state	Arunachal Pradesh	2
+ls	state	Assam	14
+ls	state	Bihar	40
+ls	state	Chhattisgarh	11
+ls	state	Goa	2
+ls	state	Gujarat	26
+ls	state	Haryana	10
+ls	state	Himachal Pradesh	4
+ls	state	Jharkhand	14
+ls	state	Karnataka	28
+ls	state	Kerala	20
+ls	state	Madhya Pradesh	29
+ls	state	Maharashtra	48
+ls	state	Manipur	2
+ls	state	Meghalaya	2
+ls	state	Mizoram	1
+ls	state	Nagaland	1
+ls	state	Odisha	21
+ls	state	Punjab	13
+ls	state	Rajasthan	25
+ls	state	Sikkim	1
+ls	state	Tamil Nadu	39
+ls	state	Telangana	17
+ls	state	Tripura	2
+ls	state	Uttarakhand	5
+ls	state	Uttar Pradesh	80
+ls	state	West Bengal	42
+ls	ut	Andaman and Nicobar Islands	1
+ls	ut	Chandigarh	1
+ls	ut	Dadra and Nagar Haveli and Daman and Diu	2
+ls	ut	Delhi	7
+ls	ut	Lakshadweep	1
+ls	ut	Puducherry	1
+ls	ut	Jammu and Kashmir	5
+ls	ut	Ladakh	1
+la	state	Andhra Pradesh	175
+la	state	Arunachal Pradesh	60
+la	state	Assam	126
+la	state	Bihar	243
+la	state	Chhattisgarh	90
+la	state	Goa	40
+la	state	Gujarat	182
+la	state	Haryana	90
+la	state	Himachal Pradesh	68
+la	state	Jharkhand	81
+la	state	Karnataka	224
+la	state	Kerala	140
+la	state	Madhya Pradesh	230
+la	state	Maharashtra	288
+la	state	Manipur	60
+la	state	Meghalaya	60
+la	state	Mizoram	40
+la	state	Nagaland	60
+la	state	Odisha	147
+la	state	Punjab	117
+la	state	Rajasthan	200
+la	state	Sikkim	32
+la	state	Tamil Nadu	234
+la	state	Telangana	119
+la	state	Tripura	60
+la	state	Uttarakhand	70
+la	state	Uttar Pradesh	403
+la	state	West Bengal	294
+la	ut	Delhi	70
+la	ut	Puducherry	30
+la	ut	Jammu and Kashmir	83

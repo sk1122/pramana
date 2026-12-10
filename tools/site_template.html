@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What Lean found in India's law</title>
+<style>
+:root{--paper:#f6f3ec;--ink:#1c1a17;--soft:#5f5a52;--rule:#d9d3c7;--card:#fffdf8;--red:#b0361f;--gold:#b7862b;--teal:#1d6b66;--blue:#2a4f86}
+@media (prefers-color-scheme:dark){:root{--paper:#14130f;--ink:#efebe2;--soft:#a39d91;--rule:#34312a;--card:#1c1b17;--red:#e2765e;--gold:#e0b45a;--teal:#6cc0b6;--blue:#8fb0e6}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
+.sans{font-family:-apple-system,"Segoe UI",system-ui,sans-serif}
+.wrap{max-width:1060px;margin:0 auto;padding:0 28px}
+header.top{border-bottom:1px solid var(--rule)}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px}
+header.top b{font:600 15px -apple-system,system-ui,sans-serif;letter-spacing:.02em}
+header.top nav a{font:14px -apple-system,system-ui,sans-serif;color:var(--soft);text-decoration:none;margin-left:18px}
+.hero{padding:64px 0 36px}
+.hero h1{font-size:46px;line-height:1.1;margin:0 0 18px;font-weight:600;letter-spacing:-.01em;max-width:860px}
+.hero p{font-size:20px;color:var(--soft);max-width:760px;margin:0}
+.nums{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);margin:40px 0 8px}
+.nums div{padding:16px 18px 16px 0}.nums b{display:block;font:600 34px -apple-system,system-ui,sans-serif;letter-spacing:-.02em}
+.nums span{font:14px/1.35 -apple-system,system-ui,sans-serif;color:var(--soft)}
+.toc{columns:2;gap:40px;margin:26px 0 0;padding:0;list-style:none;font:15px/1.5 -apple-system,system-ui,sans-serif}
+.toc li{break-inside:avoid;padding:5px 0;border-bottom:1px dotted var(--rule)}.toc a{color:var(--ink);text-decoration:none}.toc i{color:var(--soft);font-style:normal;margin-right:8px}
+section.f{padding:56px 0 18px;border-top:1px solid var(--rule)}
+.kicker{font:600 12px -apple-system,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin-bottom:8px}
+h2{font-size:32px;line-height:1.18;margin:0 0 14px;font-weight:600;max-width:880px}
+h3.sub{font:600 15px -apple-system,system-ui,sans-serif;margin:26px 0 8px}
+.lede{font-size:19px;max-width:780px;margin:0 0 22px}
+.proof{font:13px/1.5 -apple-system,system-ui,sans-serif;color:var(--soft);border-left:3px solid var(--teal);padding:2px 0 2px 12px;margin:18px 0 0;max-width:800px}
+.proof code{font:12px ui-monospace,Menlo,monospace;color:var(--teal)}
+.warn{border-left-color:var(--gold)}
+.badge{display:inline-block;font:600 11px -apple-system,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;border-radius:2px;margin-left:10px;vertical-align:2px}
+.b-proved{background:var(--teal);color:var(--paper)}.b-mixed{border:1px solid var(--teal);color:var(--teal)}.b-read{border:1px solid var(--gold);color:var(--gold)}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:4px;padding:18px 20px}
+.card h4{font:600 15px -apple-system,system-ui,sans-serif;margin:0 0 8px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.bill{cursor:pointer}.bill .st{font:12px/1.4 -apple-system,system-ui,sans-serif;color:var(--soft);min-height:34px}
+.bill .big{font:600 40px -apple-system,system-ui,sans-serif;margin:8px 0 0}.bill .big small{font-size:14px;color:var(--soft);font-weight:400}
+.bill.on{outline:2px solid var(--ink)}
+table{border-collapse:collapse;width:100%;font:14px/1.45 -apple-system,system-ui,sans-serif}
+th{font-weight:600;text-align:left;color:var(--soft);font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+td,th{border-bottom:1px solid var(--rule);padding:8px 10px 8px 0;vertical-align:top}
+.q{font-style:italic}.red{color:var(--red)}.soft{color:var(--soft)}.teal{color:var(--teal)}
+svg text{font-family:-apple-system,system-ui,sans-serif}
+.tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--paper);font:13px/1.4 -apple-system,system-ui,sans-serif;padding:8px 10px;border-radius:3px;max-width:340px;z-index:9;display:none}
+input.s{width:100%;font:16px -apple-system,system-ui,sans-serif;padding:11px 14px;border:1px solid var(--rule);background:var(--card);color:var(--ink);border-radius:3px;margin-bottom:8px}
+.res div.row{padding:10px 0;border-bottom:1px solid var(--rule);cursor:pointer;font:15px -apple-system,system-ui,sans-serif;display:flex;justify-content:space-between;gap:16px}
+.res .det{padding:4px 0 16px;font:13px/1.5 -apple-system,system-ui,sans-serif}
+.pill{display:inline-block;font:12px -apple-system,system-ui,sans-serif;padding:1px 8px;border-radius:10px;border:1px solid var(--rule);margin:0 4px 4px 0}
+.pill.p{border-color:var(--teal);color:var(--teal)}
+.more{font:14px -apple-system,system-ui,sans-serif;background:none;border:1px solid var(--rule);color:var(--ink);padding:6px 12px;border-radius:3px;cursor:pointer;margin-top:10px}
+footer{padding:50px 0 80px;color:var(--soft);font:14px/1.6 -apple-system,system-ui,sans-serif;border-top:1px solid var(--rule);margin-top:50px}
+@media (max-width:760px){.hero h1{font-size:32px}.nums,.grid4{grid-template-columns:1fr 1fr}.grid2{grid-template-columns:1fr}.toc{columns:1}h2{font-size:25px}}
+</style></head><body>
+<div class="tip" id="tip"></div>
+<header class="top"><div class="wrap"><b>Indian law, checked by machine</b>
+<nav><a href="states.html"><b>States</b></a><a href="bills.html"><b>Constitution Bills</b></a><a href="laws.html"><b>Central laws</b></a><a href="#bills">Bills</a><a href="#limits">Time limits</a><a href="#codes">Old codes</a><a href="#allbills">All Bills</a><a href="#pmb">Members&#39; Bills</a><a href="#states">State Acts</a><a href="#onday">Any day</a><a href="#repeal">Repeal</a><a href="#lookup">Look up an Act</a><a href="#trust">How sure</a></nav></div></header>
+<div class="wrap">
+<div class="hero">
+<h1>We wrote the Constitution and every central Act into Lean, and let the proofs show what is wrong.</h1>
+<p>Lean is a language whose checker accepts a statement only if it is proved. We gave it the official text of the
+Constitution as on <span id="ason"></span>, all <span id="nacts"></span> central Acts on India Code, the State and
+Union territory Acts read so far, the four Constitution Amendment Bills before Parliament, and every amending Bill since 1952
+whose text sansad.in publishes. These are the findings.</p>
+<div class="nums" id="nums"></div>
+<ol class="toc" id="toc"></ol>
+</div>
+
+<section class="f" id="bills"><div class="kicker">Finding 1 · Bills before Parliament<span class="badge b-proved">Proved in Lean</span></div>
+<h2>Both seat Bills would break the census freeze. The custody Bill and the one-election Bill break none of our tests.</h2>
+<p class="lede">We wrote <span id="ninv"></span> tests of things the Constitution says today, such as “the Lok Sabha has at most 530 members from the
+States”. Then we applied each Bill's changes to the official text, word for word, and asked Lean which tests still hold.</p>
+<div class="grid4" id="billcards"></div>
+<div class="card" style="margin-top:16px" id="billdetail"></div>
+<h3 class="sub">Half a seat</h3>
+<p class="sans" id="halfseats" style="max-width:780px"></p>
+<h3 class="sub">Twenty-nine days in every thirty</h3>
+<p class="sans" style="max-width:780px">The 130th Bill removes a Minister held in custody “for any period of thirty consecutive days”. Lean proves that
+a Minister in custody on every day but one in thirty is never removed, across a whole five-year term, while in custody on 1,766 of its 1,826 days;
+and that this is the most: any pattern of custody with no run of thirty days leaves at most 29 days in custody in every 30. Even a run of thirty
+only removes: the Bill's “Provided also” lets the same person be appointed again on release. The words are proved in all three articles the Bill
+changes (75, 164 and 239AA). <span class="soft">Proved in Lean: <code>Cases.Custody</code>.</span></p>
+<h3 class="sub">No House gets five years again</h3>
+<p class="sans" style="max-width:780px">The 129th Bill gives a House elected after an early dissolution only the “unexpired term” of the one before,
+and says the end of that period “shall operate as a dissolution”. Read literally, that is itself a dissolution before five years from the new
+House's first meeting, so it leaves an unexpired term too. Lean proves that after one early dissolution leaving <i>u</i> days, the Houses that follow
+live <i>u</i>, 1,826 − <i>u</i>, <i>u</i>, … days: each pair adds up to one five-year term and none lives five years. Whether a court would read the
+Bill this way is a question of interpretation the proof does not settle. <span class="soft">Proved in Lean: <code>Cases.UnexpiredTerm</code>.</span></p>
+<h3 class="sub">The raise that leaves you poorer</h3>
+<p class="sans" style="max-width:780px">Under the Income-tax Act, 2025, a resident individual in the new regime with a total income of ₹12 lakh pays nothing:
+the rebate in section 156(2)(a) cancels the ₹60,000 the slabs of section 202(1) would charge. Just above, clause (b) is marginal relief:
+the tax is cut to the amount by which income exceeds ₹12 lakh. Then the Finance Act, 2026 (section 3(15)) adds the Health and Education Cess,
+“4% of such income-tax”, and gives no relief against it. Lean proves that from ₹12,00,001 to ₹12,70,588 each extra rupee of income costs
+₹1.04, and that in the ₹12-16 lakh slab an income keeps less after tax than ₹12,00,000 does exactly when it is at most ₹12,73,933: 73,933
+whole-rupee incomes. With the Act's rounding to ten rupees (section 516) applied, every income from ₹12,00,125 to ₹12,73,929 keeps less, and
+none above. The same happens at each surcharge threshold, where section 3(5) relieves the surcharge but not the cess: above ₹50 lakh an income keeps
+less than ₹50 lakh does up to ₹51,71,010, above ₹1 crore up to ₹1,02,09,232, and above ₹2 crore up to ₹2,09,51,344 (these before rounding).
+The text is sansad.in's, as passed by both Houses.
+<span class="soft">Proved in Lean: <code>Cases.Cess</code>.</span></p>
+<p class="proof">Proved in <code>IndiaLaw.Constitution.Bills</code>: applying each Bill's clauses gives the text shown, and each test is proved to hold, or proved to fail, on that text.</p>
+</section>
+
+<section class="f" id="limits"><div class="kicker">Finding 2 · Time limits<span class="badge b-proved">Proved in Lean</span></div>
+<h2>Reserved seats lapsed for eleven weeks in 1980, and a law reaching back into the past restored them</h2>
+<p class="lede">Article 334 ends reserved seats in Parliament and the Assemblies after a fixed number of years, and every decade Parliament
+moves the date. The 23rd Amendment set the end at thirty years, which ran out on 25 January 1980. The 45th Amendment, which made it
+forty, received assent only on 14 April 1980, and declared itself in force from 25 January. For eleven weeks the Constitution had no
+reserved seats.</p>
+<div class="card"><svg id="a334" width="100%" viewBox="0 0 1000 280"></svg></div>
+<h3 class="sub">Every time limit of 1950, and what became of it</h3>
+<p class="sans soft" id="limlede" style="font-size:15px;max-width:780px"></p>
+<table id="limt"></table>
+<h3 class="sub">Other limits Parliament moved, and moved back</h3>
+<div id="othersun"></div>
+<p class="proof">Proved in <code>IndiaLaw.Constitution.Sunsets</code>: each Act replaces exactly the words the one before put there, with dates read from each
+Act's assent and commencement; <code>a334_1_45_revived</code> proves the deadline had passed before the 45th Amendment's assent.</p>
+</section>
+
+<section class="f" id="pending"><div class="kicker">Finding 3 · Passed, never in force<span class="badge b-read">Read from the official text, not a theorem</span></div>
+<h2>Parts of the Constitution have waited decades for a date that never came</h2>
+<p class="lede">An Amendment Act can leave a clause to start “on such date as the Government may notify”. The official print still carries these
+clauses with no date. The 44th Amendment's change to preventive detention, passed in 1978, has now waited <span id="wait22"></span> years.
+Grey bars are changes from the Emergency's 42nd Amendment that were never brought into force and were cancelled in 1979.</p>
+<div class="card"><svg id="pend" width="100%" viewBox="0 0 1000 300"></svg></div>
+<p class="proof">From the official print's footnotes, kept in <code>IndiaLaw.Constitution.Pending</code>.</p>
+</section>
+
+<section class="f" id="codes"><div class="kicker">Finding 4 · The criminal codes replaced in 2024<span class="badge b-mixed">Part proved, part reading</span></div>
+<h2>The old criminal codes are still cited in <span id="stn"></span> provisions of <span id="sta"></span> central Acts. Almost all carry over to the new codes; <span id="stdp"></span> point at something the new codes do not have.</h2>
+<p class="lede">The BNS, BNSS and BSA replaced the Penal Code, the old Criminal Procedure Code and the Evidence Act on 1 July 2024. The other Acts were not
+amended to match, and they did not need to be: section 8 of the General Clauses Act, 1897 reads a citation of a repealed provision as a citation of the
+provision that re-enacts it. That works only where the new code has a matching provision. We mapped the old codes to the new section by section and
+checked every citation against the map. <b><span id="stdp2"></span> provisions in <span id="stda"></span> Acts cite something with no successor</b>,
+so section 8 has nothing to read them as. Some were already dead before 2024: they cite Penal Code sections repealed in 1988.</p>
+<div class="card"><svg id="stdots" width="100%" viewBox="0 0 1000 270"></svg></div>
+<table style="margin-top:20px" id="deadt"><tr><th>Act and section</th><th>It cites</th><th>Why there is no successor</th></tr></table>
+<p class="proof">Proved in <code>IndiaLaw.Stale</code>: every cited section existed in its code, and every successor named exists in the new code. Whether a provision
+has a successor is a reading of both texts, recorded in <code>data/concordance/checked.tsv</code>.</p>
+</section>
+
+<section class="f" id="checked"><div class="kicker">Finding 5 · Checked by hand against the Gazette<span class="badge b-proved">Proved in Lean</span></div>
+<h2>Two provisions in force point at law that does not exist</h2>
+<div class="grid2">
+<div class="card"><h4>Company Secretaries Act, 1980</h4>
+<p style="margin:0 0 8px">Since 10 May 2022 its definition of “Register” and two rule-making powers cite sections 20A and 20B. Those sections are inserted by
+section 88 of Act 12 of 2022, and the notification that brought that Act into force (S.O. 2184(E)) left section 88 out.</p>
+<p class="proof">Proved in <code>IndiaLaw.Findings.CompanySecretaries</code>. Not proved: that no later notification exists. India Code's text of August 2026 still has no section 20A.</p></div>
+<div class="card"><h4>Constitution, Sixth Schedule, paragraph 20BA</h4>
+<p style="margin:0 0 8px">Paragraph 20BA applies only in Assam. It lists the Governor's discretion “under … sub-paragraph (3) of paragraph 9”. In Assam,
+paragraph 9 has no sub-paragraph (3): that was added only for Tripura and Mizoram, in 1988. 20BA's list copies 20BB's, where the reference is right.</p>
+<p class="proof">Proved in <code>IndiaLaw.Constitution.SixthScheduleStates</code>. Not checked: the Gazette text of Act 42 of 1995, which is not online.</p></div>
+</div>
+</section>
+
+<section class="f" id="refs"><div class="kicker">Finding 6 · References to deleted articles<span class="badge b-proved">Proved in Lean</span></div>
+<h2>The Constitution still names <span id="nom"></span> articles that no longer exist</h2>
+<p class="lede">When an article is deleted, the articles that mention it are not always changed. Lean resolves every cross-reference in the
+Constitution against the text as it stands today: <span id="nrefok"></span> resolve, and these point at an article that was deleted. Some are deliberate
+history, such as article 394 listing the articles that came into force in 1949; others, like article 312A's two references to article 314,
+deleted in 1972, name a provision that cannot apply.</p>
+<table id="omt"><tr><th>Article</th><th>Words</th><th>Points at</th></tr></table>
+<p class="proof">Proved in <code>IndiaLaw.Constitution.Omitted</code>: each cited article is marked omitted in the official print.</p>
+</section>
+
+<section class="f" id="names"><div class="kicker">Finding 7 · Names that no longer exist<span class="badge b-read">Read from the official text, not a theorem</span></div>
+<h2>The official text of <span id="olda"></span> Acts still uses <span id="oldt"></span> names of States and offices that are gone</h2>
+<p class="lede">Orissa became Odisha in 2011, Pondicherry became Puducherry in 2006, and the Governor-General left in 1950. Each renaming law says that
+old references are to be read with the new name, so these provisions still work. But the text the public reads on India Code was never updated,
+and a reader has to know the history to understand it. Some uses are proper names that kept the old form, such as the Orissa High Court.</p>
+<div class="card"><svg id="oldbars" width="100%" viewBox="0 0 1000 400"></svg></div>
+</section>
+
+<section class="f" id="fines"><div class="kicker">Finding 8 · Fines<span class="badge b-mixed">Part proved, part reading</span></div>
+<h2>Fines set decades ago were mostly never raised</h2>
+<p class="lede">Each dot is the most a court may fine under a provision of a central Act, placed by the year of the Act. Fines of ₹100 or less are red.
+Minimum fines and per-day fines are left out.</p>
+<div class="card"><svg id="finesvg" width="100%" viewBox="0 0 1000 380"></svg></div>
+<table style="margin-top:18px" id="smallt"><tr><th>Fine</th><th>Act</th><th>Section</th></tr></table>
+<p class="proof">Proved in <code>IndiaLaw.Acts.Fines</code> for every fine of ₹100 or less: its words stand in its section; Lean reads the phrase as a maximum
+(“may extend to”, “not exceeding”) and computes the amount; the words after it are not “for each day”, and the word before is not “additional” or “further”.
+The other dots are read by script.</p>
+</section>
+
+<section class="f" id="power"><div class="kicker">Finding 9 · Who holds power<span class="badge b-mixed">Part proved, part reading</span></div>
+<h2>Across central law, the Central Government holds by far the most powers</h2>
+<p class="lede">Every “may”, “shall” and “shall not” was read as a rule: who acts, and what kind of rule it is. <span id="rtot"></span> rules were read,
+and Lean checked that each one quotes its section exactly.</p>
+<div class="grid2"><div class="card"><h4>In the Constitution</h4><svg id="pw1" width="100%" viewBox="0 0 480 330"></svg></div>
+<div class="card"><h4>In all other central Acts</h4><svg id="pw2" width="100%" viewBox="0 0 480 330"></svg></div></div>
+<div class="card" style="margin-top:18px"><h4>What the rules do</h4><svg id="kinds" width="100%" viewBox="0 0 1000 84"></svg></div>
+<p class="proof">Each rule's quote is proved to stand in its section, and its kind is proved to follow from its modal word. Who a rule is about is a reading of the
+sentence, not a proof.</p>
+</section>
+
+<section class="f" id="allbills"><div class="kicker">Finding 10 · Every amending Bill since 1952<span class="badge b-mixed">Part proved, part reading</span></div>
+<h2>Each amending Bill, checked against the words of the Act it would change</h2>
+<p class="lede" id="billlede"></p>
+<div class="nums" id="billnums"></div>
+<table style="margin-top:20px" id="billt"><tr><th>Bill</th><th>Section</th><th>It quotes</th><th>Result</th></tr></table>
+<p class="proof">Proved in <code>IndiaLaw.Bills.Checks</code>: for each Bill, Lean holds the section's official India Code text and proves the quoted words
+stand in it, or occur nowhere in it (<code>occurrences = []</code>). Reading which Act a Bill amends, and its instructions, is done by
+<code>tools/bill_check.py</code>; only instructions that quote words and name one section are read. A missing word in a pending Bill may
+mean the Act was changed after the Bill was drafted: each one needs a person to read before it is called an error.</p>
+</section>
+
+<section class="f" id="pmb"><div class="kicker">Private Members' Bills<span class="badge b-read">Read from sansad.in's records, not a theorem</span></div>
+<h2 id="pmbh"></h2>
+<p class="lede" id="pmblede"></p>
+<table id="pmbt"></table>
+<h3 class="sub">What the Members asked of the Constitution</h3>
+<p class="sans" id="pmbclede" style="max-width:780px"></p>
+<div id="pmbcask"></div>
+<table id="pmbct"></table>
+<p class="proof">sansad.in lists few Bills before 1990 (52 Private Members' Bills for the whole of the 1950s), so the number that became law is a floor.</p>
+</section>
+
+<section class="f" id="states"><div class="kicker">Finding 11 · State and Union territory law<span class="badge b-read">Read from the official text, not a theorem</span></div>
+<h2>State Acts, read from India Code with the same checks as central law</h2>
+<p class="lede" id="statelede"></p>
+<table style="margin-top:20px" id="statet"><tr><th>State or UT</th><th>Acts read</th><th>Sections</th><th>Cite the repealed codes</th><th>Fines ≤ ₹100</th><th>Old names</th></tr></table>
+<p class="proof">The download from India Code is still running; this table grows with each build. Acts printed only in a regional language, or
+scanned without a text layer in a language other than English, are counted but not read.</p>
+</section>
+
+<section class="f" id="repeal"><div class="kicker">Repeal a law<span class="badge b-read">Read from the official text, not a theorem</span></div>
+<h2>Choose a central Act and see what would point at nothing</h2>
+<p class="lede" id="repeallede"></p>
+<div class="sans" style="margin:18px 0"><input id="repq" list="repl" placeholder="Type an Act, e.g. Companies Act, 2013" style="width:min(560px,100%);padding:8px">
+<datalist id="repl"></datalist></div>
+<div class="nums" id="repnums"></div>
+<table id="rept" style="margin-top:14px"></table>
+<p class="proof">An Act counts when its text carries the other Act's short title and year as India Code prints it. Acts that apply another
+without naming it, and names printed differently, are not counted. State and Union territory Acts are those read so far.</p>
+</section>
+
+<section class="f" id="powers"><div class="kicker">Who holds the powers<span class="badge b-proved">Today's counts proved in Lean</span></div>
+<h2 id="powh"></h2>
+<p class="lede" id="powlede"></p>
+<div class="card"><svg id="powsvg" width="100%" viewBox="0 0 1000 360"></svg></div>
+<table id="powt"></table>
+<p class="proof" id="powproof"></p>
+</section>
+
+<section class="f" id="write"><div class="kicker">Write a Bill<span class="badge b-proved">Checked by Lean when downloaded</span></div>
+<h2>Change an article and see which tests it breaks</h2>
+<p class="lede">Pick an article and edit its words, or edit the Bill on the right. Each side follows the other. The page checks the Bill the way
+<code>IndiaLaw.Lang</code> does: each clause's words must stand exactly once in today's official text, and a test is broken when its words no
+longer occur. The downloaded file is a Lean file; <code>lake env lean</code> proves that every clause applies and prints the tests it breaks.</p>
+<div class="card">
+<label class="sans">Article <select id="wart"></select></label> <span class="sans soft" id="wratify"></span>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:10px">
+<textarea id="wtext" spellcheck="false" style="width:100%;height:320px;font:14px/1.5 Georgia,serif"></textarea>
+<textarea id="wlean" spellcheck="false" style="width:100%;height:320px;font:12px/1.5 ui-monospace,Menlo,monospace"></textarea></div>
+<p class="sans" id="wres"></p>
+<p class="sans"><button id="wdl">Download the Bill as Lean</button> <button id="wreset">Start again</button></p>
+</div>
+<p class="proof">The page's check and Lean's are two implementations of one rule; tools/editor_agree.mjs runs the page's code on 320
+generated Bills (including Bills that must be refused, and Bills that omit cited articles or strike cited clauses) and writes what it found (applies, tests broken, references left dangling) as theorems, which Lean proves (<code>EditorAgree</code>).</p>
+</section>
+
+<section class="f" id="onday"><div class="kicker">The Constitution on any day<span class="badge b-proved">Proved in Lean</span></div>
+<h2>Pick an article and a date, and read the words then in force</h2>
+<p class="lede" id="ondaylede"></p>
+<div class="sans" style="display:flex;gap:12px;flex-wrap:wrap;margin:18px 0">
+<label>Article <select id="odart"></select></label>
+<label>Date <input type="date" id="oddate" min="1950-01-26" value="1976-06-01"></label></div>
+<div class="card" id="odtext" style="white-space:pre-wrap"></div>
+<p class="proof" id="odproof"></p>
+</section>
+
+<section class="f" id="flags"><div class="kicker">Not yet findings<span class="badge b-read">Read from the official text, not a theorem</span></div>
+<h2>What the scripts flag, before anyone has checked</h2>
+<p class="lede">These come from fixed checks of the India Code text. Some will be errors in India Code's copy rather than in the law, so none counts
+as a fault until a person checks it against the Gazette.</p>
+<table id="flagt"><tr><th>Check</th><th>Flags</th></tr></table>
+<h3 class="sub">References that, as we read the Act's structure, name a level that does not exist</h3>
+<p class="sans soft" style="font-size:14px;max-width:780px">Lean proves each of these against our model of the Act: for example, “clause (b)” inside sub-section (5) when only sub-section (1) has clauses.
+Many are ordinary drafting shorthand that a court would read sensibly, so they are not findings until checked.</p>
+<table id="wrongt"></table>
+<button class="more" id="wrongmore">Show all</button>
+</section>
+
+<section class="f" id="lookup"><div class="kicker">Look up an Act</div>
+<h2>Every central Act, with what we found in it</h2>
+<input class="s" id="q" placeholder="Search by name, e.g. Motor Vehicles, Arbitration, Hindu Marriage">
+<div class="res" id="res"></div>
+</section>
+
+<section class="f" id="trust"><div class="kicker">How sure we are</div>
+<h2>We damaged the text on purpose to see whether the checker notices</h2>
+<p class="lede">A check that accepts everything would also accept the truth. So every quote the proofs rely on was damaged in up to seven ways: moved by one
+letter, misspelt, a number changed, a word doubled. Lean has to reject every damaged copy.</p>
+<div class="nums" id="trustnums"></div>
+<p class="proof">No proof uses <code>sorry</code>, <code>native_decide</code> or an added axiom: every result is checked by Lean's kernel alone.</p>
+<p id="replay" class="proof warn"></p>
+</section>
+</div>
+<footer><div class="wrap">Sources: the Constitution of India, Legislative Department print as on <span id="ason2"></span>; India Code (official consolidated
+text of central Acts); Gazette of India copies of the Amendment Acts; Lok Sabha Bills as introduced and passed. Findings are about the law as
+printed in these sources. Generated <span id="gen"></span>.</div></footer>
+<script>
+const D=__DATA__;
+const $=id=>document.getElementById(id),fmt=n=>n.toLocaleString('en-IN');
+const tip=$('tip');
+function tipOn(e,h){tip.innerHTML=h;tip.style.display='block';tip.style.left=Math.min(e.clientX+14,innerWidth-360)+'px';tip.style.top=(e.clientY+14)+'px'}
+function tipOff(){tip.style.display='none'}
+function S(tag,a,parent,text){const e=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const k in a)e.setAttribute(k,a[k]);if(text!=null)e.textContent=text;parent.appendChild(e);return e}
+function hov(el,h){el.onmousemove=e=>tipOn(e,h);el.onmouseleave=tipOff}
+const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const ord=n=>n+(['th','st','nd','rd'][(n%100-20)%10]||['th','st','nd','rd'][n%100]||'th');
+$('ason').textContent=$('ason2').textContent=new Date(D.as_on).toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'});
+$('nacts').textContent=fmt(D.acts);$('gen').textContent=D.today;
+$('nums').innerHTML=[[D.theorems,'theorems checked by the Lean kernel'],[D.rules_total,'rules read, each quote proved to stand in its section'],
+ [D.refs_ok,'cross-references proved to point at a provision that exists'],[D.acts,'central Acts read from the official text']]
+ .map(([n,t])=>`<div><b>${fmt(n)}</b><span>${t}</span></div>`).join('');
+const toc=[['bills','Both seat Bills break the census freeze'],['limits','Reserved seats lapsed for eleven weeks in 1980'],['pending','Amendments passed but never in force'],
+ ['codes',`${fmt(D.stale.n)} citations of the repealed criminal codes`],['checked','Two provisions point at law that does not exist'],['refs','The Constitution names deleted articles'],
+ ['names',`${fmt(D.old_total)} uses of names that are gone`],['fines','Fines never raised'],['power','Who holds power'],['allbills','Every amending Bill since 1952'],['pmb','Private Members&#39; Bills'],['powers','Who holds the powers'],['write','Write a Bill'],['states','State and Union territory law'],['onday','The Constitution on any day'],['repeal','Repeal a law'],['lookup','Look up any Act']];
+$('toc').innerHTML=toc.map(([id,t],i)=>`<li><i>${i+1}</i><a href="#${id}">${t}</a></li>`).join('');
+
+// 1 Bills
+$('ninv').textContent=D.inv_total;
+function showBill(i){const b=D.bills[i];document.querySelectorAll('.bill').forEach((e,j)=>e.classList.toggle('on',i==j));
+ $('billdetail').innerHTML=`<h4>Constitution (${ord(+b.n)} Amendment) Bill: ${b.title}</h4><div class="soft sans" style="font-size:13px;margin:0 0 10px">${b.status} · changes articles ${b.arts.join(', ')}</div>`+
+ (b.broken.length?`<table><tr><th>What would stop being true</th><th>Article</th></tr>${b.broken.map(x=>`<tr><td>${x.says}</td><td>${x.art}</td></tr>`).join('')}</table>`:
+ `<p class="sans" style="margin:0;font-size:15px">All ${D.inv_total} tests still hold after this Bill: it adds new rules without changing any fact we test.</p>`)}
+$('billcards').innerHTML=D.bills.map((b,i)=>`<div class="card bill" data-i="${i}"><h4>${ord(+b.n)} Amendment Bill</h4><div class="st">${b.title}</div>
+ <div class="big ${b.broken.length?'red':'teal'}">${b.broken.length}<small> of ${D.inv_total} tests fail</small></div><div class="st" style="margin-top:6px">${b.status}</div></div>`).join('');
+document.querySelectorAll('.bill').forEach(e=>e.onclick=()=>showBill(+e.dataset.i));showBill(D.bills.length-1);
+
+// 2 Article 334
+(function(){const s=$('a334'),a=D.sunsets.find(x=>x.art=='334');if(!a)return;
+ const y0=1950,y1=2046,X=y=>40+(y-y0)/(y1-y0)*940,red=css('--red'),ink=css('--ink'),soft=css('--soft'),teal=css('--teal');
+ for(let y=1950;y<=2030;y+=10){S('line',{x1:X(y),x2:X(y),y1:28,y2:244,stroke:css('--rule')},s);S('text',{x:X(y),y:264,'text-anchor':'middle','font-size':13,fill:soft},s,y)}
+ const yr=d=>d?(+d.slice(0,4)+(+d.slice(5,7)-1)/12+(+d.slice(8,10)-1)/365):null;
+ S('text',{x:40,y:16,'font-size':12,fill:soft},s,'Each bar is the time one amendment added. The dot is the day it received assent.');
+ S('rect',{x:X(1950.07),y:32,width:X(1960.07)-X(1950.07),height:18,fill:soft,opacity:.45},s);
+ S('text',{x:X(1960.07)+6,y:46,'font-size':12,fill:ink},s,'1949 text: ten years');
+ let end=1960.07;
+ a.links.forEach((l,i)=>{const yy=58+i*26,as=yr(l.assent),ne=1950.07+(i+2)*10,late=as&&as>end+0.01;
+  const r=S('rect',{x:X(end),y:yy,width:X(ne)-X(end),height:18,fill:late?red:teal,opacity:.85},s);
+  const yrs=/eighty years/.test(l.new)||/clause \(b\)/.test(l.new)?'eighty years (SC/ST seats)':((l.new.match(/(\w+) years/)||[])[1]||'')+' years';
+  S('text',{x:X(ne)+6,y:yy+14,'font-size':12,fill:late?red:ink},s,late?`${ord(l.act)}: assent ${l.assent}, 11 weeks after the end`:`${ord(l.act)} Amendment: ${yrs}`);
+  hov(r,`<b>${ord(l.act)} Amendment</b><br>“${l.old}” → “${l.new}”<br>assent ${l.assent||'not read'} · in force ${l.force||'not read'}`);
+  if(late)S('rect',{x:X(end),y:yy-3,width:Math.max(4,X(as)-X(end)),height:24,fill:'none',stroke:red,'stroke-width':2},s);
+  if(as)S('circle',{cx:X(as),cy:yy+9,r:3.5,fill:ink},s);end=ne})})();
+$('othersun').innerHTML='<table><tr><th>Article</th><th>Changes, in order</th></tr>'+D.sunsets.filter(a=>a.art!='334').map(a=>`<tr><td>${a.art}</td><td>${a.links.map(l=>`${ord(l.act)} Amendment (${(l.assent||l.force||'').slice(0,4)}): “…${l.old.slice(-40)}” → “…${l.new.slice(-40)}”`).join('<br>')}</td></tr>`).join('')+'</table>';
+
+// 3 Pending
+(function(){const s=$('pend'),P=D.pending,now=+D.today.slice(0,4),red=css('--red'),soft=css('--soft'),ink=css('--ink'),gold=css('--gold');
+ const X=y=>130+(y-1970)/(now-1970)*780;s.setAttribute('viewBox',`0 0 1000 ${34+P.length*22}`);
+ for(let y=1970;y<=2020;y+=10)S('text',{x:X(y),y:14,'text-anchor':'middle','font-size':12,fill:soft},s,y);
+ P.forEach((p,i)=>{const yy=24+i*22;S('text',{x:120,y:yy+12,'text-anchor':'end','font-size':13,fill:ink},s,`Article ${p.art}`);
+  const r=S('rect',{x:X(p.year),y:yy+2,width:X(p.undone?1979.5:now)-X(p.year),height:13,fill:p.undone?soft:(p.year<2000?red:gold),opacity:p.undone?.35:.85},s);
+  hov(r,`<b>${p.act} Amendment, ${p.year}</b><br>${p.note}`);if(!p.undone)S('text',{x:X(now)+6,y:yy+12,'font-size':12,fill:red},s,`${now-p.year} years`)});
+ const a22=P.find(p=>p.art=='22');$('wait22').textContent=a22?now-a22.year:''})();
+
+// 4 Old codes
+$('stn').textContent=fmt(D.stale.n);$('sta').textContent=D.stale.acts;{const dp=new Set(D.stale.dead.map(d=>d.t+'|'+d.sec)),da=new Set(D.stale.dead.map(d=>d.t));$('stdp').textContent=dp.size;$('stdp2').textContent=dp.size;$('stda').textContent=da.size}
+(function(){const s=$('stdots'),cols={ipc:css('--red'),crpc:css('--blue'),iea:css('--gold'),crpc1898:css('--soft')},soft=css('--soft');
+ const X=y=>40+(y-1860)/(2026-1860)*920,bins={};
+ for(let y=1860;y<=2020;y+=20)S('text',{x:X(y),y:264,'text-anchor':'middle','font-size':12,fill:soft},s,y);
+ S('text',{x:40,y:40,'font-size':12,fill:soft},s,'One dot per citation, stacked by the year of the citing Act');
+ D.stale.dots.slice().sort((a,b)=>a.y-b.y).forEach(d=>{const k=d.y;bins[k]=(bins[k]||0)+1;
+  hov(S('circle',{cx:X(k),cy:248-bins[k]*3.3,r:1.5,fill:cols[d.c]},s),`<b>${d.a.replace(/-/g,' ').replace(/^the /,'').replace(/^./,c=>c.toUpperCase())}</b>, s.${d.s}<br>${d.r}`)});
+ const names={ipc:'Indian Penal Code',crpc:'CrPC, 1973',iea:'Evidence Act',crpc1898:'CrPC, 1898'};let lx=40;
+ for(const k in names){S('circle',{cx:lx,cy:14,r:5,fill:cols[k]},s);S('text',{x:lx+10,y:18,'font-size':13,fill:css('--ink')},s,names[k]);lx+=150}})();
+$('deadt').innerHTML+=D.stale.dead.map(d=>`<tr><td>${d.t}, s.${d.sec}</td><td class="q">${d.words}</td><td>${d.reason}</td></tr>`).join('');
+
+// 6 wrong refs
+$('nrefok').textContent=fmt(D.refs_inside);$('nom').textContent=new Set(D.omitted_refs.map(r=>r.to)).size;
+let wAll=false;function wr(){$('wrongt').innerHTML='<tr><th>Act</th><th>Where</th><th>The words</th><th>What is wrong</th></tr>'+(wAll?D.wrong:D.wrong.slice(0,8)).map(w=>`<tr><td>${w.a}</td><td>s.${w.s}</td><td class="q">${w.w}</td><td>${w.r.replace(/^as worded it names [\w-]+ /,'names ')}</td></tr>`).join('');$('wrongmore').style.display=wAll?'none':''}
+wr();$('wrongmore').onclick=()=>{wAll=true;wr()};
+$('omt').innerHTML+=D.omitted_refs.map(r=>`<tr><td>${r.src}${r.path}</td><td class="q">${r.raw}</td><td class="red">article ${r.to}, deleted</td></tr>`).join('');
+
+// 7 old names
+$('oldt').textContent=fmt(D.old_total);$('olda').textContent=D.old_acts;
+(function(){const s=$('oldbars'),O=D.old.slice(0,16),mx=O[0].n,ink=css('--ink'),red=css('--red'),soft=css('--soft');s.setAttribute('viewBox',`0 0 1000 ${O.length*25+10}`);
+ O.forEach((o,i)=>{const y=i*25+5;S('text',{x:300,y:y+15,'text-anchor':'end','font-size':14,fill:ink},s,o.was);
+  const w=(o.n/mx)*380;hov(S('rect',{x:310,y:y+3,width:w,height:16,fill:red,opacity:.8},s),`<b>${o.was}</b> → ${o.now}`);
+  S('text',{x:316+w,y:y+15,'font-size':13,fill:soft},s,`${fmt(o.n)} in ${o.acts} Acts · ${o.now.length>34?o.now.slice(0,33)+'…':o.now} since ${o.since}`)})})();
+
+// 8 fines
+(function(){const s=$('finesvg'),F=D.fines,red=css('--red'),soft=css('--soft'),ink=css('--ink');
+ const X=y=>70+(y-1850)/(2026-1850)*890,Y=r=>340-Math.log10(r)/8*320;
+ [1,10,100,1000,1e4,1e5,1e6,1e7,1e8].forEach(v=>{S('line',{x1:70,x2:960,y1:Y(v),y2:Y(v),stroke:css('--rule')},s);S('text',{x:64,y:Y(v)+4,'text-anchor':'end','font-size':12,fill:soft},s,v>=1e7?'₹'+v/1e7+' crore':v>=1e5?'₹'+v/1e5+' lakh':'₹'+fmt(v))});
+ for(let y=1860;y<=2020;y+=20)S('text',{x:X(y),y:368,'text-anchor':'middle','font-size':12,fill:soft},s,y);
+ F.forEach((f,i)=>{if(!f.y)return;const sm=f.r<=100;hov(S('circle',{cx:X(f.y)+((i*37)%9-4)*.6,cy:Y(f.r),r:sm?3.6:2.4,fill:sm?red:ink,opacity:sm?.9:.3},s),`<b>₹${fmt(f.r)}</b> · ${f.t}, s.${f.s}<br>…${f.c}`)})})();
+$('smallt').innerHTML+=D.fines.filter(f=>f.r<=100).sort((a,b)=>a.r-b.r).slice(0,12).map(f=>`<tr><td class="red">₹${f.r}</td><td>${f.t}</td><td>${f.s}</td></tr>`).join('');
+
+// 9 power
+$('rtot').textContent=fmt(D.rules_total);
+function bars(id,P){const s=$(id),mx=P[0][1],ink=css('--ink'),blue=css('--blue'),soft=css('--soft');s.setAttribute('viewBox',`0 0 480 ${P.length*27+6}`);
+ P.forEach(([a,n],i)=>{const y=i*27+4;S('text',{x:180,y:y+15,'text-anchor':'end','font-size':13,fill:ink},s,a.length>26?a.slice(0,25)+'…':a);
+  const w=n/mx*220;S('rect',{x:188,y:y+3,width:w,height:16,fill:blue,opacity:.85},s);S('text',{x:194+w,y:y+15,'font-size':12,fill:soft},s,fmt(n))})}
+bars('pw1',D.con_powers);bars('pw2',D.act_powers);
+(function(){const s=$('kinds'),K=Object.entries(D.kinds).sort((a,b)=>b[1]-a[1]),tot=K.reduce((a,b)=>a+b[1],0);
+ const col={duty:css('--teal'),power:css('--blue'),definition:css('--soft'),prohibition:css('--red'),establishes:css('--gold'),saving:'#8a7f6a',right:'#7a4c8b',penalty:'#c0582f'};
+ const label={duty:'must',power:'may',prohibition:'must not',definition:'defines',establishes:'sets up a body',saving:'saves earlier law',right:'gives a right',penalty:'punishes'};let x=0;
+ K.forEach(([k,n])=>{const w=n/tot*1000;hov(S('rect',{x,y:8,width:Math.max(w-1,0.5),height:40,fill:col[k]||css('--soft')},s),`<b>${label[k]||k}</b>: ${fmt(n)} rules`);
+  if(w>80)S('text',{x:x+4,y:68,'font-size':13,fill:css('--ink')},s,`${label[k]||k} ${Math.round(n/tot*100)}%`);x+=w})})();
+
+// flags
+$('flagt').innerHTML+=D.flags.map(([k,n])=>`<tr><td>${k}</td><td>${fmt(n)}</td></tr>`).join('');
+
+// lookup
+function look(){const q=$('q').value.toLowerCase().trim();const L=(q?D.lookup.filter(x=>x.t.toLowerCase().includes(q)):D.lookup).slice(0,25);
+ $('res').innerHTML=L.map(x=>{const i=D.lookup.indexOf(x),on=Object.values(x.o).reduce((a,b)=>a+b,0);
+  return `<div class="row" data-i="${i}"><span>${x.t}</span><span class="soft">${[x.r&&fmt(x.r)+' rules',x.nf&&x.nf+' flags',on&&on+' old names',x.st&&x.st+' old-code citations'].filter(Boolean).join(' · ')}</span></div><div class="det" id="d${i}" style="display:none"></div>`}).join('');
+ document.querySelectorAll('.res .row').forEach(r=>r.onclick=()=>{const i=+r.dataset.i,x=D.lookup[i],d=$('d'+i);if(d.style.display=='block'){d.style.display='none';return}
+  d.innerHTML=(x.r?`<p>${fmt(x.r)} rules read; each quote proved to stand in its section.</p>`:'')+
+  (x.st?`<p>${x.st} citations of the repealed criminal codes.</p>`:'')+
+  (Object.keys(x.o).length?`<p>Old names: ${Object.entries(x.o).map(([k,v])=>`<span class="pill">${k} ×${v}</span>`).join('')}</p>`:'')+
+  (x.fi.length?`<p>Fines: ${x.fi.map(f=>`<span class="pill">s.${f[1]} ₹${fmt(f[0])}${f[2]?' per day':''}</span>`).join('')}</p>`:'')+
+  (x.f.length?`<table><tr><th>Check</th><th>Where</th><th>Words</th><th></th></tr>${x.f.map(f=>`<tr><td>${f[0]}</td><td>s.${f[1]}</td><td class="q">${f[2]}</td><td>${f[3]=='proved'?'<span class="pill p">proved</span>':'<span class="pill">flag</span>'}</td></tr>`).join('')}</table>`:'')||'<p>Nothing found.</p>';
+  d.style.display='block'})}
+$('q').oninput=look;look();
+
+// trust
+$('trustnums').innerHTML=[[D.mutants,'damaged copies of quotes, all rejected'],[D.survivors,'damaged copies that got through'],[D.quotes,'Constitution quotes the proofs rely on'],[D.theorems,'theorems, none using sorry or axioms']]
+ .map(([n,t])=>`<div><b>${fmt(n)}</b><span>${t}</span></div>`).join('');
+if(D.replay)$('replay').innerHTML=`<b>The 1949 text, worked back from today's.</b> Starting from today's official print and undoing each Amendment Act's change, last Act first, we rebuilt ${fmt(D.replay.proved)} of the ${fmt(D.replay.in_force)} articles in force as they stood in 1950, or as inserted later.${D.replay.s7?` The same is done for the Seventh Schedule: ${fmt(D.replay.s7)} of its ${fmt(D.replay.s7_in_force)} entries in force (Union, State and Concurrent Lists), ${D.replay.s56||0} of the 35 paragraphs of the Fifth and Sixth Schedules (Scheduled and Tribal Areas) in force, whose 1950 words agree with the transcription, the Eighth Schedule's list of languages (from 14 in 1950 to 22, through the 21st, 71st, 92nd and 96th Amendments), and the Ninth to Twelfth Schedules, inserted whole or in batches of entries (${fmt(D.replay.sx)} of their ${fmt(D.replay.sx_in_force)} paragraphs and entries, each dated by the footnote that inserted it); so ${fmt(D.replay.proved+D.replay.s7+D.replay.sx+(D.replay.s8||0)+(D.replay.s56||0))} provisions in all.`:''} Those from 1950 agree with the 1949 text (both scans of the Government's 1949 print, or Wikisource's proofread transcription of the signed original); those inserted later have the inserting Act's words (or, by the footnote route, the words the print marks as inserted). ${D.replay.fn+D.replay.fn_ins?`Where we do not yet read the Act, ${D.replay.fn} articles were worked back to 1950 and ${D.replay.fn_ins} to their insertion by the print's own footnotes ("Ins. by … s. 2 (w.e.f. …)"), and kept only where the 1949 text agrees.`:''} Lean proves that the Acts' changes, applied in order of their dates, turn those words into today's print exactly (${D.replay.changed} of them were changed since 1950). For ${D.replay.stops} articles an Act replaced or omitted words without quoting them, so their earlier text is not yet rebuilt; ${D.replay.differ} differ from the 1949 scans, mostly where we have not yet read a change (some were made by Acts other than Amendment Acts); ${D.replay.noscan} could not be found in the scans. We report no printing mistake until a person has checked it against both scans and the Act.`;
+
+// Repeal a law
+(()=>{const R=D.repeal;if(!R){$('repeal').style.display='none';return}
+ const byT=Object.fromEntries(R.acts.map((a,n)=>[a[1],n]));const nst=R.counts.states.length;
+ const named=R.acts.filter(a=>a[2].length).length;
+ $('repeallede').innerHTML=`We searched all ${fmt(R.counts['central acts'])} central Acts and ${fmt(R.counts['documents read']-R.counts['central acts'])} State and Union territory Acts (${nst} States/UTs so far) for the names of the central Acts. ${fmt(named)} central Acts are named by at least one other Act.`;
+ $('repl').innerHTML=R.acts.map(a=>`<option value="${a[1]}">`).join('');
+ const show=()=>{const n=byT[$('repq').value];if(n===undefined)return;const a=R.acts[n];
+  const first=a[2],c=first.filter(([d])=>R.docs[d][0]==='central'),st=first.filter(([d])=>R.docs[d][0]!=='central');
+  const second=new Set();for(const [d] of c){const r=R.row[d];if(r>=0)for(const [d2] of R.acts[r][2])if(!first.some(x=>x[0]===d2)&&R.docs[d2][1]!==a[1])second.add(d2)}
+  $('repnums').innerHTML=[[c.length,'central Acts name it'],[st.length,'State and UT Acts name it'],[second.size,'more Acts name one of those']].map(([x,t])=>`<div><b>${fmt(x)}</b><span>${t}</span></div>`).join('');
+  $('rept').innerHTML='<tr><th>Act that names it</th><th>Where</th><th>First section</th></tr>'+first.slice(0,300).map(([d,s])=>`<tr><td>${R.docs[d][1]}</td><td>${R.docs[d][0]==='central'?'Central':R.docs[d][0].replace(/-/g,' ')}</td><td>s. ${s}</td></tr>`).join('')};
+ $('repq').onchange=show;$('repq').oninput=show;$('repq').value='Code of Civil Procedure, 1908';show()})();
+
+// Time limits of 1950
+(()=>{const L=D.limits;if(!L)return;const st=L.filter(r=>r.today==='stands').length;
+ $('limlede').innerHTML=`The Constitution of 1950 set ${L.length} periods counted from its commencement, in ${new Set(L.map(r=>r.art)).size} articles. Every one has run out. The words of ${st} are still printed today; Lean proves for each whether its words stand in today's text, and for ${L.filter(r=>r.exact).length} it also proves the 1950 words (the rest are read from the 1949 scan). Proved in Lean: <code>Cases.Limits1949</code>.`;
+ const T={stands:'still printed, spent',gone:'changed or removed',"article omitted":'article omitted'};
+ $('limt').innerHTML='<tr><th>Article</th><th>The words of 1950</th><th>Ran out</th><th>Today</th></tr>'+L.map(r=>`<tr><td>${r.art}</td><td class="q">“${r.words}”${r.exact?'':' <span class="soft">(scan)</span>'}</td><td>${r.ended.slice(0,4)}</td><td>${T[r.today]}</td></tr>`).join('')})();
+// Private Members' Bills
+(()=>{const P=D.pmb;if(!P)return;
+ $('pmbh').textContent=`${fmt(P.total)} Private Members' Bills since 1952; ${P.law.length} recorded as law, the last in ${Math.max(...P.law.map(l=>+(l.assent||'0').slice(-4)))}`;
+ $('pmblede').innerHTML=`Members who are not Ministers may bring their own Bills. sansad.in lists ${fmt(P.total)} of them. It records ${P.law.length} as having become Acts; ${P.passed_one_house.length} more passed one House only (${P.passed_one_house.join('; ')}). Of ${fmt(P.constitution)} Private Members' Bills to amend the Constitution, ${P.constitution_law?P.constitution_law+" became law":"none became law"}.`;
+ $('pmbt').innerHTML='<tr><th>Bill</th><th>Introduced</th><th>Act</th><th>In India Code today</th></tr>'+P.law.map(l=>`<tr><td>${l.bill}</td><td>${l.house}, ${l.year}</td><td>No. ${l.act_no}, assent ${l.assent}</td><td>${l.in_force||'-'}</td></tr>`).join('')})();
+
+// What Private Members' constitutional Bills ask
+(()=>{const C=D.pmbc;if(!C)return;const n=C.counts;
+ $('pmbclede').innerHTML=`sansad.in lists ${fmt(n.bills)} Private Members' Bills to amend the Constitution (Orders excluded). We hold the introduced text of ${fmt(n['text held'])} so far, and the same reader and applier used for the Government's Bills read the instructions of ${fmt(n.read)}. Applied to today's official text, ${fmt(n.applies)} fit it in full and ${fmt(n['applies in part'])} in part; the rest change words or clauses that are no longer there, because the Constitution has moved on since, or give instructions the reader does not yet follow. ${n['breaks an invariant']} would break one of the rules this site tests (below); Lean proves each break. The articles Members most often asked to change or insert (21B and 16A are new articles), by the titles of all ${fmt(n.bills)}:`;
+ $('pmbcask').innerHTML='<p class="sans soft" style="max-width:780px">'+C.most_asked.slice(0,20).map(([a,k])=>`${/^[0-9]/.test(a)?'art. ':''}${a} (${k})`).join(' · ')+'</p>';
+ $('pmbct').innerHTML='<tr><th>Bill</th><th>Introduced by</th><th>Changes</th><th>Would break</th></tr>'+C.breaks.map(b=>`<tr><td>${b.bill}<br><span class="soft">${b.house} No. ${b.no}, ${b.status.toLowerCase()}</span></td><td>${b.member||''}</td><td>${b.touched.join(', ')}</td><td>${b.breaks.map(x=>'<code>'+x+'</code>').join(' ')}</td></tr>`).join('')+'<tr><td colspan="4" class="soft">Proved in Lean: <code>Bills.Members</code> (each Bill replayed on today\'s words; each break proved by the rule\'s words occurring nowhere in the result).</td></tr>'})();
+// Who holds the powers, day by day
+(()=>{const P=D.powers;if(!P)return;const S=P.series,T=P.today_proved||{},sh=P.share_today||{};
+ const first=n=>(S[n].may[0]||[0,0])[1], now=n=>T[n+'|may']||0;
+ const names=Object.keys(S).filter(n=>now(n)||first(n)).sort((a,b)=>now(b)-now(a));
+ const top=names.slice(0,5), cols=['#b3261e','#1f5fa8','#2e7d32','#8a5a00','#6b4fa0'];
+ const grow=names.slice().sort((a,b)=>(now(b)-first(b))-(now(a)-first(a)))[0];
+ const lab={"State Legislature":"State legislatures"};$('powh').textContent=`Since 1950 ${lab[grow]||'the '+grow} gained the most powers, from ${first(grow)} to ${now(grow)}; the President holds the most, ${now('President')}`;
+ $('powlede').innerHTML=`A power here is a rule that names its holder just before “may” (“the President may”, “Parliament may by law”); a duty, before “shall”. We counted them in the text in force on every day since 26 January 1950. The President held ${first('President')} powers in 1950 and holds ${now('President')} today; Parliament ${first('Parliament')} and ${now('Parliament')}; State legislatures ${first('State Legislature')} and ${now('State Legislature')}, most of the rise in April 1993, when the Panchayats were added (an Act brought into force on a date the Government notified is dated here by its assent).`;
+ const svg=$('powsvg'),W=1000,H=360,x0=60,x1=980,y0=320,y1=20,d0=19500126,dN=+String(D.today||'').replace(/-/g,'')||20261210;
+ const yr=d=>Math.floor(d/10000)+((Math.floor(d/100)%100)-1)/12, X=d=>x0+(yr(d)-1950)/(yr(dN)-1950)*(x1-x0);
+ const mx=Math.max(...top.map(now),...top.map(n=>Math.max(...S[n].may.map(v=>v[1]))));const Y=v=>y0-(v/mx)*(y0-y1);
+ let g='';for(let y=1950;y<=2020;y+=10)g+=`<line x1="${X(y*10000+101)}" x2="${X(y*10000+101)}" y1="${y1}" y2="${y0}" stroke="#ddd"/><text x="${X(y*10000+101)}" y="${y0+18}" font-size="12" text-anchor="middle" fill="#777">${y}</text>`;
+ top.forEach((n,i)=>{const pts=S[n].may;let dd=`M${X(pts[0][0])},${Y(pts[0][1])}`;for(let k=1;k<pts.length;k++)dd+=`H${X(pts[k][0])}V${Y(pts[k][1])}`;dd+=`H${X(dN)}`;
+  g+=`<path d="${dd}" fill="none" stroke="${cols[i]}" stroke-width="2.2"/><text x="${X(dN)+4}" y="${Y(pts[pts.length-1][1])+4}" font-size="12" fill="${cols[i]}" text-anchor="end" dy="-6">${n} ${pts[pts.length-1][1]}</text>`});
+ svg.innerHTML=g;
+ $('powt').innerHTML='<tr><th>Office</th><th>Powers (“may”) 1950</th><th>today</th><th>Duties (“shall”) 1950</th><th>today</th></tr>'+names.map(n=>`<tr><td>${n}</td><td>${first(n)}</td><td><b>${now(n)}</b></td><td>${(S[n].shall[0]||[0,0])[1]}</td><td>${T[n+'|shall']||0}</td></tr>`).join('');
+ $('powproof').innerHTML=`Today's counts are proved in Lean, phrase by phrase in each article of the official text (<code>Cases.Powers</code>). The days before are read: ${P.tiers.exact} articles from <code>Replay1950</code>, whose every version Lean proves, and ${P.tiers.approximate} from the 1950 scan up to the last Amendment Act that changed them (dated from the print's notes or the Act itself), today's text from then. ${sh.exact||0} of today's ${(sh.exact||0)+(sh.approximate||0)} rules are in articles with the exact history. Left out of the chart because no source we hold dates them: articles ${(P.undated_inserted||[]).join(', ')}.`})();
+// Write a Bill
+/*ENGINE*/
+const ENG=(()=>{const enc=new TextEncoder(),dec=new TextDecoder();
+ const occ=(t,w)=>{const a=enc.encode(t),b=enc.encode(w),r=[];if(!b.length)return r;
+  outer:for(let p=0;p+b.length<=a.length;p++){for(let k=0;k<b.length;k++)if(a[p+k]!==b[k])continue outer;r.push(p)}return r};
+ const splice=(t,p,o,n)=>{const a=enc.encode(t),ob=enc.encode(o).length;return dec.decode(a.slice(0,p))+n+dec.decode(a.slice(p+ob))};
+ const apply=(t,c)=>{if(c.op==='substitute')return c.text;const w=c.op==='after'?c.anchor:c.old,o=occ(t,w);if(o.length!==1)return null;
+  if(c.op==='replace')return splice(t,o[0],c.old,c.new);if(c.op==='strike')return splice(t,o[0],c.old,'');
+  return splice(t,o[0]+enc.encode(c.anchor).length,'',c.new)};
+ const result=(bill,art,base)=>bill.filter(c=>c.art===art).reduce((acc,c)=>acc===null?null:apply(acc,c),base);
+ const applies=(bill,texts)=>bill.every(c=>result(bill,c.art,texts[c.art])!==null);
+ const broken=(bill,tests,texts)=>tests.filter(t=>{if(!bill.some(c=>c.art===t.art))return !occ(texts[t.art],t.words).length;
+  const x=result(bill,t.art,texts[t.art]);return x===null||!occ(x,t.words).length}).map(t=>t.id);
+ const q=s=>'"'+s.replace(/\\/g,'\\\\').replace(/"/g,'\\"')+'"';
+ const lean=(name,title,bill)=>`bill ${name} ${q(title)} where\n`+bill.map(c=>`  in a${c.art} `+(c.op==='replace'?`replace ${q(c.old)} with ${q(c.new)}`:c.op==='strike'?`strike ${q(c.old)}`:c.op==='after'?`after ${q(c.anchor)} insert ${q(c.new)}`:`substitute ${q(c.text)}`)).join('\n');
+ const dangling=(bill,refs,heads,texts)=>Object.keys(refs).sort().flatMap(a=>{if(!bill.some(c=>c.art===a))return[];const x=result(bill,a,texts[a]);if(x===null)return[];
+  const h=enc.encode(heads[a]),xb=enc.encode(x);let starts=h.length<=xb.length;for(let k=0;starts&&k<h.length;k++)if(xb[k]!==h[k])starts=false;
+  return starts?refs[a].filter(([l])=>l&&!occ(x,l).length).map(r=>r[1]):refs[a].map(r=>r[1])});
+ return {occ,apply,result,applies,broken,dangling,lean,q}})();
+/*END ENGINE*/
+(()=>{const E=D.editor;if(!E)return;const sel=$('wart'),tx=$('wtext'),ln=$('wlean');
+ sel.innerHTML=E.order.map(a=>`<option>${a}</option>`).join('');sel.value='326';
+ // the smallest clause that turns the old text into the new: common ends trimmed to word edges, widened until unique
+ const diff=(art,a,b)=>{if(a===b)return[];let i=0;while(i<a.length&&i<b.length&&a[i]===b[i])i++;let j=0;while(j<a.length-i&&j<b.length-i&&a[a.length-1-j]===b[b.length-1-j])j++;
+  while(i>0&&/\S/.test(a[i-1]))i--;while(j>0&&/\S/.test(a[a.length-j]))j--;
+  for(;;){const o=a.slice(i,a.length-j),n=b.slice(i,b.length-j);
+   if(o&&ENG.occ(a,o).length===1)return[{art,op:n?'replace':'strike',old:o,new:n}];
+   if(!o&&i>0){const an=a.slice(Math.max(0,i-40),i);if(ENG.occ(a,an).length===1)return[{art,op:'after',anchor:an,new:n}]}
+   if(i===0&&j===0)return[{art,op:'substitute',text:b}];
+   if(i>0){i--;while(i>0&&/\S/.test(a[i-1]))i--}else{j--;while(j>0&&/\S/.test(a[a.length-j]))j--}}};
+ const parse=s=>{const out=[];const re=/in a(\S+)\s+(replace|strike|after|substitute)\s+("(?:[^"\\]|\\.)*")(?:\s+(with|insert)\s+("(?:[^"\\]|\\.)*"))?/g;let m;
+  while((m=re.exec(s))){const u=JSON.parse(m[3]),v=m[5]?JSON.parse(m[5]):'';out.push(m[2]==='replace'?{art:m[1],op:'replace',old:u,new:v}:m[2]==='strike'?{art:m[1],op:'strike',old:u}:m[2]==='after'?{art:m[1],op:'after',anchor:u,new:v}:{art:m[1],op:'substitute',text:u})}return out};
+ let bill=[];
+ const show=()=>{const a=sel.value,why=E.ratify[a]||E.maybe[a];$('wratify').textContent=why?(E.ratify[a]?'Needs ratification by half the States: ':'')+why:'';
+  const ok=ENG.applies(bill,E.art),br=ok?ENG.broken(bill,E.tests,E.art):[];
+  const touch=[...new Set(bill.map(c=>c.art))],need=touch.filter(x=>E.ratify[x]);
+  $('wres').innerHTML=!bill.length?'No change yet.':!ok?'<b>Lean would refuse this Bill:</b> a clause\'s words do not stand exactly once in the article.':
+   (br.length?`<b>Breaks ${br.length} of ${E.tests.length} tests:</b> `+br.map(id=>{const t=E.tests.find(x=>x.id===id);return `<code>${id}</code> (art. ${t.art}: ${t.means})`}).join('; '):`Breaks none of the ${E.tests.length} tests.`)+
+   (need.length?` Needs ratification by half the States (art. 368(2)), for art. ${need.join(', ')}.`:'')+
+   (ok&&bill.length?(()=>{const d=ENG.dangling(bill,E.refs,E.heads,E.art);return d.length?`<br><b>Would leave ${d.length} reference${d.length>1?'s':''} pointing at nothing</b> (<code>#lint</code>): `+d.join('; '):' No reference would point at nothing (<code>#lint</code>).'})():'')};
+ const fromText=()=>{const a=sel.value;bill=bill.filter(c=>c.art!==a).concat(diff(a,E.art[a],tx.value));ln.value=ENG.lean('MyBill','My Bill',bill);show()};
+ const fromLean=()=>{bill=parse(ln.value);const a=sel.value,r=ENG.result(bill,a,E.art[a]);if(r!==null)tx.value=r;show()};
+ const load=()=>{const a=sel.value,r=ENG.result(bill,a,E.art[a]);tx.value=r===null?E.art[a]:r;ln.value=ENG.lean('MyBill','My Bill',bill);show()};
+ sel.onchange=load;tx.oninput=fromText;ln.oninput=fromLean;$('wreset').onclick=()=>{bill=[];load()};
+ $('wdl').onclick=()=>{const f=`import IndiaLaw.Charter\n\n/-! Written in the editor at the site. Check it inside the project: lake env lean MyBill.lean -/\nopen IndiaLaw.Lang\n\n${ENG.lean('MyBill','My Bill',bill)}\n\n#test MyBill\n#lint MyBill\n`;
+  const u=URL.createObjectURL(new Blob([f],{type:'text/plain'}));const l=document.createElement('a');l.href=u;l.download='MyBill.lean';l.click()};
+ load()})();
+// Half a seat
+(()=>{const H=D.half;if(!H)return;
+ $('halfseats').innerHTML=`The 132nd Bill's new article 334A orders “an increase of fifty per cent.” in the seats of each State and Union territory, in the Lok Sabha and in each Assembly. Fifty per cent more than an odd number is not a whole number. Under the Representation of the People Act, 1950, <b>${H.ls.length} of ${H.ls_n}</b> States and Union territories have an odd number of Lok Sabha seats (${H.ls.join(', ')}), and <b>${H.la.length} of ${H.la_n}</b> Assemblies have an odd number of seats (${H.la.join(', ')}; Jammu and Kashmir as India Code prints it, 83). For those, the increase cannot be met exactly, and the Bill gives no rule for rounding. Rounded either way, the numbers fit the caps the same Bill sets (815 and 35 in the Lok Sabha, 650 in an Assembly); only Sikkim's Assembly, at 48, falls below sixty, and article 371F(a) sets its floor at thirty. <span class="soft">Proved in Lean: <code>Cases.HalfSeats</code>.</span>`})();
+
+// The Constitution on any day
+(()=>{const R=D.onday;if(!R){$('onday').style.display='none';return}
+ const V=Object.fromEntries(R.versions),arts=R.versions.map(x=>x[0]);
+ $('ondaylede').innerHTML=`For ${fmt(arts.length)} articles and Seventh Schedule entries changed since 1950, Lean proves the exact words in force before each change and after the last one: the 1950 words come from undoing every Amendment Act (or the print's own footnotes) from today's official print, and agree with the 1949 text. ${fmt(R.unchanged)} more are proved unchanged since 1950.`;
+ const SN={5:'Fifth',6:'Sixth',8:'Eighth',9:'Ninth',10:'Tenth',11:'Eleventh',12:'Twelfth'};const lab=a=>{const m=a.match(/^S7_(I{1,3})_(.+)$/);if(m)return `Seventh Schedule, List ${m[1]}, entry ${m[2]}`;const x=a.match(/^S(\d+)_(.+)$/);return x?(x[1]==='8'?'Eighth Schedule (languages)':`${SN[x[1]]} Schedule, ${x[1]==='9'||x[1]==='11'||x[1]==='12'?'entry':'paragraph'} ${x[2]}`):`Article ${a}`};
+ $('odart').innerHTML=arts.map(a=>`<option value="${a}">${lab(a)}</option>`).join('');
+ const show=()=>{const a=$('odart').value,d=+$('oddate').value.replaceAll('-','');const v=V[a];let k=-1;
+  for(let i=0;i<v.length;i++)if(v[i][0]<=d)k=i;
+  if(d<19500126||k<0){$('odtext').textContent='The Constitution was not yet in force.';$('odproof').textContent='';return}
+  const t=v[k][1];$('odtext').textContent=t===null?`${lab(a)} was not yet in the Constitution.`:t;
+  const nx=v[k+1];$('odproof').innerHTML=nx?`Proved in Lean: <code>Replay1950.a${a}_before_${nx[0]}</code> (these words were changed on ${nx[0].toString().replace(/(\d{4})(\d\d)(\d\d)/,'$3-$2-$1')}).${R.from_scan[a]?` The 1950 words of ${R.from_scan[a].join('; ')}, which an Act replaced without quoting them, are as both 1949 scans read them.`:''}`:`Proved in Lean: <code>Replay1950.a${a}_replays</code> (today's official print).`};
+ $('odart').onchange=show;$('oddate').onchange=show;$('odart').value=arts.includes('74')?'74':arts[0];show()})();
+
+// 10 Every amending Bill
+(function(){const b=D.billchk;if(!b){$('allbills').style.display='none';return}
+ const c=b.counts,g=k=>c[k]||0;
+ $('billlede').innerHTML=`sansad.in lists <b>${fmt(b.listed)}</b> Bills in the two Houses since 1952. For each amending Bill that is pending or became an Act,
+ and whose text we have, we read the instructions that quote words (“for the words A, the words B shall be substituted”) and looked for those words in
+ today's official text of the section. A pending Bill must find its old words; an Act's new words should now stand.`;
+ $('billnums').innerHTML=[[b.checked,'amending Bills checked'],[g('old words stand')+g('new words stand'),'quoted words found where the Bill says'],
+  [g('old words missing'),'pending-Bill quotes the Act does not contain'],[g("new words not in today's India Code text"),'enacted changes whose words are not in today\'s text: changed again by a later Act, or not consolidated (not checked by a person)']]
+  .map(([n,t])=>`<div><b>${fmt(n)}</b><span>${t}</span></div>`).join('');
+ if(!b.rows.length)$('billt').innerHTML+=`<tr><td colspan="4" class="soft">No pending Bill, among those whose text we have read so far, quotes words that are not in the Act it amends.</td></tr>`;
+ $('billt').innerHTML+=b.rows.slice(0,200).map(r=>`<tr><td>${r.b}<div class="soft" style="font-size:13px">${r.h}, No. ${r.no} · ${r.st||''}</div></td><td>${r.a}, s. ${r.s}</td>
+  <td class="q">“${r.old}”</td><td class="red">not in the Act's text: to be read by a person</td></tr>`).join('')})();
+
+// 11 States
+(function(){const s=D.states;if(!s){$('states').style.display='none';return}
+ const t=s.total;
+ $('statelede').innerHTML=`So far <b>${fmt(t.acts)}</b> State and Union territory Acts (${fmt(t.sections)} sections) have been read. <b>${fmt(t.old_code_citations)}</b>
+ provisions in ${fmt(t.old_code_acts)} of them still name the Penal Code, the old Criminal Procedure Code or the Evidence Act, which Parliament replaced in 2024. Whether such a citation now reads as the new code depends on the State's own General Clauses Act, which we have not yet checked.`;
+ $('statet').innerHTML+=s.by.map(([n,v])=>`<tr><td>${n}</td><td>${fmt(v.acts)}</td><td>${fmt(v.sections)}</td><td>${fmt(v.old_code_citations)} in ${fmt(v.old_code_acts)} Acts</td>
+  <td>${fmt(v.small_fines)}</td><td>${fmt(v.old_names)}</td></tr>`).join('')})();
+</script></body></html>

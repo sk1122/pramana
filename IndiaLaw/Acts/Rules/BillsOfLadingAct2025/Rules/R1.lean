@@ -1,0 +1,35 @@
+import IndiaLaw.Acts.Rules.BillsOfLadingAct2025.RuleKinds
+
+namespace IndiaLaw.Acts.Rules.BillsOfLadingAct2025
+open IndiaLaw.Txt
+
+def R1_s1 : T := txt!"(1) This Act may be called the Bills of Lading Act, 2025. (2) It shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoint."
+def R1_s2 : T := txt!"(1) Every consignee of goods named in a bill of lading and every endorsee of a bill of lading, to whom the property in the goods therein mentioned shall pass, upon or by reason of such consignment or endorsement, shall have transferred to and vested in him all rights of suit, and be subject to the same liabilities in respect of such goods as if the contract contained in the bill of lading had been made with such consignee or endorsee."
+def R1_s3 : T := txt!"Nothing contained in this Act shall prejudice or affect–– (a) any right of stoppage in transit; or (b) any right to claim freight against the original shipper or owner; or (c) any liability of the consignee or endorsee by reason or in consequence of his being such consignee or endorsee, or of his receipt of the goods by reason or in consequence of such consignment or endorsement."
+def R1_s4 : T := txt!"(1) Every bill of lading in the hands of a consignee or endorsee for valuable consideration, representing goods to have been shipped on board a vessel, shall be conclusive evidence of such shipment as, against the master or other person signing the same, notwithstanding that such goods or some part thereof may not have been so shipped: Provided that the master or other person so signing may exonerate himself in respect of such misrepresentation, by showing that it was caused without any default on his part, and wholly by the fraud of the shipper, or of the holder, or some person under whom the holder claims. (2) Nothing in sub-section (1) shall apply where the holder of the bill of lading shall have had actual notice at the time of receiving such bill of lading that the goods had not been laden on board."
+def R1_s5 : T := txt!"The Central Government may give such directions, as it may deem necessary, for carrying out all or any of the provisions of this Act."
+def R1_s6 : T := txt!"(1) The Indian Bills of Lading Act, 1856 (9 of 1856) is hereby repealed. (2) Notwithstanding the repeal of the Act referred to in sub-section (1), it shall not affect,–– (a) the previous operation of the Act so repealed or anything done or any action taken or purported to have been or taken or suffered thereunder under the Act so repealed; or (b) any right, privilege, obligation or liability acquired, accrued or incurred under the Act so repealed; or (c) the operation of any rule, notification, order, notice or direction issued, or exemption granted thereunder, in so far as it is not inconsistent with the provisions of this Act, and shall be in force until it is repealed or superseded under the corresponding provisions of this Act; or (d) any penalty incurred in respect of any contravention under the Act so repealed; or (e) any proceeding or remedy in respect of any such right, privilege, obligation, liability, penalty as aforesaid, and any such proceeding or remedy may be instituted, continued or enforced, and any such penalty may be imposed as if that Act had not been repealed; (f) the reference made to the repealed Act under any other legislation, rule, order, or any other legal instrument and any such reference shall, in so far as it is not inconsistent with the provisions of this Act, be construed as a reference to this Act or its corresponding provisions. (3) Without prejudice to the provisions of sub-section (2), the provisions of section 6 of the General Clauses Act, 1897 (10 of 1897) shall apply with regard to the effect of repeal. STATEMENT OF OBJECTS AND REASONS The Indian Bills of Lading Act, 1856 (the said Act) was enacted to amend the Law relating to Bills of Lading with a view to address two aspects, namely,–– (a) transferring of all rights in respect of the contract contained in the bill of lading along with the property to the consignee or endorsee of the bill of lading; and (b) ensuring that a transferred bill of lading in the hands of a bona fide holder be treated as conclusive evidence of the goods being laden on board. 2. Since endorsement of rights over bills of lading is an important aspect of its use in carriage of goods by sea, the provisions of the said Act have extensive commercial applicability and is crucial to determine the transfer of rights of suit and liabilities to endorsees and consignees to whom any bill of lading has been transferred. 3. Though the substantive aspects of the said Act continue to remain relevant, being a pre independence statute, it is imperative that the provisions of the said Act require to be revisited without changing the substance or spirit of the said Act, so as to bring it in line with modern legislations in order to facilitate simplification and ease of understanding. Further, a new provision is proposed to be incorporated to empower the Central Government to issue directions to carry out the provisions of the proposed legislation. 4. Accordingly, it is proposed to repeal and reenact the said Act with a new legislation and for the said purpose, to introduce the Bills of Lading Bill, 2024 in Parliament. 5. The Bill seeks to achieve the above objectives. SARBANANDA SONOWAL. N EW D ELHI; The 6th August, 2024."
+
+def rulesR1 : List Rule := [
+  ⟨R1_s1, 13, txt!"may", txt!"may", .power, .nobody, .centralGovernment, 1⟩,
+  ⟨R1_s1, 65, txt!"shall", txt!"shall", .duty, .nobody, .centralGovernment, 1⟩,
+  ⟨R1_s2, 147, txt!"shall", txt!"shall", .duty, .nobody, .nobody, 1⟩,
+  ⟨R1_s2, 213, txt!"shall", txt!"shall", .duty, .nobody, .nobody, 1⟩,
+  ⟨R1_s3, 30, txt!"shall", txt!"shall", .duty, .nobody, .nobody, 1⟩,
+  ⟨R1_s3, 111, txt!"right to", txt!"right to", .right, .nobody, .nobody, 1⟩,
+  ⟨R1_s4, 152, txt!"shall", txt!"shall", .duty, .nobody, .person, 1⟩,
+  ⟨R1_s4, 230, txt!"person signing the same, notwithstanding that such goods or some part thereof may not", txt!"may not", .prohibition, .person, .nobody, 1⟩,
+  ⟨R1_s4, 372, txt!"person so signing may", txt!"may", .power, .person, .nobody, 1⟩,
+  ⟨R1_s4, 579, txt!"person under whom the holder claims. (2) Nothing in sub-section (1) shall", txt!"shall", .duty, .person, .nobody, 1⟩,
+  ⟨R1_s4, 698, txt!"shall", txt!"shall", .duty, .nobody, .nobody, 1⟩,
+  ⟨R1_s5, 0, txt!"The Central Government may", txt!"may", .power, .centralGovernment, .nobody, 1⟩,
+  ⟨R1_s6, 150, txt!"shall not", txt!"shall not", .prohibition, .nobody, .nobody, 1⟩,
+  ⟨R1_s6, 645, txt!"shall", txt!"shall", .duty, .nobody, .nobody, 1⟩,
+  ⟨R1_s6, 985, txt!"may", txt!"may", .power, .nobody, .nobody, 1⟩,
+  ⟨R1_s6, 1048, txt!"may", txt!"may", .power, .nobody, .nobody, 1⟩,
+  ⟨R1_s6, 1239, txt!"shall", txt!"shall", .duty, .nobody, .nobody, 1⟩,
+  ⟨R1_s6, 1522, txt!"shall", txt!"shall", .duty, .nobody, .nobody, 1⟩]
+
+theorem rulesR1_ok : rulesR1.all Rule.ok = true := by decide +kernel
+
+end IndiaLaw.Acts.Rules.BillsOfLadingAct2025

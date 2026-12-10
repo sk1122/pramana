@@ -1,0 +1,36 @@
+# Successors of sections of the repealed codes, checked by reading both texts (Claude; not yet a second reading).
+# Rows here override the text-match proposal in build/stale/candidates.json. Every other cited section uses the
+# proposal only where it is clear (score >= 0.6 and at least 0.2 ahead of the next section); see tools/concordance.py.
+# relation: same | merged (joined with other provisions) | split (spread over several) | broadened | narrowed |
+#           none (no successor) | repealed (gone before 2024, so no successor either)
+# new_act/new_sec are "-" when there is no successor. partial: a provision covering part of the old one.
+code	old	new_act	new_sec	new_path	relation	partial	note
+ipc	120A	bns	61	(1)	merged		BNS s.61 joins the definition (IPC s.120A) and the punishment (IPC s.120B)
+ipc	120B	bns	61	(2)	merged
+ipc	161	-	-		repealed		repealed by the Prevention of Corruption Act, 1988 (49 of 1988), s.31, in force 9 September 1988
+ipc	21	bns	2	(28)	same
+ipc	25	bns	2	(9)	same
+ipc	309	-	-		none	bns 226	the BNS has no general offence of attempting suicide; s.226 covers only an attempt made to compel or restrain a public servant
+ipc	363	bns	137	(2)	merged		BNS s.137 joins the definition (IPC ss.359-361) and the punishment
+ipc	366A	bns	96		broadened		"minor girl" became "child"
+ipc	366B	bns	141		broadened		adds boys under eighteen
+ipc	375	bns	63		same
+ipc	376	bns	64		same
+ipc	379	bns	303	(2)	merged
+ipc	380	bns	305		broadened		adds means of transport and places of worship
+ipc	471	bns	340	(2)	merged
+ipc	479	bns	345	(1)	merged
+ipc	498A	bns	85		split	bns 86	the offence is BNS s.85; the Explanation defining "cruelty" is BNS s.86
+crpc	2(e)	bnss	2	(1)(j)	same		"High Court"
+crpc	2(u)	bnss	2	(1)(v)	same		"Public Prosecutor"
+crpc	2(k)	-	-		none		"metropolitan area": the BNSS has no metropolitan areas (the word "Metropolitan" does not occur in it)
+crpc	16	-	-		none		Courts of Metropolitan Magistrates: abolished; the BNSS has no Metropolitan Magistrates
+crpc	153	-	-		none		inspection of weights and measures by the police: no such power in the BNSS (the word "weights" does not occur in it)
+iea	26	bsa	23	(2)	merged		BSA s.23 joins IEA ss.25 and 26
+ipc	162	-	-		repealed		repealed by the Prevention of Corruption Act, 1988 (49 of 1988), s.31, in force 9 September 1988
+ipc	163	-	-		repealed		repealed by the Prevention of Corruption Act, 1988 (49 of 1988), s.31, in force 9 September 1988
+ipc	164	-	-		repealed		repealed by the Prevention of Corruption Act, 1988 (49 of 1988), s.31, in force 9 September 1988
+ipc	165	-	-		repealed		repealed by the Prevention of Corruption Act, 1988 (49 of 1988), s.31, in force 9 September 1988
+ipc	128	bns	156		same		same words: public servant voluntarily allowing a State prisoner or prisoner of war to escape
+ipc	434	bns	326	(e)	merged		BNS s.326 joins the forms of mischief in IPC ss.430-438; clause (e) is the land-mark one
+ipc	124A	-	-		none	bns 152	sedition: the BNS has no offence of bringing the Government into hatred or contempt or exciting disaffection towards it; s.152 (secession, armed rebellion, subversive activities, endangering sovereignty) is a different offence, though the Government's comparison table pairs the two

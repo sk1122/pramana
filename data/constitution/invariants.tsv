@@ -1,0 +1,45 @@
+# id	article	words that must stand in the article	what it means
+ls_states	81	not more than five hundred and thirty members chosen by direct election from territorial constituencies in the States	At most 530 members of the Lok Sabha come from the States.
+ls_uts	81	not more than twenty members to represent the Union territories	At most 20 members of the Lok Sabha represent the Union territories.
+ls_census_1971	81	as a reference to the 1971 census	Seats among States rest on the 1971 census.
+ls_freeze_2026	82	until the relevant figures for the first census taken after the year 2026 have been published	The freeze on Lok Sabha seats ends with the first census after 2026.
+ls_after_census	82	Upon the completion of each census	Seats are readjusted after each census.
+rs_cap	80	not more than two hundred and thirty-eight representatives of the States and of the Union territories	At most 238 members of the Rajya Sabha represent States and Union territories.
+rs_nominated	80	twelve members to be nominated by the President	The President nominates 12 members of the Rajya Sabha.
+assembly_cap	170	not more than five hundred, and not less than sixty, members	An Assembly has between 60 and 500 members.
+assembly_census_2001	170	as a reference to the 2001 census	Assembly constituencies rest on the 2001 census.
+assembly_freeze_2026	170	until the relevant figures for the first census taken after the year 2026 have been published	The freeze on Assembly seats ends with the first census after 2026.
+pres_value_1971	55	as a reference to the 1971 census	The value of a vote for President rests on the 1971 census.
+pres_value_freeze	55	until the relevant figures for the first census taken after the year 2026 have been published	That rule lasts until the first census after 2026.
+ls_term	83	shall continue for five years from the date appointed for its first meeting and no longer	The Lok Sabha lasts five years from its first meeting.
+ls_extension	83	not exceeding one year at a time	An Emergency can extend the Lok Sabha by at most a year at a time.
+assembly_term	172	shall continue for five years from the date appointed for its first meeting and no longer	An Assembly lasts five years from its first meeting.
+minister_six_months	75	for any period of six consecutive months is not a member of either House of Parliament	A Minister must join Parliament within six months.
+state_minister_six_months	164	for any period of six consecutive months is not a member of the Legislature of the State	A State Minister must join the Legislature within six months.
+union_cabinet_cap	75	shall not exceed fifteen per cent. of the total number of members of the House of the People	The Union Council of Ministers is at most 15% of the Lok Sabha.
+state_cabinet_cap	164	shall not exceed fifteen per cent. of the total number of members of the Legislative Assembly	A State Council of Ministers is at most 15% of the Assembly.
+pm_appointed	75	The Prime Minister shall be appointed by the President	The President appoints the Prime Minister.
+aid_and_advise	74	aid and advise the President	The Council of Ministers aids and advises the President.
+emergency_grounds	352	war or external aggression or armed rebellion	An Emergency needs war, external aggression or armed rebellion.
+emergency_one_month	352	at the expiration of one month	An Emergency lapses after a month unless Parliament approves it.
+rule_356_two_months	356	at the expiration of two months	President's Rule lapses after two months unless approved.
+rule_356_three_years	356	no such Proclamation shall in any case remain in force for more than three years	President's Rule lasts at most three years.
+amend_two_thirds	368	not less than two-thirds of the members of that House present and voting	An amendment needs two-thirds of those present and voting.
+amend_half_states	368	ratified by the Legislatures of not less than one-half of the States	Some amendments need half the States.
+pres_term	56	shall hold office for a term of five years	The President serves five years.
+sc_age	124	until he attains the age of sixty-five years	Supreme Court judges retire at 65.
+hc_age	217	until he attains the age of sixty-two years	High Court judges retire at 62.
+life_liberty	21	No person shall be deprived of his life or personal liberty except according to procedure established by law	Article 21.
+art32	32	The right to move the Supreme Court by appropriate proceedings	The right to go to the Supreme Court for fundamental rights.
+emergency_keeps_20_21	359	except articles 20 and 21	Articles 20 and 21 cannot be suspended in an Emergency.
+detention_three_months	22	for a longer period than three months	Preventive detention beyond three months needs an Advisory Board.
+sessions_six_months	85	six months shall not intervene	Parliament meets at least every six months.
+state_sessions_six_months	174	six months shall not intervene	A Legislature meets at least every six months.
+ordinance_six_weeks	123	at the expiration of six weeks from the reassembly of Parliament	An ordinance lapses six weeks after Parliament reassembles.
+state_ordinance_six_weeks	213	at the expiration of six weeks from the reassembly of the Legislature	A State ordinance lapses six weeks after the Legislature reassembles.
+women_wait_census	334A	after an exercise of delimitation is undertaken for this purpose after the relevant figures for the first census taken after commencement	Seats for women start after a delimitation on the next census.
+women_fifteen_years	334A	fifteen years	Seats for women last fifteen years.
+sc_st_seats_until	334	a period of eighty years in respect of clause (a)	Reserved seats for SCs and STs last eighty years.
+panchayat_women	243D	Not less than one-third	At least one-third of Panchayat seats are for women.
+municipal_women	243T	Not less than one-third	At least one-third of municipal seats are for women.
+vote_at_eighteen	326	not less than eighteen years of age	Every citizen of eighteen or over may vote (no lower age).

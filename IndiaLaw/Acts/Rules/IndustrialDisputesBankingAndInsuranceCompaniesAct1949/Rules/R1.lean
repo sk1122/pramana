@@ -1,0 +1,25 @@
+import IndiaLaw.Acts.Rules.IndustrialDisputesBankingAndInsuranceCompaniesAct1949.RuleKinds
+
+namespace IndiaLaw.Acts.Rules.IndustrialDisputesBankingAndInsuranceCompaniesAct1949
+open IndiaLaw.Txt
+
+def R1_s1 : T := txt!"(1) This Act may be called the Industrial Disputes (Banking and Insurance Companies) Act, 1949. (2) It extends to the whole of India except the State of Jammu and Kashmir*."
+def R1_s4 : T := txt!"Notwithstanding anything contained in any other law, it shall not be competent for a State Government or any officer or authority subordinate to such Government to refer an industrial dispute concerning any banking or insurance company, or any matter relating to such dispute, to any tribunal or other authority for adjudication, inquiry or settlement."
+def R1_s5 : T := txt!"(1) Where under any law any industrial dispute concerning any banking or insurance company or any matter relating to such dispute has, before the 30th day of April, 1949, been referred by a State Government or any officer or authority subordinate to such Government to any tribunal or other authority for adjudication or settlement and any proceedings in respect of or arising out of such reference were immediately before that date pending before any tribunal or other authority, then on the aforesaid date such refence shall be deemed to have been withdrawn and all such proceedings shall have abated. (2) The Central Government shall, as soon as may be after the commencement of this Act, by order in writing, refer under section 10 of the said Act every industrial dispute to which the provisions of sub-section (1) apply to an Industrial Tribunal constituted under the said Act for adjudication."
+def R1_s6 : T := txt!"(1) Where any award or decision has been made in respect of any industrial dispute concerning any banking or insurance company by any tribunal or other authority constituted or appointed by a State Government, or any officer or authority subordinate to such Government, then the Central Government may, notwithstanding that the said award or decision is in force, by order in writing refer under section 10 of the said Act the dispute or any of the matters in dispute to an Industrial Tribunal constituted under the said Act for adjudication and stay the implementation of the award or decision so made or of any part of such award or decision until the Industrial Tribunal to 1. The Act has been extended to the Scheduled Areas of the State of Orissa by Orissa Reg. 1 of 1956 and amended in U.P. by U.P. Act 25 of 1951. *. Vide Notification No. S.O. 3912 (E), dated 30th October, 2019, this Act is made applicable to the Union territory of Jammu and Kashmir and the Union territory of Ladakh. which the dispute or any of the matters in dispute is referred for adjudication has submitted its award or for such further period as the Central Government may consider necessary. (2) After the Industrial Tribunal to which the dispute or any of the matters in dispute has been so referred for adjudication has submitted its award under sub-section (1) of section 15 of the said Act, the Central Government may, by order in writing, declare that the award or decision previously made in respect of such dispute by the tribunal or other authority constituted or appointed by the State Government or any officer or authority subordinate to such Government or such part of that award or decision as may be specified in the order shall cease to be in operation."
+def R1_s7 : T := txt!"(1) The Industrial Disputes (Banking and Insurance Companies) Second Ordinance, 1949 (28 of 1949) is hereby repealed. (2) Notwithstanding such repeal, anything done or any action taken in the exercise of any power conferred by or under the said Ordinance shall be deemed to have been done or taken in the exercise of the powers conferred by or under this Act, as if this Act were in force on the day on which such thing was done or action taken."
+
+def rulesR1 : List Rule := [
+  ⟨R1_s1, 13, txt!"may", txt!"may", .power, .nobody, .state, 1⟩,
+  ⟨R1_s4, 56, txt!"shall not", txt!"shall not", .prohibition, .nobody, .governmentOfTheState, 1⟩,
+  ⟨R1_s5, 521, txt!"shall be deemed", txt!"shall be deemed", .definition, .nobody, .centralGovernment, 1⟩,
+  ⟨R1_s5, 585, txt!"shall", txt!"shall", .duty, .nobody, .centralGovernment, 1⟩,
+  ⟨R1_s5, 608, txt!"The Central Government shall", txt!"shall", .duty, .centralGovernment, .nobody, 1⟩,
+  ⟨R1_s6, 275, txt!"the Central Government may", txt!"may", .power, .centralGovernment, .nobody, 1⟩,
+  ⟨R1_s6, 1378, txt!"the Central Government may", txt!"may", .power, .centralGovernment, .nobody, 1⟩,
+  ⟨R1_s6, 1637, txt!"Government or such part of that award or decision as may be specified in the order shall", txt!"shall", .duty, .government, .nobody, 1⟩,
+  ⟨R1_s7, 255, txt!"shall be deemed", txt!"shall be deemed", .definition, .nobody, .nobody, 1⟩]
+
+theorem rulesR1_ok : rulesR1.all Rule.ok = true := by decide +kernel
+
+end IndiaLaw.Acts.Rules.IndustrialDisputesBankingAndInsuranceCompaniesAct1949

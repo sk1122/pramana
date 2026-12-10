@@ -1,0 +1,63 @@
+import IndiaLaw.Corpus.R.OilIndustryDevelopmentAct1974
+
+namespace IndiaLaw.Corpus.R.OilIndustryDevelopmentAct1974
+open IndiaLaw.Corpus
+
+def ok1 : List Ref := [
+  ⟨⟨"oil-industry-development-act-1974", "2", "(a)"⟩, ⟨"oil-industry-development-act-1974", "6", ""⟩, "section 6"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "2", "(b)"⟩, ⟨"oil-industry-development-act-1974", "3", ""⟩, "section 3"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "2", "(j)"⟩, ⟨"oil-industry-development-act-1974", "2", "(k)"⟩, "clause (k)"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "3", "(3)(c)"⟩, ⟨"oil-industry-development-act-1974", "2", "(k)"⟩, "clause (k) of section 2"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "3", "(7)"⟩, ⟨"oil-industry-development-act-1974", "3", "(6)"⟩, "sub-section (6)"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "4", ""⟩, ⟨"oil-industry-development-act-1974", "3", "(6)"⟩, "sub-section (6) of section 3"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "6", "(2)"⟩, ⟨"oil-industry-development-act-1974", "6", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "6", "(2)(a)"⟩, ⟨"oil-industry-development-act-1974", "2", "(k)"⟩, "clause (k) of section 2"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "6", "(3)"⟩, ⟨"oil-industry-development-act-1974", "6", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "9", "(1)"⟩, ⟨"transfer-of-property-act-1882", "69", ""⟩, "section 69 of the Transfer of Property Act, 1882"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "9", "(2)"⟩, ⟨"oil-industry-development-act-1974", "9", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "9", "(3)"⟩, ⟨"oil-industry-development-act-1974", "9", "(1)(a)"⟩, "clause (a) or clause (b) of sub-section (1)"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "9", "(5)"⟩, ⟨"oil-industry-development-act-1974", "9", "(3)"⟩, "sub-section (3) or sub-section (4)"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "9", "(5)"⟩, ⟨"oil-industry-development-act-1974", "9", "(4)"⟩, "sub-section (3) or sub-section (4)"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "9", "(6)"⟩, ⟨"oil-industry-development-act-1974", "9", "(3)"⟩, "sub-section (3)"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "9", "(7)"⟩, ⟨"oil-industry-development-act-1974", "9", "(4)"⟩, "sub-sections (4) and (6)"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "9", "(7)"⟩, ⟨"oil-industry-development-act-1974", "9", "(6)"⟩, "sub-sections (4) and (6)"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "9", "(9)"⟩, ⟨"oil-industry-development-act-1974", "9", "(8)"⟩, "sub-section (8)"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "9", "(9)(a)"⟩, ⟨"oil-industry-development-act-1974", "9", "(12)"⟩, "sub-section (12)"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "9", "(12)"⟩, ⟨"oil-industry-development-act-1974", "9", "(7)"⟩, "sub-section (7) or sub-section (9)"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "9", "(12)"⟩, ⟨"oil-industry-development-act-1974", "9", "(9)"⟩, "sub-section (7) or sub-section (9)"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "9", "(13)"⟩, ⟨"oil-industry-development-act-1974", "9", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "11", ""⟩, ⟨"oil-industry-development-act-1974", "10", ""⟩, "section 10"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "11", "(b)"⟩, ⟨"oil-industry-development-act-1974", "10", ""⟩, "section 10"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "11", "(c)"⟩, ⟨"oil-industry-development-act-1974", "10", ""⟩, "section 10"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "12", "(1)"⟩, ⟨"oil-industry-development-act-1974", "10", ""⟩, "section 10"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "12", "(2)"⟩, ⟨"oil-industry-development-act-1974", "12", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "12", "(2)"⟩, ⟨"oil-industry-development-act-1974", "10", ""⟩, "section 10"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "13", "(1)"⟩, ⟨"oil-industry-development-act-1974", "10", ""⟩, "section 10"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "13", "(2)"⟩, ⟨"oil-industry-development-act-1974", "13", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "14", "(2)"⟩, ⟨"oil-industry-development-act-1974", "14", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "14", "(2)"⟩, ⟨"oil-industry-development-act-1974", "10", ""⟩, "section 10"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "15", "(2)"⟩, ⟨"oil-industry-development-act-1974", "15", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "15", "(3)"⟩, ⟨"oil-industry-development-act-1974", "15", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "16", ""⟩, ⟨"oil-industry-development-act-1974", "15", ""⟩, "section 15"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "18", "(1)(a)"⟩, ⟨"oil-industry-development-act-1974", "16", ""⟩, "section 16 or section 17"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "18", "(1)(a)"⟩, ⟨"oil-industry-development-act-1974", "17", ""⟩, "section 16 or section 17"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "18", "(2)(c)"⟩, ⟨"oil-industry-development-act-1974", "6", ""⟩, "section 6"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "23", "(a)"⟩, ⟨"bns", "221", ""⟩, "section 221 of the Bharatiya Nyaya Sanhita, 2023"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "23A", ""⟩, ⟨"bns", "2", "(28)"⟩, "clause (28) of section 2 of the Bharatiya Nyaya Sanhita, 2023"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "24", ""⟩, ⟨"oil-industry-development-act-1974", "23", "(a)"⟩, "clause (a) of section 23"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "24A", "(1)"⟩, ⟨"oil-industry-development-act-1974", "24", ""⟩, "section 24"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "24A", "(1)"⟩, ⟨"petroleum-and-natural-gas-regulatory-board-act-2006", "30", ""⟩, "section 30 of the Petroleum and Natural Gas Regulatory Board Act, 2006"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "24A", "(1)"⟩, ⟨"petroleum-and-natural-gas-regulatory-board-act-2006", "33", ""⟩, "sections 33, 34, 35 and 36 of that Act"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "24A", "(1)"⟩, ⟨"petroleum-and-natural-gas-regulatory-board-act-2006", "34", ""⟩, "sections 33, 34, 35 and 36 of that Act"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "24A", "(1)"⟩, ⟨"petroleum-and-natural-gas-regulatory-board-act-2006", "35", ""⟩, "sections 33, 34, 35 and 36 of that Act"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "24A", "(1)"⟩, ⟨"petroleum-and-natural-gas-regulatory-board-act-2006", "36", ""⟩, "sections 33, 34, 35 and 36 of that Act"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "24A", "(2)"⟩, ⟨"petroleum-and-natural-gas-regulatory-board-act-2006", "37", ""⟩, "section 37 of the Petroleum and Natural Gas Regulatory Board Act, 2006"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "24A", "(2)"⟩, ⟨"oil-industry-development-act-1974", "24A", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "29", "(2)"⟩, ⟨"oil-industry-development-act-1974", "29", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "31", "(2)(oa)"⟩, ⟨"oil-industry-development-act-1974", "24", ""⟩, "section 24"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "31", "(2)(p)"⟩, ⟨"oil-industry-development-act-1974", "29", "(2)(b)"⟩, "clause (b) of sub-section (2) of section 29"⟩,
+  ⟨⟨"oil-industry-development-act-1974", "31", "(3)"⟩, ⟨"oil-industry-development-act-1974", "15", ""⟩, "section 15"⟩]
+
+theorem ok1_resolve : ok1.all (Ref.resolves ix) = true := by decide +kernel
+
+end IndiaLaw.Corpus.R.OilIndustryDevelopmentAct1974

@@ -1,0 +1,11 @@
+import IndiaLaw.CorpusKernel
+import IndiaLaw.Corpus.A.DepartmentalInquiriesEnforcementOfAttendanceOfWitnessesAndProductionOfDocumentsAct1972
+
+namespace IndiaLaw.Corpus.R.DepartmentalInquiriesEnforcementOfAttendanceOfWitnessesAndProductionOfDocumentsAct1972
+open IndiaLaw.Corpus
+
+/-- The Acts this Act's references point into. -/
+def ix : Index := [IndiaLaw.Corpus.A.DepartmentalInquiriesEnforcementOfAttendanceOfWitnessesAndProductionOfDocumentsAct1972.index]
+
+
+end IndiaLaw.Corpus.R.DepartmentalInquiriesEnforcementOfAttendanceOfWitnessesAndProductionOfDocumentsAct1972

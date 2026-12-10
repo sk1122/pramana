@@ -1,0 +1,11 @@
+import IndiaLaw.CorpusKernel
+import IndiaLaw.Corpus.A.NationalTrustForWelfareOfPersonsWithAutismCerebralPalsyMentalRetardationAndMultipleDisabilitiesAct1999
+
+namespace IndiaLaw.Corpus.R.NationalTrustForWelfareOfPersonsWithAutismCerebralPalsyMentalRetardationAndMultipleDisabilitiesAct1999
+open IndiaLaw.Corpus
+
+/-- The Acts this Act's references point into. -/
+def ix : Index := [IndiaLaw.Corpus.A.NationalTrustForWelfareOfPersonsWithAutismCerebralPalsyMentalRetardationAndMultipleDisabilitiesAct1999.index]
+
+
+end IndiaLaw.Corpus.R.NationalTrustForWelfareOfPersonsWithAutismCerebralPalsyMentalRetardationAndMultipleDisabilitiesAct1999

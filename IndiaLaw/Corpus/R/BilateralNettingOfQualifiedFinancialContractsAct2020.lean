@@ -1,0 +1,17 @@
+import IndiaLaw.CorpusKernel
+import IndiaLaw.Corpus.A.BilateralNettingOfQualifiedFinancialContractsAct2020
+import IndiaLaw.Corpus.A.InsolvencyAndBankruptcyCode2016
+import IndiaLaw.Corpus.A.InsuranceRegulatoryAndDevelopmentAuthorityAct1999
+import IndiaLaw.Corpus.A.InternationalFinancialServicesCentresAuthorityAct2019
+import IndiaLaw.Corpus.A.PensionFundRegulatoryAndDevelopmentAuthorityAct2013
+import IndiaLaw.Corpus.A.ReserveBankOfIndiaAct1934
+import IndiaLaw.Corpus.A.SecuritiesAndExchangeBoardOfIndiaAct1992
+
+namespace IndiaLaw.Corpus.R.BilateralNettingOfQualifiedFinancialContractsAct2020
+open IndiaLaw.Corpus
+
+/-- The Acts this Act's references point into. -/
+def ix : Index := [IndiaLaw.Corpus.A.BilateralNettingOfQualifiedFinancialContractsAct2020.index, IndiaLaw.Corpus.A.InsolvencyAndBankruptcyCode2016.index, IndiaLaw.Corpus.A.InsuranceRegulatoryAndDevelopmentAuthorityAct1999.index, IndiaLaw.Corpus.A.InternationalFinancialServicesCentresAuthorityAct2019.index, IndiaLaw.Corpus.A.PensionFundRegulatoryAndDevelopmentAuthorityAct2013.index, IndiaLaw.Corpus.A.ReserveBankOfIndiaAct1934.index, IndiaLaw.Corpus.A.SecuritiesAndExchangeBoardOfIndiaAct1992.index]
+
+
+end IndiaLaw.Corpus.R.BilateralNettingOfQualifiedFinancialContractsAct2020

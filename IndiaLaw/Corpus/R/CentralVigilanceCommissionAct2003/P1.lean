@@ -1,0 +1,61 @@
+import IndiaLaw.Corpus.R.CentralVigilanceCommissionAct2003
+
+namespace IndiaLaw.Corpus.R.CentralVigilanceCommissionAct2003
+open IndiaLaw.Corpus
+
+def ok1 : List Ref := [
+  ⟨⟨"central-vigilance-commission-act-2003", "2", "(a)"⟩, ⟨"central-vigilance-commission-act-2003", "4", "(1)"⟩, "sub-section (1) of section 4"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "2", "(b)"⟩, ⟨"central-vigilance-commission-act-2003", "3", "(1)"⟩, "sub-section (1) of section 3"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "2", "(c)"⟩, ⟨"delhi-special-police-establishment-act-1946", "2", "(1)"⟩, "sub-section (1) of section 2 of the Delhi Special Police Establishment Act, 1946"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "2", "(da)"⟩, ⟨"lokpal-and-lokayuktas-act-2013", "3", "(1)"⟩, "sub-section (1) of section 3 of the Lokpal and Lokayuktas Act, 2013"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "2", "(f)"⟩, ⟨"central-vigilance-commission-act-2003", "4", "(1)"⟩, "sub-section (1) of section 4"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "3", "(1)"⟩, ⟨"central-vigilance-commission-act-2003", "3", "(1)"⟩, "sub-section (1) of section 3"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "3", "(3)(a)"⟩, ⟨"central-vigilance-commission-act-2003", "3", "(3)(a)"⟩, "clause (a) or clause (b)"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "5", "(1)"⟩, ⟨"central-vigilance-commission-act-2003", "5", "(3)"⟩, "sub-sections (3) and (4)"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "5", "(1)"⟩, ⟨"central-vigilance-commission-act-2003", "5", "(4)"⟩, "sub-sections (3) and (4)"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "5", "(2)"⟩, ⟨"central-vigilance-commission-act-2003", "5", "(3)"⟩, "sub-sections (3) and (4)"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "5", "(2)"⟩, ⟨"central-vigilance-commission-act-2003", "5", "(4)"⟩, "sub-sections (3) and (4)"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "5", "(2)"⟩, ⟨"central-vigilance-commission-act-2003", "4", "(1)"⟩, "sub-section (1) of section 4"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "5", "(5)"⟩, ⟨"central-vigilance-commission-act-2003", "6", ""⟩, "section 6"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "6", "(1)"⟩, ⟨"central-vigilance-commission-act-2003", "6", "(3)"⟩, "sub-section (3)"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "6", "(2)"⟩, ⟨"central-vigilance-commission-act-2003", "6", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "6", "(3)"⟩, ⟨"central-vigilance-commission-act-2003", "6", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "6", "(4)"⟩, ⟨"central-vigilance-commission-act-2003", "6", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "8", "(1)(a)"⟩, ⟨"central-vigilance-commission-act-2003", "8", "(2)"⟩, "sub-section (2)"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "8", "(1)(b)"⟩, ⟨"delhi-special-police-establishment-act-1946", "4", "(1)"⟩, "sub-section (1) of section 4 of the Delhi Special Police Establishment Act, 1946"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "8", "(1)(b)"⟩, ⟨"central-vigilance-commission-act-2003", "8", "(1)(a)"⟩, "clause (a)"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "8", "(1)(d)"⟩, ⟨"central-vigilance-commission-act-2003", "8", "(2)"⟩, "sub-section (2)"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "8", "(2)"⟩, ⟨"central-vigilance-commission-act-2003", "8", "(1)(d)"⟩, "clause (d) of sub-section (1)"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "8", "(2)(b)"⟩, ⟨"central-vigilance-commission-act-2003", "8", "(1)(d)"⟩, "clause (d) of sub-section (1)"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "8", "(2)(c)"⟩, ⟨"lokpal-and-lokayuktas-act-2013", "20", "(1)"⟩, "sub-section (1) of section 20 of the Lokpal and Lokayuktas Act, 2013"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "8", "(2)(c)"⟩, ⟨"central-vigilance-commission-act-2003", "8", "(1)(d)"⟩, "clause (d) of sub-section (1)"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "8", "(2)(c)(ii)"⟩, ⟨"central-vigilance-commission-act-2003", "8", "(1)(d)"⟩, "clause (d) of sub-section (1)"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "8A", "(1)(c)"⟩, ⟨"lokpal-and-lokayuktas-act-2013", "46", ""⟩, "section 46 of the Lokpal and Lokayuktas Act, 2013"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "8A", "(2)"⟩, ⟨"central-vigilance-commission-act-2003", "8A", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "8B", "(1)"⟩, ⟨"central-vigilance-commission-act-2003", "8A", "(1)(a)"⟩, "clause (a) of sub-section (1) of section 8A"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "8B", "(3)"⟩, ⟨"central-vigilance-commission-act-2003", "8B", "(2)"⟩, "sub-section (2)"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "9", "(3)"⟩, ⟨"central-vigilance-commission-act-2003", "9", "(2)"⟩, "sub-section (2)"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "9", "(4)"⟩, ⟨"central-vigilance-commission-act-2003", "9", "(3)"⟩, "sub-section (3)"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "11", ""⟩, ⟨"central-vigilance-commission-act-2003", "8", "(1)(b)"⟩, "clauses (b) and (c) of sub-section (1) of section 8"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "11", ""⟩, ⟨"central-vigilance-commission-act-2003", "8", "(1)(c)"⟩, "clauses (b) and (c) of sub-section (1) of section 8"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "14", "(2)"⟩, ⟨"central-vigilance-commission-act-2003", "14", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "14", "(2)"⟩, ⟨"delhi-special-police-establishment-act-1946", "4", "(1)"⟩, "sub-section (1) of section 4 of the Delhi Special Police Establishment Act, 1946"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "20", "(2)(a)"⟩, ⟨"central-vigilance-commission-act-2003", "7", ""⟩, "section 7"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "21", "(2)(a)"⟩, ⟨"central-vigilance-commission-act-2003", "3", "(4)"⟩, "sub-section (4) of section 3"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "21", "(2)(a)"⟩, ⟨"central-vigilance-commission-act-2003", "9", "(2)"⟩, "sub-section (2) of section 9"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "22", ""⟩, ⟨"central-vigilance-commission-act-2003", "8", "(2)(b)"⟩, "clause (b) of sub-section (2) of section 8"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "24", ""⟩, ⟨"central-vigilance-commission-act-2003", "3", "(1)"⟩, "sub-section (1) of section 3"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "25", "(d)"⟩, ⟨"central-vigilance-commission-act-2003", "25", "(a)"⟩, "clause (a)"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "25", "(e)"⟩, ⟨"central-vigilance-commission-act-2003", "25", "(a)"⟩, "clause (a)"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "25", "(f)"⟩, ⟨"central-vigilance-commission-act-2003", "25", "(a)"⟩, "clause (a)"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "25", "(g)"⟩, ⟨"central-vigilance-commission-act-2003", "25", "(f)"⟩, "clause (f)"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "26", "(a)"⟩, ⟨"central-vigilance-commission-act-2003", "1", ""⟩, "section 1"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "26", "(b)"⟩, ⟨"central-vigilance-commission-act-2003", "4", ""⟩, "section 4"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "26", "(2)"⟩, ⟨"central-vigilance-commission-act-2003", "26", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "26", "(1)(c)"⟩, ⟨"central-vigilance-commission-act-2003", "26", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "26", "(2)(c)"⟩, ⟨"central-vigilance-commission-act-2003", "6", ""⟩, "section 6"⟩,
+  ⟨⟨"central-vigilance-commission-act-2003", "27", "(2)"⟩, ⟨"central-vigilance-commission-act-2003", "5", ""⟩, "section 5"⟩]
+
+theorem ok1_resolve : ok1.all (Ref.resolves ix) = true := by decide +kernel
+
+end IndiaLaw.Corpus.R.CentralVigilanceCommissionAct2003

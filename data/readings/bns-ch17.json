@@ -1,0 +1,960 @@
+{
+ "act": "bns",
+ "chapter": "XVII",
+ "about": "A reading of BNS Chapter XVII (Offences against property, ss. 303-334). Each offence quotes the words its punishment is read from; each aggravation quotes the words that make one offence a case of another. Terms in months. Read by Claude on 2026-12-08 from the Gazette text; not yet second-read.",
+ "offences": [
+  {
+   "id": "303(2)",
+   "sec": 303,
+   "path": "(2)",
+   "name": "theft",
+   "max": 36,
+   "fineAlone": true,
+   "words": "imprisonment of either description for a term which may extend to three years, or with fine, or with both"
+  },
+  {
+   "id": "303(2)-repeat",
+   "sec": 303,
+   "path": "(2)",
+   "name": "theft, second or subsequent conviction",
+   "max": 60,
+   "min": 12,
+   "words": "rigorous imprisonment for a term which shall not be less than one year but which may extend to five years and with fine"
+  },
+  {
+   "id": "304(2)",
+   "sec": 304,
+   "path": "(2)",
+   "name": "snatching",
+   "max": 36,
+   "words": "imprisonment of either description for a term which may extend to three years, and shall also be liable to fine"
+  },
+  {
+   "id": "304(2)-repeat",
+   "sec": 304,
+   "path": "(2)",
+   "name": "snatching, second or subsequent conviction (no enhancement stated)",
+   "max": 36,
+   "words": "imprisonment of either description for a term which may extend to three years, and shall also be liable to fine"
+  },
+  {
+   "id": "305",
+   "sec": 305,
+   "path": "(e)",
+   "name": "theft in a dwelling, of transport, from transport, of an idol, of Government property",
+   "max": 84,
+   "words": "imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine"
+  },
+  {
+   "id": "306",
+   "sec": 306,
+   "path": "",
+   "name": "theft by clerk or servant",
+   "max": 84,
+   "words": "imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine"
+  },
+  {
+   "id": "307",
+   "sec": 307,
+   "path": "",
+   "name": "theft after preparation for death, hurt or restraint",
+   "max": 120,
+   "words": "rigorous imprisonment for a term which may extend to ten years"
+  },
+  {
+   "id": "308(2)",
+   "sec": 308,
+   "path": "(2)",
+   "name": "extortion",
+   "max": 84,
+   "fineAlone": true,
+   "words": "may extend to seven years, or with fine, or with both"
+  },
+  {
+   "id": "308(3)",
+   "sec": 308,
+   "path": "(3)",
+   "name": "putting in fear of injury to commit extortion",
+   "max": 24,
+   "fineAlone": true,
+   "words": "may extend to two years, or with fine, or with both"
+  },
+  {
+   "id": "308(4)",
+   "sec": 308,
+   "path": "(4)",
+   "name": "putting in fear of death or grievous hurt to commit extortion",
+   "max": 84,
+   "words": "may extend to seven years, and shall also be liable to fine"
+  },
+  {
+   "id": "308(5)",
+   "sec": 308,
+   "path": "(5)",
+   "name": "extortion by fear of death or grievous hurt",
+   "max": 120,
+   "words": "may extend to ten years, and shall also be liable to fine"
+  },
+  {
+   "id": "308(6)",
+   "sec": 308,
+   "path": "(6)",
+   "name": "putting in fear of accusation to commit extortion",
+   "max": 120,
+   "words": "shall be punished with imprisonment of either description for a term which may extend to ten years"
+  },
+  {
+   "id": "308(7)",
+   "sec": 308,
+   "path": "(7)",
+   "name": "extortion by fear of accusation",
+   "max": 120,
+   "words": "shall be punished with imprisonment of either description for a term which may extend to ten years"
+  },
+  {
+   "id": "309(4)",
+   "sec": 309,
+   "path": "(4)",
+   "name": "robbery",
+   "max": 120,
+   "words": "rigorous imprisonment for a term which may extend to ten years"
+  },
+  {
+   "id": "309(4)-highway",
+   "sec": 309,
+   "path": "(4)",
+   "name": "robbery on the highway between sunset and sunrise",
+   "max": 168,
+   "words": "the imprisonment may be extended to fourteen years"
+  },
+  {
+   "id": "309(5)",
+   "sec": 309,
+   "path": "(5)",
+   "name": "attempt to commit robbery",
+   "max": 84,
+   "words": "rigorous imprisonment for a term which may extend to seven years"
+  },
+  {
+   "id": "309(6)",
+   "sec": 309,
+   "path": "(6)",
+   "name": "robbery with voluntarily causing hurt",
+   "life": true,
+   "max": 120,
+   "words": "imprisonment for life, or with rigorous imprisonment for a term which may extend to ten years"
+  },
+  {
+   "id": "310(2)",
+   "sec": 310,
+   "path": "(2)",
+   "name": "dacoity",
+   "life": true,
+   "max": 120,
+   "words": "imprisonment for life, or with rigorous imprisonment for a term which may extend to ten years"
+  },
+  {
+   "id": "310(3)",
+   "sec": 310,
+   "path": "(3)",
+   "name": "dacoity with murder",
+   "death": true,
+   "life": true,
+   "max": 120,
+   "min": 120,
+   "words": "death, or imprisonment for life, or rigorous imprisonment for a term which shall not be less than ten years"
+  },
+  {
+   "id": "311-robbery",
+   "sec": 311,
+   "path": "",
+   "name": "robbery with deadly weapon or grievous hurt (s.309(4) with s.311 floor)",
+   "max": 120,
+   "min": 84,
+   "words": "shall not be less than seven years"
+  },
+  {
+   "id": "312-attempt",
+   "sec": 312,
+   "path": "",
+   "name": "attempt to rob when armed (s.309(5) with s.312 floor)",
+   "max": 84,
+   "min": 84,
+   "words": "shall not be less than seven years"
+  },
+  {
+   "id": "314",
+   "sec": 314,
+   "path": "",
+   "name": "dishonest misappropriation of movable property",
+   "max": 24,
+   "min": 6,
+   "words": "shall not be less than six months but which may extend to two years and with fine"
+  },
+  {
+   "id": "315",
+   "sec": 315,
+   "path": "",
+   "name": "misappropriation of property of a deceased person",
+   "max": 36,
+   "words": "may extend to three years, and shall also be liable to fine"
+  },
+  {
+   "id": "315-servant",
+   "sec": 315,
+   "path": "",
+   "name": "misappropriation of a deceased master's property by clerk or servant",
+   "max": 84,
+   "words": "the imprisonment may extend to seven years"
+  },
+  {
+   "id": "316(2)",
+   "sec": 316,
+   "path": "(2)",
+   "name": "criminal breach of trust",
+   "max": 60,
+   "fineAlone": true,
+   "words": "may extend to five years, or with fine, or with both"
+  },
+  {
+   "id": "316(3)",
+   "sec": 316,
+   "path": "(3)",
+   "name": "criminal breach of trust by carrier, wharfinger or warehouse-keeper",
+   "max": 84,
+   "words": "may extend to seven years, and shall also be liable to fine"
+  },
+  {
+   "id": "316(4)",
+   "sec": 316,
+   "path": "(4)",
+   "name": "criminal breach of trust by clerk or servant",
+   "max": 84,
+   "words": "may extend to seven years, and shall also be liable to fine"
+  },
+  {
+   "id": "316(5)",
+   "sec": 316,
+   "path": "(5)",
+   "name": "criminal breach of trust by public servant, banker, merchant or agent",
+   "life": true,
+   "max": 120,
+   "words": "imprisonment for life, or with imprisonment of either description for a term which may extend to ten years"
+  },
+  {
+   "id": "317(2)",
+   "sec": 317,
+   "path": "(2)",
+   "name": "receiving stolen property",
+   "max": 36,
+   "fineAlone": true,
+   "words": "may extend to three years, or with fine, or with both"
+  },
+  {
+   "id": "317(3)",
+   "sec": 317,
+   "path": "(3)",
+   "name": "receiving property stolen in a dacoity",
+   "life": true,
+   "max": 120,
+   "words": "imprisonment for life, or with rigorous imprisonment for a term which may extend to ten years"
+  },
+  {
+   "id": "317(4)",
+   "sec": 317,
+   "path": "(4)",
+   "name": "habitually dealing in stolen property",
+   "life": true,
+   "max": 120,
+   "words": "imprisonment for life, or with imprisonment of either description for a term which may extend to ten years"
+  },
+  {
+   "id": "318(2)",
+   "sec": 318,
+   "path": "(2)",
+   "name": "cheating",
+   "max": 36,
+   "fineAlone": true,
+   "words": "may extend to three years, or with fine, or with both"
+  },
+  {
+   "id": "318(3)",
+   "sec": 318,
+   "path": "(3)",
+   "name": "cheating a person whose interest one is bound to protect",
+   "max": 60,
+   "fineAlone": true,
+   "words": "may extend to five years, or with fine, or with both"
+  },
+  {
+   "id": "318(4)",
+   "sec": 318,
+   "path": "(4)",
+   "name": "cheating and dishonestly inducing delivery of property",
+   "max": 84,
+   "words": "may extend to seven years, and shall also be liable to fine"
+  },
+  {
+   "id": "319(2)",
+   "sec": 319,
+   "path": "(2)",
+   "name": "cheating by personation",
+   "max": 60,
+   "fineAlone": true,
+   "words": "may extend to five years, or with fine, or with both"
+  },
+  {
+   "id": "324(2)",
+   "sec": 324,
+   "path": "(2)",
+   "name": "mischief",
+   "max": 6,
+   "fineAlone": true,
+   "words": "may extend to six months, or with fine, or with both"
+  },
+  {
+   "id": "324(3)",
+   "sec": 324,
+   "path": "(3)",
+   "name": "mischief causing loss or damage to any property",
+   "max": 12,
+   "fineAlone": true,
+   "words": "may extend to one year, or with fine, or with both"
+  },
+  {
+   "id": "324(4)",
+   "sec": 324,
+   "path": "(4)",
+   "name": "mischief causing loss of Rs 20,000 to under Rs 1 lakh",
+   "max": 24,
+   "fineAlone": true,
+   "words": "may extend to two years, or with fine, or with both"
+  },
+  {
+   "id": "324(5)",
+   "sec": 324,
+   "path": "(5)",
+   "name": "mischief causing loss of Rs 1 lakh or more",
+   "max": 60,
+   "fineAlone": true,
+   "words": "may extend to five years, or with fine, or with both"
+  },
+  {
+   "id": "324(6)",
+   "sec": 324,
+   "path": "(6)",
+   "name": "mischief after preparation for death, hurt or restraint",
+   "max": 60,
+   "words": "may extend to five years, and shall also be liable to fine"
+  },
+  {
+   "id": "325",
+   "sec": 325,
+   "path": "",
+   "name": "mischief by killing or maiming an animal",
+   "max": 60,
+   "fineAlone": true,
+   "words": "may extend to five years, or with fine, or with both"
+  },
+  {
+   "id": "326(a)",
+   "sec": 326,
+   "path": "(a)",
+   "name": "mischief diminishing water supply",
+   "max": 60,
+   "fineAlone": true,
+   "words": "may extend to five years, or with fine, or with both"
+  },
+  {
+   "id": "326(d)",
+   "sec": 326,
+   "path": "(d)",
+   "name": "mischief to navigation signals",
+   "max": 84,
+   "fineAlone": true,
+   "words": "may extend to seven years, or with fine, or with both"
+  },
+  {
+   "id": "326(e)",
+   "sec": 326,
+   "path": "(e)",
+   "name": "mischief to a land-mark fixed by a public servant",
+   "max": 12,
+   "fineAlone": true,
+   "words": "may extend to one year, or with fine, or with both"
+  },
+  {
+   "id": "326(f)",
+   "sec": 326,
+   "path": "(f)",
+   "name": "mischief by fire or explosive to damage property",
+   "max": 84,
+   "words": "may extend to seven years, and shall also be liable to fine"
+  },
+  {
+   "id": "326(g)",
+   "sec": 326,
+   "path": "(g)",
+   "name": "mischief by fire or explosive to destroy a dwelling or place of worship",
+   "life": true,
+   "max": 120,
+   "words": "imprisonment for life, or with imprisonment of either description for a term which may extend to ten years"
+  },
+  {
+   "id": "327(1)",
+   "sec": 327,
+   "path": "(1)",
+   "name": "mischief to destroy or make unsafe a rail, aircraft or vessel",
+   "max": 120,
+   "words": "may extend to ten years, and shall also be liable to fine"
+  },
+  {
+   "id": "327(2)",
+   "sec": 327,
+   "path": "(2)",
+   "name": "the same by fire or explosive",
+   "life": true,
+   "max": 120,
+   "words": "imprisonment for life or with imprisonment of either description for a term which may extend to ten years"
+  },
+  {
+   "id": "329(3)",
+   "sec": 329,
+   "path": "(3)",
+   "name": "criminal trespass",
+   "max": 3,
+   "fineAlone": true,
+   "words": "may extend to three months, or with fine which may extend to five thousand rupees, or with both"
+  },
+  {
+   "id": "329(4)",
+   "sec": 329,
+   "path": "(4)",
+   "name": "house-trespass",
+   "max": 12,
+   "fineAlone": true,
+   "words": "may extend to one year, or with fine which may extend to five thousand rupees, or with both"
+  },
+  {
+   "id": "331(1)",
+   "sec": 331,
+   "path": "(1)",
+   "name": "lurking house-trespass or house-breaking",
+   "max": 24,
+   "words": "may extend to two years, and shall also be liable to fine"
+  },
+  {
+   "id": "331(2)",
+   "sec": 331,
+   "path": "(2)",
+   "name": "the same by night",
+   "max": 36,
+   "words": "may extend to three years, and shall also be liable to fine"
+  },
+  {
+   "id": "331(3)",
+   "sec": 331,
+   "path": "(3)",
+   "name": "the same to commit an offence punishable with imprisonment",
+   "max": 36,
+   "words": "may extend to three years, and shall also be liable to fine"
+  },
+  {
+   "id": "331(3)-theft",
+   "sec": 331,
+   "path": "(3)",
+   "name": "the same to commit theft",
+   "max": 120,
+   "words": "the term of the imprisonment may be extended to ten years"
+  },
+  {
+   "id": "331(4)",
+   "sec": 331,
+   "path": "(4)",
+   "name": "the same by night to commit an offence punishable with imprisonment",
+   "max": 60,
+   "words": "may extend to five years, and shall also be liable to fine"
+  },
+  {
+   "id": "331(4)-theft",
+   "sec": 331,
+   "path": "(4)",
+   "name": "the same by night to commit theft",
+   "max": 168,
+   "words": "the term of the imprisonment may be extended to fourteen years"
+  },
+  {
+   "id": "331(5)",
+   "sec": 331,
+   "path": "(5)",
+   "name": "the same after preparation for hurt",
+   "max": 120,
+   "words": "a term which may extend to ten years, and shall also be liable to fine"
+  },
+  {
+   "id": "331(6)",
+   "sec": 331,
+   "path": "(6)",
+   "name": "the same by night after preparation for hurt",
+   "max": 168,
+   "words": "may extend to fourteen years, and shall also be liable to fine"
+  },
+  {
+   "id": "331(7)",
+   "sec": 331,
+   "path": "(7)",
+   "name": "the same causing grievous hurt",
+   "life": true,
+   "max": 120,
+   "words": "imprisonment for life, or imprisonment of either description for a term which may extend to ten years"
+  },
+  {
+   "id": "331(8)",
+   "sec": 331,
+   "path": "(8)",
+   "name": "the same by night, where any of them causes grievous hurt",
+   "life": true,
+   "max": 120,
+   "words": "imprisonment for life, or with imprisonment of either description for a term which may extend to ten years"
+  },
+  {
+   "id": "332(a)",
+   "sec": 332,
+   "path": "(a)",
+   "name": "house-trespass to commit an offence punishable with death",
+   "life": true,
+   "max": 120,
+   "words": "imprisonment for life, or with rigorous imprisonment for a term not exceeding ten years"
+  },
+  {
+   "id": "332(b)",
+   "sec": 332,
+   "path": "(b)",
+   "name": "house-trespass to commit an offence punishable with life",
+   "max": 120,
+   "words": "a term not exceeding ten years"
+  },
+  {
+   "id": "332(c)",
+   "sec": 332,
+   "path": "(c)",
+   "name": "house-trespass to commit an offence punishable with imprisonment",
+   "max": 24,
+   "words": "may extend to two years, and shall also be liable to fine"
+  },
+  {
+   "id": "332(c)-theft",
+   "sec": 332,
+   "path": "(c)/proviso",
+   "name": "house-trespass to commit theft",
+   "max": 84,
+   "words": "the term of the imprisonment may be extended to seven years"
+  },
+  {
+   "id": "333",
+   "sec": 333,
+   "path": "",
+   "name": "house-trespass after preparation for hurt",
+   "max": 84,
+   "words": "may extend to seven years, and shall also be liable to fine"
+  },
+  {
+   "id": "334(1)",
+   "sec": 334,
+   "path": "(1)",
+   "name": "dishonestly breaking open a receptacle",
+   "max": 24,
+   "fineAlone": true,
+   "words": "may extend to two years, or with fine, or with both"
+  },
+  {
+   "id": "334(2)",
+   "sec": 334,
+   "path": "(2)",
+   "name": "the same by a person entrusted with it",
+   "max": 36,
+   "fineAlone": true,
+   "words": "may extend to three years, or with fine, or with both"
+  }
+ ],
+ "aggravations": [
+  [
+   "304(2)",
+   "303(2)",
+   "Theft is snatching if"
+  ],
+  [
+   "304(2)-repeat",
+   "303(2)-repeat",
+   "Theft is snatching if"
+  ],
+  [
+   "305",
+   "303(2)",
+   "Whoever commits theft—"
+  ],
+  [
+   "306",
+   "303(2)",
+   "commits theft in respect of any property in the possession of his master"
+  ],
+  [
+   "307",
+   "303(2)",
+   "Whoever commits theft, having made preparation"
+  ],
+  [
+   "309(4)",
+   "303(2)",
+   "Theft is robbery if"
+  ],
+  [
+   "309(4)",
+   "308(2)",
+   "Extortion is robbery if"
+  ],
+  [
+   "309(4)-highway",
+   "309(4)",
+   "if the robbery be committed on the highway between sunset and sunrise"
+  ],
+  [
+   "309(6)",
+   "309(4)",
+   "in committing or in attempting to commit robbery, voluntarily causes hurt"
+  ],
+  [
+   "310(2)",
+   "309(4)",
+   "When five or more persons conjointly commit or attempt to commit a robbery"
+  ],
+  [
+   "310(3)",
+   "310(2)",
+   "commits murder in so committing dacoity"
+  ],
+  [
+   "311-robbery",
+   "309(4)",
+   "If, at the time of committing robbery or dacoity, the offender uses any deadly weapon"
+  ],
+  [
+   "312-attempt",
+   "309(5)",
+   "If, at the time of attempting to commit robbery or dacoity, the offender is armed"
+  ],
+  [
+   "308(5)",
+   "308(2)",
+   "Whoever commits extortion by putting any person in fear of death"
+  ],
+  [
+   "308(7)",
+   "308(2)",
+   "Whoever commits extortion by putting any person in fear of an accusation"
+  ],
+  [
+   "308(4)",
+   "308(3)",
+   "puts or attempts to put any person in fear of death or of grievous hurt"
+  ],
+  [
+   "308(6)",
+   "308(3)",
+   "puts or attempts to put any person in fear of an accusation"
+  ],
+  [
+   "315",
+   "314",
+   "dishonestly misappropriates or converts to his own use any property",
+   true
+  ],
+  [
+   "315-servant",
+   "315",
+   "if the offender at the time of such person’s decease was employed by him as a clerk or servant"
+  ],
+  [
+   "316(2)",
+   "314",
+   "dishonestly misappropriates or converts to his own use that property",
+   true
+  ],
+  [
+   "316(3)",
+   "316(2)",
+   "commits criminal breach of trust in respect of such property"
+  ],
+  [
+   "316(4)",
+   "316(2)",
+   "commits criminal breach of trust in respect of that property"
+  ],
+  [
+   "316(5)",
+   "316(2)",
+   "commits criminal breach of trust in respect of that property"
+  ],
+  [
+   "316(5)",
+   "314",
+   "dishonestly misappropriates or converts to his own use that property",
+   true
+  ],
+  [
+   "317(3)",
+   "317(2)",
+   "dishonestly receives or retains any stolen property"
+  ],
+  [
+   "318(3)",
+   "318(2)",
+   "Whoever cheats with the knowledge"
+  ],
+  [
+   "318(4)",
+   "318(2)",
+   "Whoever cheats and thereby dishonestly induces"
+  ],
+  [
+   "319(2)",
+   "318(2)",
+   "if he cheats by pretending to be some other person"
+  ],
+  [
+   "324(3)",
+   "324(2)",
+   "Whoever commits mischief and thereby causes loss or damage"
+  ],
+  [
+   "324(4)",
+   "324(3)",
+   "Whoever commits mischief and thereby causes loss or damage to the amount"
+  ],
+  [
+   "324(5)",
+   "324(3)",
+   "Whoever commits mischief and thereby causes loss or damage to the amount"
+  ],
+  [
+   "324(6)",
+   "324(2)",
+   "Whoever commits mischief, having made preparation"
+  ],
+  [
+   "325",
+   "324(2)",
+   "Whoever commits mischief by killing"
+  ],
+  [
+   "326(a)",
+   "324(2)",
+   "Whoever commits mischief by,—"
+  ],
+  [
+   "326(d)",
+   "324(2)",
+   "Whoever commits mischief by,—"
+  ],
+  [
+   "326(e)",
+   "324(2)",
+   "Whoever commits mischief by,—"
+  ],
+  [
+   "326(f)",
+   "324(2)",
+   "Whoever commits mischief by,—"
+  ],
+  [
+   "326(g)",
+   "326(f)",
+   "fire or any explosive substance"
+  ],
+  [
+   "327(1)",
+   "324(2)",
+   "Whoever commits mischief to any rail, aircraft"
+  ],
+  [
+   "327(2)",
+   "327(1)",
+   "such mischief as is described in sub-section (1)"
+  ],
+  [
+   "329(4)",
+   "329(3)",
+   "Whoever commits criminal trespass by entering into or remaining in any building"
+  ],
+  [
+   "331(1)",
+   "329(4)",
+   "Whoever commits lurking house-trespass or house-breaking"
+  ],
+  [
+   "331(2)",
+   "331(1)",
+   "after sunset and before sunrise"
+  ],
+  [
+   "331(3)",
+   "331(1)",
+   "in order to the committing of any offence punishable with imprisonment"
+  ],
+  [
+   "331(3)",
+   "332(c)",
+   "in order to the committing of any offence punishable with imprisonment"
+  ],
+  [
+   "331(3)-theft",
+   "331(3)",
+   "if the offence intended to be committed is theft"
+  ],
+  [
+   "331(3)-theft",
+   "332(c)-theft",
+   "if the offence intended to be committed is theft"
+  ],
+  [
+   "331(4)",
+   "331(2)",
+   "after sunset and before sunrise, in order to the committing of any offence"
+  ],
+  [
+   "331(4)",
+   "331(3)",
+   "after sunset and before sunrise, in order to the committing of any offence"
+  ],
+  [
+   "331(4)-theft",
+   "331(3)-theft",
+   "if the offence intended to be committed is theft"
+  ],
+  [
+   "331(5)",
+   "331(1)",
+   "having made preparation for causing hurt"
+  ],
+  [
+   "331(5)",
+   "333",
+   "having made preparation for causing hurt"
+  ],
+  [
+   "331(6)",
+   "331(5)",
+   "after sunset and before sunrise, having made preparation"
+  ],
+  [
+   "331(6)",
+   "331(2)",
+   "after sunset and before sunrise, having made preparation"
+  ],
+  [
+   "331(7)",
+   "331(1)",
+   "whilst committing lurking house-trespass or house-breaking, causes grievous hurt"
+  ],
+  [
+   "331(8)",
+   "331(2)",
+   "after sunset and before sunrise, any person guilty of such offence shall voluntarily cause"
+  ],
+  [
+   "332(a)",
+   "329(4)",
+   "Whoever commits house-trespass in order to the committing of any offence"
+  ],
+  [
+   "332(b)",
+   "329(4)",
+   "Whoever commits house-trespass in order to the committing of any offence"
+  ],
+  [
+   "332(c)",
+   "329(4)",
+   "Whoever commits house-trespass in order to the committing of any offence"
+  ],
+  [
+   "332(c)-theft",
+   "332(c)",
+   "if the offence intended to be committed is theft"
+  ],
+  [
+   "333",
+   "329(4)",
+   "Whoever commits house-trespass, having made preparation"
+  ],
+  [
+   "334(2)",
+   "334(1)",
+   "being entrusted with any closed receptacle"
+  ]
+ ],
+ "faults": [
+  {
+   "family": "wording",
+   "kind": "extra word",
+   "sec": 319,
+   "path": "(1)",
+   "words": "substituting one person for or another",
+   "reason": "'for or another' should read 'for another', as in the IPC's s.416 from which it was carried over.",
+   "fix": "knowingly substituting one person for another"
+  },
+  {
+   "family": "wording",
+   "kind": "wrong word",
+   "sec": 331,
+   "path": "(5)",
+   "words": "imprisonment of either description or a term which may extend to ten years",
+   "reason": "'or a term' should read 'for a term'; every other punishment clause in the chapter reads 'of either description for a term'.",
+   "fix": "imprisonment of either description for a term which may extend to ten years"
+  },
+  {
+   "family": "wording",
+   "kind": "missing word; extra word",
+   "sec": 303,
+   "path": "(2)/proviso",
+   "words": "and a person is convicted for the first time, shall upon return of the value of property or restoration of the stolen property, shall be punished",
+   "reason": "The proviso has no subject for its first 'shall' and says 'shall' twice; read as meant, 'he shall, upon return ..., be punished with community service'.",
+   "fix": "and a person is convicted for the first time, he shall, upon return of the value of property or restoration of the stolen property, be punished"
+  },
+  {
+   "family": "logic",
+   "kind": "a rule that can never apply",
+   "sec": 324,
+   "path": "(3)",
+   "words": "Whoever commits mischief and thereby causes loss or damage to any property",
+   "reason": "Mischief is defined in s.324(1) as causing destruction of property or a change that destroys or diminishes its value or utility, i.e. loss or damage to property. Every mischief therefore 'causes loss or damage to any property', so s.324(3) (up to one year) reaches every case s.324(2) (up to six months) reaches, and s.324(2) can never be the provision that governs. The IPC's s.427 avoided this with a threshold ('to the amount of fifty rupees or upwards'); the BNS dropped the threshold for the lowest band.",
+   "fix": "give s.324(3) a lower monetary bound (e.g. 'to the amount of five thousand rupees and more but less than twenty thousand rupees')"
+  },
+  {
+   "family": "logic",
+   "kind": "aggravated case punished less",
+   "sec": 304,
+   "path": "(2)",
+   "words": "Whoever commits snatching, shall be punished with imprisonment of either description for a term which may extend to three years",
+   "reason": "Snatching is a case of theft (s.304(1): 'Theft is snatching if'). For a second or subsequent conviction, theft carries rigorous imprisonment of one to five years (s.303(2)); snatching has no repeat provision, so a repeat snatcher convicted under s.304 faces at most three years and no minimum. Proved below: theorem ch17_ceiling_violations and ch17_floor_violations.",
+   "fix": "add to s.304(2) the repeat-conviction clause of s.303(2), or make a conviction under s.304 count as a conviction under s.303 for that clause"
+  },
+  {
+   "family": "logic",
+   "kind": "aggravated case punished less",
+   "sec": 314,
+   "path": "",
+   "words": "shall not be less than six months but which may extend to two years and with fine",
+   "reason": "s.314 gives simple dishonest misappropriation of movable property a minimum of six months' imprisonment (new in the BNS; IPC s.403 had none). The aggravated forms of the same act have no minimum: misappropriating a deceased person's property (s.315), and criminal breach of trust, including by a public servant or banker (s.316(2)-(5), which allow a fine alone or carry no floor). A finder who keeps a lost ring must be imprisoned for six months; a trustee who embezzles need not be. Proved below: theorem ch17_floor_violations.",
+   "fix": "remove the minimum from s.314, or give s.315 and s.316 at least the same floor"
+  }
+ ],
+ "counts": [
+  {
+   "sec": 330,
+   "parent": "(2)",
+   "kind": "clause",
+   "n": 6,
+   "words": "in any of the six ways hereinafter described"
+  }
+ ]
+}

@@ -1,0 +1,3350 @@
+[
+ {
+  "state": "Andaman and Nicobar Islands",
+  "uuid": "aa4dba27-9551-49ed-92de-b3b32b5b0333",
+  "items": 460,
+  "colls": [
+   [
+    "ce611a76-e632-4cee-8314-c4e6fa3abe65",
+    "Act Amendments"
+   ],
+   [
+    "86d0a325-91b4-495d-adee-2ab352e43dab",
+    "Acts"
+   ],
+   [
+    "0dcd6727-758b-4294-ab46-360af61d1512",
+    "Acts Not Enforced"
+   ],
+   [
+    "828e7cc2-a7d6-4098-85b6-df3a366bc9d1",
+    "Annexure"
+   ],
+   [
+    "f6673c55-7cab-4944-9c3a-11dbbcd945b0",
+    "Appendix"
+   ],
+   [
+    "44396337-300a-455a-9429-9719132971d1",
+    "Circular"
+   ],
+   [
+    "38ed108b-3169-4f7b-9ca2-c630f6b3a024",
+    "Form"
+   ],
+   [
+    "f9579f91-9e46-4527-be8f-189abb6155c0",
+    "Notification"
+   ],
+   [
+    "92a8d20f-e755-493f-937a-b4adc38b42a6",
+    "Order"
+   ],
+   [
+    "f73dad4a-b0e2-43eb-b4a1-1396f75b5caa",
+    "Order Footnote"
+   ],
+   [
+    "2878ebf7-4b2a-4851-8626-b1606cd17519",
+    "Ordinance"
+   ],
+   [
+    "1106800d-6268-4c8f-bd25-27de368b7481",
+    "Preamble"
+   ],
+   [
+    "ee280945-c806-42c7-8d62-e9a343e6d4d6",
+    "Regulation"
+   ],
+   [
+    "e6ec1c09-6072-4d01-bca2-bffc59f675cb",
+    "Repeal Acts"
+   ],
+   [
+    "03a43989-3d46-4b38-ba00-13efb3351607",
+    "Rule"
+   ],
+   [
+    "a2d91aa7-4743-4f67-8c82-eaffe286931a",
+    "Schedule"
+   ],
+   [
+    "4031e97e-7d21-4488-99c7-db61e792bf4a",
+    "Schedule Order"
+   ],
+   [
+    "ede031a8-0d66-4a61-a708-8e03bf310438",
+    "Schordrule"
+   ],
+   [
+    "837cd6b9-dcdd-4080-bef0-00490d6ddb8d",
+    "Section"
+   ],
+   [
+    "03bf6962-7aa6-48e1-ad3f-85526941d95a",
+    "Spent Acts"
+   ]
+  ],
+  "acts": {
+   "Acts": 70,
+   "Acts Not Enforced": 0,
+   "Repeal Acts": 0,
+   "Spent Acts": 0
+  }
+ },
+ {
+  "state": "Andhra Pradesh",
+  "uuid": "bd41570a-ba81-4bef-987c-20a1cda1689f",
+  "items": 256,
+  "colls": [
+   [
+    "331b7209-27f1-41be-a416-594a169aadd9",
+    "Act Amendments"
+   ],
+   [
+    "42473c6a-4519-4ba0-b3cf-48c944e4df4d",
+    "Acts"
+   ],
+   [
+    "1053b5b6-033c-409f-ab21-0076d869cd0b",
+    "Acts Not Enforced"
+   ],
+   [
+    "b3dd7e10-3541-447c-b184-40d416621078",
+    "Annexure"
+   ],
+   [
+    "1bd5016b-1ccd-45e1-9c8d-bf3b6f6c0375",
+    "Appendix"
+   ],
+   [
+    "2bcb11ff-3939-49eb-b0f6-d81986f8abb4",
+    "Circular"
+   ],
+   [
+    "d75ea87c-698b-46f9-9b0f-23baad0f5511",
+    "Form"
+   ],
+   [
+    "47250897-74f2-4c3e-ac26-45d9427efeb0",
+    "Notification"
+   ],
+   [
+    "3dbb8447-71a2-4611-989a-7726eac9e7fd",
+    "Order"
+   ],
+   [
+    "74cdecee-6279-4fe2-9717-b6906ca944bc",
+    "Order Footnote"
+   ],
+   [
+    "b4f70745-4a0c-4289-ab4c-db3bb34c875b",
+    "Ordinance"
+   ],
+   [
+    "75f11af5-5421-4c82-9dc1-54fd30961459",
+    "Preamble"
+   ],
+   [
+    "2444ab02-82f0-46b0-9542-bda2798bebf7",
+    "Regulation"
+   ],
+   [
+    "afb18c8e-a1fb-44a4-a945-6a3808053081",
+    "Repeal Acts"
+   ],
+   [
+    "3dfd55f7-a2bc-4e2b-b796-a1555c7f778d",
+    "Rule"
+   ],
+   [
+    "8d664b5a-394c-4ce4-8053-14f9964c1f04",
+    "Schedule"
+   ],
+   [
+    "39c4acd0-f558-474e-8cda-776346a0381f",
+    "Schedule Order"
+   ],
+   [
+    "d788e801-6571-42b0-ba9a-6ed01b97c9cf",
+    "Schordrule"
+   ],
+   [
+    "56e31da6-0c22-4f3b-a037-ae31b7bc140e",
+    "Section"
+   ],
+   [
+    "444b5139-6091-4e1e-8db6-aa78dfa068fd",
+    "Spent Acts"
+   ]
+  ],
+  "acts": {
+   "Acts": 256,
+   "Acts Not Enforced": 0,
+   "Repeal Acts": 0,
+   "Spent Acts": 0
+  }
+ },
+ {
+  "state": "Arunachal Pradesh",
+  "uuid": "37fc613b-7fef-4e7e-a87b-fc96d394c5ff",
+  "items": 382,
+  "colls": [
+   [
+    "27b96adf-cd75-4096-ac3c-a9df4a5045db",
+    "Act Amendments"
+   ],
+   [
+    "d548c06e-8a96-4218-9549-19ea4ed147fb",
+    "Acts"
+   ],
+   [
+    "770a2436-0f28-4a37-8d0f-581f129419c2",
+    "Acts Not Enforced"
+   ],
+   [
+    "1210190e-4e5a-4eb9-be8f-d84669c3ce98",
+    "Annexure"
+   ],
+   [
+    "2165827c-e73d-452f-82c4-185a3f104c57",
+    "Appendix"
+   ],
+   [
+    "2b21570a-cf61-448d-8efb-128ad2e584f7",
+    "Circular"
+   ],
+   [
+    "27e05621-16d4-4e5b-9a94-9ce23a5bf517",
+    "Form"
+   ],
+   [
+    "117c314b-7695-439e-827a-aa97fe45daac",
+    "Notification"
+   ],
+   [
+    "a7254d72-db55-4141-84cd-643931868cbc",
+    "Order"
+   ],
+   [
+    "91278646-9b72-45da-aef2-7f69706d7d28",
+    "Order Footnote"
+   ],
+   [
+    "65755324-3efe-48a8-9015-bad2906a9ee0",
+    "Ordinance"
+   ],
+   [
+    "09a8c9c3-84d5-4508-8402-d44f62266189",
+    "Preamble"
+   ],
+   [
+    "3bbf8fd8-85b8-4a81-9cb2-f8b061d4dad0",
+    "Regulation"
+   ],
+   [
+    "11b9c59d-cead-4b9a-9f73-9f5330bc4ef7",
+    "Repeal Acts"
+   ],
+   [
+    "5e33e6d8-c45b-49dd-adad-592d34205250",
+    "Rule"
+   ],
+   [
+    "5e6fc9c5-7e48-47e2-891c-0ff43e6ed4f6",
+    "Schedule"
+   ],
+   [
+    "56f14384-2ffb-47f8-9b2f-acad317142e9",
+    "Schedule Order"
+   ],
+   [
+    "2ecae980-d081-408d-ae8f-effd431260c3",
+    "Schordrule"
+   ],
+   [
+    "29c0b131-cf37-4d6f-bcf2-456fd97f3f04",
+    "Section"
+   ],
+   [
+    "3a50ec30-bdff-486d-a985-ed17ce31731e",
+    "Spent Acts"
+   ]
+  ],
+  "acts": {
+   "Acts": 149,
+   "Acts Not Enforced": 0,
+   "Repeal Acts": 0,
+   "Spent Acts": 0
+  }
+ },
+ {
+  "state": "Assam",
+  "uuid": "0b5fa463-16d8-4694-8755-acbc6558b7ed",
+  "items": 1176,
+  "colls": [
+   [
+    "239c46ae-edb1-47f4-838b-7054cbe42adf",
+    "Act Amendments"
+   ],
+   [
+    "fd57fc24-15ff-463b-815d-42aaef0ebfbb",
+    "Acts"
+   ],
+   [
+    "0ff55913-8647-41f4-bb22-4425840b7d70",
+    "Acts Not Enforced"
+   ],
+   [
+    "897222e5-4fdd-4142-a5c2-3309428753f5",
+    "Annexure"
+   ],
+   [
+    "d99ced3a-3cff-4aec-86c7-4bf99de9d6ea",
+    "Appendix"
+   ],
+   [
+    "8efe6e8b-c756-44b6-86fb-1f3553df7a8a",
+    "Circular"
+   ],
+   [
+    "df7b721c-fbb1-4332-9ace-5810f7f84aac",
+    "Form"
+   ],
+   [
+    "2b3be673-f580-461b-bac2-fb73ecfe73f6",
+    "Notification"
+   ],
+   [
+    "c29c58b9-4a20-494c-8883-8a66a6371087",
+    "Order"
+   ],
+   [
+    "702c084b-d39d-4276-a37e-7f867c2f1db0",
+    "Order Footnote"
+   ],
+   [
+    "be84367d-0b45-4518-8a7f-62237e4c36e2",
+    "Ordinance"
+   ],
+   [
+    "ea218856-614f-4b14-a832-dc53e1859707",
+    "Preamble"
+   ],
+   [
+    "6b03704f-82c7-4de7-8239-95021713db4c",
+    "Regulation"
+   ],
+   [
+    "56628131-5267-4ca5-97f3-5c5f89c82a81",
+    "Repeal Acts"
+   ],
+   [
+    "f338f53a-03d2-4e2c-b50f-8c4ef8c6abf9",
+    "Rule"
+   ],
+   [
+    "1cf902fc-ebd0-4304-9db2-f3f03430c744",
+    "Schedule"
+   ],
+   [
+    "595f2ea2-2495-4740-a0ac-811883cac52c",
+    "Schedule Order"
+   ],
+   [
+    "dbfd09fa-c1b9-4438-adae-47175f7b9d3d",
+    "Schordrule"
+   ],
+   [
+    "ee027076-d69a-447a-a454-53bcf68bf9b8",
+    "Section"
+   ],
+   [
+    "5baafa82-754e-4ae0-854f-5d42576f2949",
+    "Spent Acts"
+   ]
+  ],
+  "acts": {
+   "Acts": 1128,
+   "Acts Not Enforced": 0,
+   "Repeal Acts": 0,
+   "Spent Acts": 0
+  }
+ },
+ {
+  "state": "Bihar",
+  "uuid": "374b519b-fe97-474e-898d-31b55a6ead70",
+  "items": 1304,
+  "colls": [
+   [
+    "16f82362-5a8e-425d-a93f-38bff5974aec",
+    "Act Amendments"
+   ],
+   [
+    "393e3d1f-99f7-4561-b80e-5230aac18403",
+    "Acts"
+   ],
+   [
+    "0191825a-1bb6-48bf-8ff5-02a2f0ff8eae",
+    "Acts Not Enforced"
+   ],
+   [
+    "816f2aec-983f-4dc6-b724-9ba10c914f74",
+    "Annexure"
+   ],
+   [
+    "be22db1b-4a00-4cde-a6e9-541cc7564bba",
+    "Appendix"
+   ],
+   [
+    "7ae93493-1621-47b5-993c-6000fab3416a",
+    "Circular"
+   ],
+   [
+    "6c7acf5f-dfcb-4d66-84b2-c4c7a03724d2",
+    "Form"
+   ],
+   [
+    "d01e800c-53fa-41ec-a2fb-9d2e9840aa4b",
+    "Notification"
+   ],
+   [
+    "c06b1698-906f-4bfd-a32a-9391493aa9e7",
+    "Order"
+   ],
+   [
+    "625826df-0976-480f-949d-04e703edf45c",
+    "Order Footnote"
+   ],
+   [
+    "2e80d8ad-b1fe-4522-95ea-e14860c79d78",
+    "Ordinance"
+   ],
+   [
+    "21ff3a3b-95ae-4bf4-ab91-654e7851d88f",
+    "Preamble"
+   ],
+   [
+    "47ffa47c-bd1d-4ad7-be6d-9c70e9295815",
+    "Regulation"
+   ],
+   [
+    "6b963568-0d56-4ec1-ae72-8a6f4020be6b",
+    "Repeal Acts"
+   ],
+   [
+    "697bd917-fbd1-4aab-8679-a22838ab9f04",
+    "Rule"
+   ],
+   [
+    "2abb9518-0935-4b7a-8233-2629bf7d4436",
+    "Schedule"
+   ],
+   [
+    "d5dd14d1-8c28-4147-968d-7fbef6cdc75e",
+    "Schedule Order"
+   ],
+   [
+    "fefd7587-c870-409d-8a26-646e4478bcc8",
+    "Schordrule"
+   ],
+   [
+    "0a87587b-4a36-4b14-b8e6-98c9be308c22",
+    "Section"
+   ],
+   [
+    "3eb33289-32d4-43c2-8658-159c59a64020",
+    "Spent Acts"
+   ]
+  ],
+  "acts": {
+   "Acts": 334,
+   "Acts Not Enforced": 0,
+   "Repeal Acts": 0,
+   "Spent Acts": 0
+  }
+ },
+ {
+  "state": "Chandigarh",
+  "uuid": "412d78e1-9110-411f-b5b4-537f4da907f1",
+  "items": 1257,
+  "colls": [
+   [
+    "b3b0d1e1-cafe-46f3-841b-adc88d9c0527",
+    "Act Amendments"
+   ],
+   [
+    "52e82145-f958-466c-ac43-81e5666b016f",
+    "Acts"
+   ],
+   [
+    "dca8843d-8507-40bf-9078-ec7d346481fd",
+    "Acts Not Enforced"
+   ],
+   [
+    "53ff39fe-2434-45ec-9019-ed67080c77ea",
+    "Annexure"
+   ],
+   [
+    "f5559640-d8a0-4362-bde1-4f1fd9dae0ba",
+    "Appendix"
+   ],
+   [
+    "19a5cd32-80b1-4283-b73e-0d1a2f60f367",
+    "Circular"
+   ],
+   [
+    "3d2ab78c-6267-494b-82c4-c630a25a5b0a",
+    "Form"
+   ],
+   [
+    "083c2177-1795-4c5d-b8f9-06c254b2bf76",
+    "Notification"
+   ],
+   [
+    "5f01d901-e6a6-4c60-8d62-3c5bfda4b56b",
+    "Order"
+   ],
+   [
+    "7b31e5dc-1322-420c-aa81-4ef604215edd",
+    "Order Footnote"
+   ],
+   [
+    "3195891f-45a5-4ebd-bb5f-6974642f2f06",
+    "Ordinance"
+   ],
+   [
+    "ab3158d8-4910-4532-8ca1-bf541a8bf08e",
+    "Preamble"
+   ],
+   [
+    "13016424-48f6-42ce-8b61-da9c39baa79b",
+    "Regulation"
+   ],
+   [
+    "0fb0bafc-41f1-47ac-b04f-12632cd7c788",
+    "Repeal Acts"
+   ],
+   [
+    "0f8727d6-e2cb-45e5-98e1-045973e4347c",
+    "Rule"
+   ],
+   [
+    "dfc70d3a-aeea-4916-8a54-6abad939dafd",
+    "Schedule"
+   ],
+   [
+    "5c935b7e-ff51-4a87-ab8d-0dd6515db84e",
+    "Schedule Order"
+   ],
+   [
+    "0b33aa3e-b6f0-4826-9f76-d6013ff89b42",
+    "Schordrule"
+   ],
+   [
+    "fd3861b1-4cc5-421f-a998-6d9b4bd2b030",
+    "Section"
+   ],
+   [
+    "a407e829-d01a-46bd-a8af-9b6dbe368a54",
+    "Spent Acts"
+   ]
+  ],
+  "acts": {
+   "Acts": 263,
+   "Acts Not Enforced": 0,
+   "Repeal Acts": 0,
+   "Spent Acts": 0
+  }
+ },
+ {
+  "state": "Chhattisgarh",
+  "uuid": "ea554ae4-28f2-4981-a7c3-7e4b07da4d67",
+  "items": 2083,
+  "colls": [
+   [
+    "d0065596-674d-4470-a07e-b75643f5f2ee",
+    "Act Amendments"
+   ],
+   [
+    "24bd1bfe-0436-471f-8450-66eb66150c6b",
+    "Acts"
+   ],
+   [
+    "9908ccc2-53ed-4291-8e70-82e1e56c7cdc",
+    "Acts Not Enforced"
+   ],
+   [
+    "78636085-36bb-48bf-861f-5758d9867814",
+    "Annexure"
+   ],
+   [
+    "52d9ec2c-8d3c-46a6-b595-0c8eccba34a6",
+    "Appendix"
+   ],
+   [
+    "e9395fe5-a771-48f8-919a-574accf2b474",
+    "Circular"
+   ],
+   [
+    "c6d18947-4e8c-43c6-a86a-a4b4ef34a156",
+    "Form"
+   ],
+   [
+    "bc339ca7-e18a-4972-af5a-bf3519512568",
+    "Notification"
+   ],
+   [
+    "c9841e24-6ec9-4281-886b-eeced5a74f2f",
+    "Order"
+   ],
+   [
+    "09dd2295-9035-4f10-9565-7fe9f08a3127",
+    "Order Footnote"
+   ],
+   [
+    "46f54640-3a0d-40b8-8b85-56ff8da606fa",
+    "Ordinance"
+   ],
+   [
+    "08389faf-7c21-449a-8aa1-c6ed328a69e8",
+    "Preamble"
+   ],
+   [
+    "b0a55293-2b53-4109-a88b-8b7c3717eaf5",
+    "Regulation"
+   ],
+   [
+    "04388ac5-14e8-48c7-989a-f63e2cf7f247",
+    "Repeal Acts"
+   ],
+   [
+    "7f6c33fa-b0d7-485c-adc3-865bf0a96911",
+    "Rule"
+   ],
+   [
+    "face41c5-f161-4b5f-bf93-4eac6b2a94da",
+    "Schedule"
+   ],
+   [
+    "8b53b88c-fcde-46a0-a0d2-423b31f40aa5",
+    "Schedule Order"
+   ],
+   [
+    "545e7874-0b1d-4ee4-8b2d-47e8bd143c7d",
+    "Schordrule"
+   ],
+   [
+    "58f4818f-dd47-40c2-ae6a-92fed6181c3b",
+    "Section"
+   ],
+   [
+    "255c2cf0-bdd4-46e9-98bb-9e1f8447c8ca",
+    "Spent Acts"
+   ]
+  ],
+  "acts": {
+   "Acts": 523,
+   "Acts Not Enforced": 0,
+   "Repeal Acts": 0,
+   "Spent Acts": 0
+  }
+ },
+ {
+  "state": "Dadra and Nagar Haveli and Daman and Diu",
+  "uuid": "f88fc48f-31cf-444f-82b1-34a5c918e3c3",
+  "items": 465,
+  "colls": [
+   [
+    "732b3706-fb4c-4d82-8cd1-f6a632f8f83f",
+    "Act Amendments"
+   ],
+   [
+    "15a36246-53e9-4a6e-8ea7-18d5251b5084",
+    "Acts"
+   ],
+   [
+    "6ebf1e2a-d502-424a-aebe-71c11c6891ba",
+    "Acts Not Enforced"
+   ],
+   [
+    "1a73e826-1a33-4689-99ef-454d7966bd2e",
+    "Annexure"
+   ],
+   [
+    "cc0cad06-f53b-401e-b598-e3e5ebacd695",
+    "Appendix"
+   ],
+   [
+    "859b46ed-1233-4143-b40e-dddbd1b24387",
+    "Circular"
+   ],
+   [
+    "5d266d48-bd31-4698-a9d2-026428603a36",
+    "Form"
+   ],
+   [
+    "c74a3781-ffc5-48c4-b302-10090d0f5e5e",
+    "Notification"
+   ],
+   [
+    "8894d602-29bd-4f99-b8cd-6c936622cb35",
+    "Order"
+   ],
+   [
+    "0a24cd5b-7706-4151-98f5-8f827f9f7e04",
+    "Order Footnote"
+   ],
+   [
+    "29323cf1-e998-4220-922d-b76a97361dcc",
+    "Ordinance"
+   ],
+   [
+    "1d5af78e-72ac-49eb-9866-b6fd3a312f07",
+    "Preamble"
+   ],
+   [
+    "60aa0850-11fe-4663-9811-c757e7f8afd8",
+    "Regulation"
+   ],
+   [
+    "4ab3203c-7201-4681-ba0d-b39025b58bdb",
+    "Repeal Acts"
+   ],
+   [
+    "42b34ab5-7293-44b8-8c9d-c9b2ae7eb244",
+    "Rule"
+   ],
+   [
+    "1a271a8b-6a5e-4f8f-aa79-b40ede790da9",
+    "Schedule"
+   ],
+   [
+    "338ea480-9f52-48d6-b029-35fd62ac8230",
+    "Schedule Order"
+   ],
+   [
+    "769c6c2e-d291-4b52-9a1d-6199875b930f",
+    "Schordrule"
+   ],
+   [
+    "5734cc4b-e3c4-4884-9295-55c4617b1605",
+    "Section"
+   ],
+   [
+    "3d7dc23f-118c-4865-9300-c348be4cecdc",
+    "Spent Acts"
+   ]
+  ],
+  "acts": {
+   "Acts": 228,
+   "Acts Not Enforced": 0,
+   "Repeal Acts": 0,
+   "Spent Acts": 0
+  }
+ },
+ {
+  "state": "Delhi",
+  "uuid": "3669f28b-fc9d-4d11-8f50-ae6a9040aea6",
+  "items": 2384,
+  "colls": [
+   [
+    "5b0173b0-63f2-4e06-9c59-b755be91a556",
+    "Act Amendments"
+   ],
+   [
+    "fab45c37-d2d4-4719-818a-b6358754e5a4",
+    "Acts"
+   ],
+   [
+    "6b201972-ab72-477e-925f-bbbd1fb1712d",
+    "Acts Not Enforced"
+   ],
+   [
+    "19f0682e-d66c-4f29-8caf-0f68f2a11c3f",
+    "Annexure"
+   ],
+   [
+    "4c94c834-dd37-42e4-8794-fa22d2d2dc59",
+    "Appendix"
+   ],
+   [
+    "0575043e-ed49-4af9-a049-369e4de2f1fa",
+    "Circular"
+   ],
+   [
+    "d15f7824-f163-433e-be8a-e1639764bbd4",
+    "Form"
+   ],
+   [
+    "6215ed7a-e2ae-46e4-b23a-901f16f3bdc8",
+    "Notification"
+   ],
+   [
+    "e85b9825-47e5-4dd6-ad20-5842195c60b4",
+    "Order"
+   ],
+   [
+    "ac64a1ae-d261-4827-aa94-1f269dc84c01",
+    "Order Footnote"
+   ],
+   [
+    "dd4d3f45-36c3-4169-bc5d-578ef4663905",
+    "Ordinance"
+   ],
+   [
+    "873086ba-0d75-4885-b8a8-a7f92f08670f",
+    "Preamble"
+   ],
+   [
+    "c590661f-a83d-4c0f-ac77-f6f489692bff",
+    "Regulation"
+   ],
+   [
+    "acfae3d2-6c52-43f1-933d-84140e8975d9",
+    "Repeal Acts"
+   ],
+   [
+    "021a68fd-47d5-459d-86f3-6323dbacafc5",
+    "Rule"
+   ],
+   [
+    "bbb11c35-057c-4b8e-aa0e-049a519e8483",
+    "Schedule"
+   ],
+   [
+    "bef785e3-c50a-4842-a3bb-e1a2f326db01",
+    "Schedule Order"
+   ],
+   [
+    "fb029a80-a2b5-4a61-8c0d-e0f883070392",
+    "Schordrule"
+   ],
+   [
+    "da91161b-20db-4fcc-895b-4d3f0a0aa412",
+    "Section"
+   ],
+   [
+    "1b9ec9c5-7684-4634-863b-ab1460abec5a",
+    "Spent Acts"
+   ]
+  ],
+  "acts": {
+   "Acts": 142,
+   "Acts Not Enforced": 0,
+   "Repeal Acts": 0,
+   "Spent Acts": 0
+  }
+ },
+ {
+  "state": "Goa",
+  "uuid": "5787502c-6e12-4733-88e3-ec8a9844a0c8",
+  "items": 387,
+  "colls": [
+   [
+    "364fffcb-96ca-4ec8-8889-b7b1e91bd866",
+    "Act Amendments"
+   ],
+   [
+    "c2a07a3c-ea2e-4041-ac66-df0760fbd3e8",
+    "Acts"
+   ],
+   [
+    "2c4c66c7-e60b-46f7-90e2-61a8d244959a",
+    "Acts Not Enforced"
+   ],
+   [
+    "71793e09-45cb-49a4-af85-92a76f3f37d3",
+    "Annexure"
+   ],
+   [
+    "cf11dc22-0d21-4172-b1da-6422ec8021c1",
+    "Appendix"
+   ],
+   [
+    "822e7830-c0e2-4092-ad62-a3ce0b20cd1f",
+    "Circular"
+   ],
+   [
+    "55fc9c5f-ca5d-4882-aba0-15196682a421",
+    "Form"
+   ],
+   [
+    "145cbb31-dd19-44ba-b92f-c652f4a549ba",
+    "Notification"
+   ],
+   [
+    "77c7b017-2c46-4e9e-af56-8277cc0ccd20",
+    "Order"
+   ],
+   [
+    "a2efd961-72b5-4643-8422-2c3bed486b6c",
+    "Order Footnote"
+   ],
+   [
+    "5308f5c7-0f67-4a9d-bf73-9dc93549d3b1",
+    "Ordinance"
+   ],
+   [
+    "7cd5e299-5fac-49e2-bbce-0d1ab49f9474",
+    "Preamble"
+   ],
+   [
+    "8eff4551-6778-4f94-9e54-e4c6907bd009",
+    "Regulation"
+   ],
+   [
+    "8f4a30d4-1dfc-4768-8800-672edacb7c43",
+    "Repeal Acts"
+   ],
+   [
+    "ad6f9443-2d2d-4d76-abaf-9f3a9202040f",
+    "Rule"
+   ],
+   [
+    "111a23a7-f3bc-4af0-a002-6bf947269a5e",
+    "Schedule"
+   ],
+   [
+    "d42d47cb-e98d-4ee9-a966-79ee6f60bdde",
+    "Schedule Order"
+   ],
+   [
+    "fccc92b7-4ea0-48e5-959f-a20459356efc",
+    "Schordrule"
+   ],
+   [
+    "75bd61e7-dc67-4593-a28c-4653f3e808e5",
+    "Section"
+   ],
+   [
+    "3239517d-0ed9-49c7-bb14-3f8b48a3b18b",
+    "Spent Acts"
+   ]
+  ],
+  "acts": {
+   "Acts": 184,
+   "Acts Not Enforced": 0,
+   "Repeal Acts": 0,
+   "Spent Acts": 0
+  }
+ },
+ {
+  "state": "Gujarat",
+  "uuid": "298a0601-b69d-4a07-9d0b-1fe30a6012bc",
+  "items": 377,
+  "colls": [
+   [
+    "603075cc-a6fc-4798-80c9-d2f831c7fae3",
+    "Act Amendments"
+   ],
+   [
+    "3462be4c-8ad3-4e62-b346-5ada678cb832",
+    "Acts"
+   ],
+   [
+    "90b9d4a5-6765-42a5-ba4c-63039154e84a",
+    "Acts Not Enforced"
+   ],
+   [
+    "bcd48744-8527-48d0-a2fb-98435e921b55",
+    "Annexure"
+   ],
+   [
+    "4a12d41b-84dc-42e8-a6ad-8113252f7af2",
+    "Appendix"
+   ],
+   [
+    "6f96c8c5-653d-4ecb-b873-a42272ae3e80",
+    "Circular"
+   ],
+   [
+    "11a45b5f-f036-4153-a386-d586cb4271a2",
+    "Form"
+   ],
+   [
+    "8f738c55-797a-4cb3-9ca4-0bdc877a2154",
+    "Notification"
+   ],
+   [
+    "479a0648-812d-4856-ae85-8efef8e217c0",
+    "Order"
+   ],
+   [
+    "6d53c173-7e83-45a2-b75e-bdc607e144a8",
+    "Order Footnote"
+   ],
+   [
+    "841a7d62-87ce-4162-ae45-d5b4c8cbace3",
+    "Ordinance"
+   ],
+   [
+    "380158ec-d310-4b79-822e-11fa1a306df2",
+    "Preamble"
+   ],
+   [
+    "3d68aeb1-9257-456d-847c-554e186f089f",
+    "Regulation"
+   ],
+   [
+    "c269e560-7393-4cdc-b3c1-6e845388589e",
+    "Repeal Acts"
+   ],
+   [
+    "3ebeaf96-a255-4564-9ba1-8e2db0d4b7a7",
+    "Rule"
+   ],
+   [
+    "b9089c4f-2460-4dc5-934b-2c7c5f946b32",
+    "Schedule"
+   ],
+   [
+    "416c1929-34e5-4179-80b2-73e7aa48f3c5",
+    "Schedule Order"
+   ],
+   [
+    "ba3f60d4-9d55-4406-8e57-11c1ae637dc5",
+    "Schordrule"
+   ],
+   [
+    "45095441-c430-4688-aaca-bf04a387159b",
+    "Section"
+   ],
+   [
+    "a86f7f11-04a3-4722-817a-f77feb05fe90",
+    "Spent Acts"
+   ]
+  ],
+  "acts": {
+   "Acts": 246,
+   "Acts Not Enforced": 0,
+   "Repeal Acts": 0,
+   "Spent Acts": 0
+  }
+ },
+ {
+  "state": "Haryana",
+  "uuid": "c1328da3-1cca-4124-b94b-e1ac407b764a",
+  "items": 2288,
+  "colls": [
+   [
+    "03a2c151-436b-4d6d-8634-d83b159e956f",
+    "Act Amendments"
+   ],
+   [
+    "9903d06c-ff3b-4467-b463-3ad5dbfe200d",
+    "Acts"
+   ],
+   [
+    "fdac9647-b108-434d-a001-4d1c621552f1",
+    "Acts Not Enforced"
+   ],
+   [
+    "4c395365-ed76-4773-bccb-45b6cfc0838c",
+    "Annexure"
+   ],
+   [
+    "3a791716-48c2-4476-a3dd-90efba1a9f42",
+    "Appendix"
+   ],
+   [
+    "7db6bfb4-4b3c-4231-bebf-91de246701dd",
+    "Circular"
+   ],
+   [
+    "e5e83111-f480-4181-8b1d-f6a357035268",
+    "Form"
+   ],
+   [
+    "3ce83c40-7aff-4ab4-8c21-b72d06b1d4c0",
+    "Notification"
+   ],
+   [
+    "9e8c487c-1f44-4d84-8954-409656d6e4ed",
+    "Order"
+   ],
+   [
+    "368cf6b3-6abf-4715-8ee6-3e035ad4b92f",
+    "Order Footnote"
+   ],
+   [
+    "abb120cb-2e95-47f8-852f-74a909b426b1",
+    "Ordinance"
+   ],
+   [
+    "66eec884-f5f7-4be7-b9fc-e4907869d2ff",
+    "Preamble"
+   ],
+   [
+    "351019d5-a0ef-4678-abe3-d26d92e67711",
+    "Regulation"
+   ],
+   [
+    "11d94620-d107-442c-a308-a3edd8f505a5",
+    "Repeal Acts"
+   ],
+   [
+    "7ab0942d-776a-4445-84c1-f88e02b95385",
+    "Rule"
+   ],
+   [
+    "31dcdbd5-2331-4d07-83b3-a096b10b3856",
+    "Schedule"
+   ],
+   [
+    "18cda45c-df33-40f7-8a4e-a098766605e6",
+    "Schedule Order"
+   ],
+   [
+    "21bcf672-5fb6-4f7a-855b-54a67476ddc9",
+    "Schordrule"
+   ],
+   [
+    "d2e4af01-9057-433f-8708-00ce468a411b",
+    "Section"
+   ],
+   [
+    "68ca63c6-a150-4a2b-b58c-488fbb96a733",
+    "Spent Acts"
+   ]
+  ],
+  "acts": {
+   "Acts": 272,
+   "Acts Not Enforced": 0,
+   "Repeal Acts": 0,
+   "Spent Acts": 0
+  }
+ },
+ {
+  "state": "Himachal Pradesh",
+  "uuid": "2f5dfe13-848a-4494-a0d2-256792bc5344",
+  "items": 389,
+  "colls": [
+   [
+    "1d4b00b8-6f13-41a9-b227-59a455034142",
+    "Act Amendments"
+   ],
+   [
+    "f086eea6-73be-425f-a857-ee690fdd7cdb",
+    "Acts"
+   ],
+   [
+    "0d341f3b-3429-492f-9399-4627f4af2f14",
+    "Acts Not Enforced"
+   ],
+   [
+    "5130b05e-9b0c-4065-8acd-9493f573b8ef",
+    "Annexure"
+   ],
+   [
+    "a87ee721-7d66-4519-86ee-c3989443d8a8",
+    "Appendix"
+   ],
+   [
+    "c186a5ee-1ef8-4927-ae7e-e223f2699595",
+    "Circular"
+   ],
+   [
+    "a8469093-c3d0-4ab4-9236-02ca08ea91bd",
+    "Form"
+   ],
+   [
+    "82df041f-3233-4b16-858a-c0552a05738e",
+    "Notification"
+   ],
+   [
+    "6df60971-df2c-4f2d-bb21-f4fbcbae0096",
+    "Order"
+   ],
+   [
+    "c701c668-67cc-433b-b9c4-3920732eeb44",
+    "Order Footnote"
+   ],
+   [
+    "360072de-6074-4efe-bac2-904dc046b84e",
+    "Ordinance"
+   ],
+   [
+    "bc7529a4-903d-485a-bc97-88cd943f28ef",
+    "Preamble"
+   ],
+   [
+    "45aafcf6-e4b8-491e-baef-982c1aded7f1",
+    "Regulation"
+   ],
+   [
+    "3354d3cf-48da-4741-9784-89c1ad229f9c",
+    "Repeal Acts"
+   ],
+   [
+    "73d3cbc1-70f5-4fd8-859d-38fed1c9615d",
+    "Rule"
+   ],
+   [
+    "a9d7a693-f5b4-4484-b809-91b784563bd9",
+    "Schedule"
+   ],
+   [
+    "d8a20815-bd1e-496c-866b-6465ea2c36ab",
+    "Schedule Order"
+   ],
+   [
+    "909f6a49-d0e0-4acd-b185-c8d005b841d7",
+    "Schordrule"
+   ],
+   [
+    "4d921719-6524-4fde-be27-b4b6023d771d",
+    "Section"
+   ],
+   [
+    "165fd198-c5a2-40ae-ae1e-9fc091a403be",
+    "Spent Acts"
+   ]
+  ],
+  "acts": {
+   "Acts": 272,
+   "Acts Not Enforced": 0,
+   "Repeal Acts": 0,
+   "Spent Acts": 0
+  }
+ },
+ {
+  "state": "Jammu and Kashmir",
+  "uuid": "e3af9c56-7593-4fec-9ea7-d44c3e360447",
+  "items": 4809,
+  "colls": [
+   [
+    "ccec9b00-c08c-43cb-8a2e-a7a7fb023e3c",
+    "Act Amendments"
+   ],
+   [
+    "69319435-db60-4e4e-890c-cec006f27790",
+    "Acts"
+   ],
+   [
+    "cb4255a6-05d3-4b8f-a0da-516be2395f56",
+    "Acts Not Enforced"
+   ],
+   [
+    "3193e913-6eba-4fdb-847c-15ef85e564c3",
+    "Annexure"
+   ],
+   [
+    "4ae04479-8d18-47a7-91e5-385db98caf5f",
+    "Appendix"
+   ],
+   [
+    "e6cfee3f-eaf6-44dc-a4ae-552a1c49053c",
+    "Circular"
+   ],
+   [
+    "ffaaea55-04b3-46eb-bf2a-228df18ba808",
+    "Form"
+   ],
+   [
+    "574d1990-ecf4-4bac-94ac-26d21f3769c6",
+    "Notification"
+   ],
+   [
+    "2fc36ecd-91bc-4da1-8758-e363d279c50d",
+    "Order"
+   ],
+   [
+    "80d190ef-9f28-459e-b980-41e943b850ee",
+    "Order Footnote"
+   ],
+   [
+    "ca9d492c-ead5-4cf9-ba10-6ea5155062a6",
+    "Ordinance"
+   ],
+   [
+    "82ab7bdd-bc6a-4d3b-adc6-5e0a2e3cac91",
+    "Preamble"
+   ],
+   [
+    "985e83da-3635-4879-8764-b3973500ed6f",
+    "Regulation"
+   ],
+   [
+    "fe2e2fcd-bfe9-4239-9773-159922448a25",
+    "Repeal Acts"
+   ],
+   [
+    "4f6cbcbf-ca28-40e5-9421-381ecf51dc22",
+    "Rule"
+   ],
+   [
+    "febcb8ee-388b-43ea-b28c-b25cc9fb159d",
+    "Schedule"
+   ],
+   [
+    "ceea6fb8-7e29-4415-831a-fa08910fd1e5",
+    "Schedule Order"
+   ],
+   [
+    "12e7761c-2e33-4740-bd17-22f516d85e07",
+    "Schordrule"
+   ],
+   [
+    "f59bee37-fb6a-4adb-b54c-4dc86e7f3796",
+    "Section"
+   ],
+   [
+    "1a1e0948-0985-4d06-bddf-682753b910b1",
+    "Spent Acts"
+   ]
+  ],
+  "acts": {
+   "Acts": 132,
+   "Acts Not Enforced": 0,
+   "Repeal Acts": 0,
+   "Spent Acts": 0
+  }
+ },
+ {
+  "state": "Jharkhand",
+  "uuid": "d38a1b83-a1d9-424c-97a9-63144b4e7611",
+  "items": 1807,
+  "colls": [
+   [
+    "1db99ae0-886f-4908-aa1a-daeb0929c016",
+    "Act Amendments"
+   ],
+   [
+    "bd4ae9d1-725e-445f-be29-d2ba9756e2f3",
+    "Acts"
+   ],
+   [
+    "7c1aeb25-83b0-45dd-84fb-222f697836f8",
+    "Acts Not Enforced"
+   ],
+   [
+    "64e415de-8f84-4abc-9a67-9022d716e2fe",
+    "Annexure"
+   ],
+   [
+    "f803104e-e443-4fda-8561-b6098f725b5f",
+    "Appendix"
+   ],
+   [
+    "bb5e5b5c-de0a-4437-86cc-35a2e8e89811",
+    "Circular"
+   ],
+   [
+    "6f401134-b891-414d-a82b-dbae17fd04bf",
+    "Form"
+   ],
+   [
+    "2b05cf54-a7e3-4ecd-97b7-7dcd9c7e582f",
+    "Notification"
+   ],
+   [
+    "3a681422-fcc0-4d75-9b88-1f992d330f47",
+    "Order"
+   ],
+   [
+    "ebbbbbc7-f8c8-4b86-acd6-9426b4738b80",
+    "Order Footnote"
+   ],
+   [
+    "d68d1bd6-1c8e-445b-8fbe-e9b8249fa873",
+    "Ordinance"
+   ],
+   [
+    "60ae6173-e806-4f11-b156-5915ef691e8f",
+    "Preamble"
+   ],
+   [
+    "6db11bfb-fe24-4ea1-bb06-ece4d50a5478",
+    "Regulation"
+   ],
+   [
+    "aac9bdba-2304-4cc5-9b2e-6d1636dcfcc4",
+    "Repeal Acts"
+   ],
+   [
+    "256aa547-8473-40d2-b476-f42af7f9e9c4",
+    "Rule"
+   ],
+   [
+    "49f7c2e8-ca6f-4bbf-bed8-767d98699027",
+    "Schedule"
+   ],
+   [
+    "5c4a5917-7051-403d-95df-d4e08993502c",
+    "Schedule Order"
+   ],
+   [
+    "30a3346c-d2cb-4848-8294-742eed3c7dab",
+    "Schordrule"
+   ],
+   [
+    "5b8a53b5-dede-49c9-bcb7-99c6db9e1a56",
+    "Section"
+   ],
+   [
+    "d2e2a8dc-2e19-46f7-b3c3-fc33ddd2ae30",
+    "Spent Acts"
+   ]
+  ],
+  "acts": {
+   "Acts": 161,
+   "Acts Not Enforced": 0,
+   "Repeal Acts": 0,
+   "Spent Acts": 0
+  }
+ },
+ {
+  "state": "Karnataka",
+  "uuid": "a273b32e-ea24-4b73-ae62-7b0fd613c5e3",
+  "items": 1344,
+  "colls": [
+   [
+    "ce0aaaa2-eb74-489c-a471-be407da6a1af",
+    "Act Amendments"
+   ],
+   [
+    "960261cd-2b69-4ed0-916f-c52423f1253d",
+    "Acts"
+   ],
+   [
+    "a6def8e3-5079-424f-84e9-a3fa0ece2656",
+    "Acts Not Enforced"
+   ],
+   [
+    "a679c210-33f3-4810-a417-bad9ea4adcd0",
+    "Annexure"
+   ],
+   [
+    "551ac791-e2c2-476b-8d62-224f395eae08",
+    "Appendix"
+   ],
+   [
+    "e0f0cf81-6b2c-4a19-88ab-5053430dff8f",
+    "Circular"
+   ],
+   [
+    "b1c925c2-c493-4c5f-8e26-59f00a2db091",
+    "Form"
+   ],
+   [
+    "0aa98fc2-f3c3-4700-9f2a-77c6f44bcc74",
+    "Notification"
+   ],
+   [
+    "07b073bc-16b1-4fb2-a81e-0f277c2d92a2",
+    "Order"
+   ],
+   [
+    "2fb575ca-0175-422b-b6e2-28481d337cb2",
+    "Order Footnote"
+   ],
+   [
+    "d81f42bb-0678-4c1e-8e87-0d120072e0c2",
+    "Ordinance"
+   ],
+   [
+    "2691ef70-b161-4373-b6f9-989aa9be17bc",
+    "Preamble"
+   ],
+   [
+    "2a0bc9a5-3920-4750-83b1-f7db3cbd888a",
+    "Regulation"
+   ],
+   [
+    "f1c185c9-e776-4d2e-8a0e-14367fe36984",
+    "Repeal Acts"
+   ],
+   [
+    "a9b6f4ea-dfbe-4ad8-88a7-8eb3a83c23ee",
+    "Rule"
+   ],
+   [
+    "d3a6ed05-0d60-488e-ba6d-6a45cf968e27",
+    "Schedule"
+   ],
+   [
+    "7592ed61-54ee-4c0a-b175-289b5907917b",
+    "Schedule Order"
+   ],
+   [
+    "c5ac511a-c557-47ec-8a3d-322b3b2e4630",
+    "Schordrule"
+   ],
+   [
+    "a927feba-e292-4b96-a1ea-9bfdcb80afec",
+    "Section"
+   ],
+   [
+    "3ea4582d-fe5c-496b-ad82-d672d05d12cd",
+    "Spent Acts"
+   ]
+  ],
+  "acts": {
+   "Acts": 353,
+   "Acts Not Enforced": 0,
+   "Repeal Acts": 0,
+   "Spent Acts": 0
+  }
+ },
+ {
+  "state": "Kerala",
+  "uuid": "638d29d3-d254-4fb7-ab87-47012d0dcc7f",
+  "items": 752,
+  "colls": [
+   [
+    "571cce41-6946-43d1-b121-f30242b33437",
+    "Act Amendments"
+   ],
+   [
+    "f7de458a-b3c8-485c-9701-a92cd6f8d05d",
+    "Acts"
+   ],
+   [
+    "294dfccd-2d40-4af0-b0ae-296c059fdce9",
+    "Acts Not Enforced"
+   ],
+   [
+    "28f1d6c7-fd61-4ccb-b617-0601df0ea0f2",
+    "Annexure"
+   ],
+   [
+    "97bfe50d-466b-46c2-8bb6-8b5fe12986b9",
+    "Appendix"
+   ],
+   [
+    "f2e89ce1-1c7b-40aa-a687-498920dfe77a",
+    "Circular"
+   ],
+   [
+    "1d987aee-2e37-49d9-aa85-d93fa5f03a6b",
+    "Form"
+   ],
+   [
+    "58e71b4c-fc6d-49ee-975e-d1115ab3d577",
+    "Notification"
+   ],
+   [
+    "65b4cb9b-675a-4377-9d35-f10a1ae4cffe",
+    "Order"
+   ],
+   [
+    "85fe5cca-abbb-477b-a088-b1c0f03b8c24",
+    "Order Footnote"
+   ],
+   [
+    "f06b141c-70ef-43e3-b018-53a06647abf5",
+    "Ordinance"
+   ],
+   [
+    "fe972b68-7a69-416e-abbf-344fd16a28e3",
+    "Preamble"
+   ],
+   [
+    "8afc2f0e-8705-4cd0-83aa-5c96eeaf8574",
+    "Regulation"
+   ],
+   [
+    "7a43c3d4-ba30-4b14-bb49-40dae980339c",
+    "Repeal Acts"
+   ],
+   [
+    "9956508e-8659-4a6d-9e43-0d409e0187df",
+    "Rule"
+   ],
+   [
+    "cefa63bb-a330-4f57-83ef-122dcf2b5bad",
+    "Schedule"
+   ],
+   [
+    "d6090f71-8794-4fb2-ae04-fde48ed57fc5",
+    "Schedule Order"
+   ],
+   [
+    "1177d167-fb92-4fb5-b44f-3f66ed1d57fb",
+    "Schordrule"
+   ],
+   [
+    "66764ccb-1dff-4e47-ba76-d31193d6faff",
+    "Section"
+   ],
+   [
+    "7d2a61a5-6aba-4c5b-bb6c-61da6b6a68d1",
+    "Spent Acts"
+   ]
+  ],
+  "acts": {
+   "Acts": 660,
+   "Acts Not Enforced": 0,
+   "Repeal Acts": 0,
+   "Spent Acts": 0
+  }
+ },
+ {
+  "state": "Ladakh",
+  "uuid": "ba7c6bfc-e000-40b4-b3fe-0edda573b49e",
+  "items": 68,
+  "colls": [
+   [
+    "7ebfea4c-4260-4a63-b413-119a3adf6d30",
+    "Act Amendments"
+   ],
+   [
+    "e74fad3a-da14-4b06-96eb-6b36c371ca7e",
+    "Acts"
+   ],
+   [
+    "94146dd1-94f0-4b5c-909d-a22d917e420e",
+    "Acts Not Enforced"
+   ],
+   [
+    "b64d7e2d-51a0-406b-a46a-11464b167bfd",
+    "Annexure"
+   ],
+   [
+    "7375761e-c346-433a-a28e-fc5ad0acb3b1",
+    "Appendix"
+   ],
+   [
+    "59bb2c76-6e55-452e-99a1-a04d74ece19c",
+    "Circular"
+   ],
+   [
+    "9318fc9b-4cd7-4bd0-9ff4-7b5741535d2b",
+    "Form"
+   ],
+   [
+    "8bbca540-3fd5-46a8-a58d-7156604575e8",
+    "Notification"
+   ],
+   [
+    "317e85c2-9320-4d47-9a2f-8cfafd2734d7",
+    "Order"
+   ],
+   [
+    "8df023b0-4fba-4592-9856-1c7d6cf517db",
+    "Order Footnote"
+   ],
+   [
+    "9637375c-c9d9-4f62-b9c2-f7656c599070",
+    "Ordinance"
+   ],
+   [
+    "ee0dfd1a-6b69-4be8-acde-e8895eb4f6b7",
+    "Preamble"
+   ],
+   [
+    "18af1a1a-73f4-4e57-a6e7-5cc7afb7574c",
+    "Regulation"
+   ],
+   [
+    "1245fc4c-7fc2-4685-9ccc-9b4b8c5d2588",
+    "Repeal Acts"
+   ],
+   [
+    "741f0c3b-9f19-48a1-9669-628d95dc17d3",
+    "Rule"
+   ],
+   [
+    "7c922ae4-d7ce-4bc3-987b-33d365c59512",
+    "Schedule"
+   ],
+   [
+    "b6462e3a-8b78-4fe5-9005-efa567901d03",
+    "Schedule Order"
+   ],
+   [
+    "3a6e2594-a595-4db1-bbc8-36ad27992323",
+    "Schordrule"
+   ],
+   [
+    "95e45dbb-c94f-49c2-8187-b78f5437ef9e",
+    "Section"
+   ],
+   [
+    "03315467-1f6f-487e-a8e5-5da0bc6a1288",
+    "Spent Acts"
+   ]
+  ],
+  "acts": {
+   "Acts": 64,
+   "Acts Not Enforced": 0,
+   "Repeal Acts": 0,
+   "Spent Acts": 0
+  }
+ },
+ {
+  "state": "Lakshadweep",
+  "uuid": "486141fd-a11c-41c2-8eb4-264d1e7d32a5",
+  "items": 15,
+  "colls": [
+   [
+    "d715ee72-3a13-4228-a777-f0ebfcfcc0b9",
+    "Act Amendments"
+   ],
+   [
+    "f67f62d5-96c2-4e4e-8b85-784802b0b974",
+    "Acts"
+   ],
+   [
+    "e95f993d-9c11-4d8a-8e20-5e1fe3b1d272",
+    "Acts Not Enforced"
+   ],
+   [
+    "5a39f367-24c8-4675-91c8-1ebb9a201476",
+    "Annexure"
+   ],
+   [
+    "7f9f9564-53c4-4df4-9f99-6985d6ca3f5b",
+    "Appendix"
+   ],
+   [
+    "3d720dd3-8f51-4810-985f-571df4ef3a83",
+    "Circular"
+   ],
+   [
+    "3b7a7576-2480-4008-a61d-d559129c6984",
+    "Form"
+   ],
+   [
+    "b76539e9-0879-48f5-8cc1-5056b8c9dbce",
+    "Notification"
+   ],
+   [
+    "dd7d2c18-1e27-43ce-ac65-d9aca92d5e06",
+    "Order"
+   ],
+   [
+    "49fc2807-6019-4910-bc86-632678d5be12",
+    "Order Footnote"
+   ],
+   [
+    "fe746978-5d5d-4174-ae6b-254be2dd09f3",
+    "Ordinance"
+   ],
+   [
+    "a3aea081-ba0a-4c52-aa4e-fa39b0a01026",
+    "Preamble"
+   ],
+   [
+    "f01e5c05-f9ae-4403-b3b9-e02036ced470",
+    "Regulation"
+   ],
+   [
+    "fee88d85-5843-448b-a618-27b94f91e240",
+    "Repeal Acts"
+   ],
+   [
+    "e9e90106-ff3d-4a70-b731-2cf8d407f4f7",
+    "Rule"
+   ],
+   [
+    "5212a1e8-8be6-48c1-9d7b-967d5cfc40c3",
+    "Schedule"
+   ],
+   [
+    "b5faad4a-3936-46e7-a25b-ed74bdb9d48a",
+    "Schedule Order"
+   ],
+   [
+    "09be6425-1ef6-4fa7-9e0a-7609bb3c26ef",
+    "Schordrule"
+   ],
+   [
+    "5e28516c-750b-4c95-a1c9-fa47d134a561",
+    "Section"
+   ],
+   [
+    "a233bfcc-3dfe-48b5-936c-a2b925aec0f2",
+    "Spent Acts"
+   ]
+  ],
+  "acts": {
+   "Acts": 3,
+   "Acts Not Enforced": 0,
+   "Repeal Acts": 0,
+   "Spent Acts": 0
+  }
+ },
+ {
+  "state": "Madhya Pradesh",
+  "uuid": "6122ce0b-a8b9-40ab-b48a-e215839beda2",
+  "items": 1971,
+  "colls": [
+   [
+    "df743a06-cd77-4bb2-948a-bc0ee74acd11",
+    "Act Amendments"
+   ],
+   [
+    "a49dac57-a4c2-4f8c-9f2d-8d97234abd84",
+    "Acts"
+   ],
+   [
+    "9b2855a5-ff33-403f-9c4c-5c308e3151bf",
+    "Acts Not Enforced"
+   ],
+   [
+    "66429870-7495-4c78-84f0-807cb2348e57",
+    "Annexure"
+   ],
+   [
+    "c69d86c5-9f91-402e-ab06-d4d0bde3e133",
+    "Appendix"
+   ],
+   [
+    "7ba192d8-45c8-4068-a8e0-03836775f109",
+    "Circular"
+   ],
+   [
+    "7ef21bba-16fd-40a0-8cca-3f8ccae22c04",
+    "Form"
+   ],
+   [
+    "6d10aae0-d92d-4d48-a0f1-9b65505d059a",
+    "Notification"
+   ],
+   [
+    "0197bab0-b903-44e4-a07b-f82ad218dc5d",
+    "Order"
+   ],
+   [
+    "a82afbcc-8da8-4638-88d9-be037ec3dbb2",
+    "Order Footnote"
+   ],
+   [
+    "3966ef4f-fdd3-4167-8104-d129f5a6a1e8",
+    "Ordinance"
+   ],
+   [
+    "c69ca73f-c6d9-4259-9c24-893c34834274",
+    "Preamble"
+   ],
+   [
+    "ccaf27ff-47bc-4688-bc3b-cac22ced039c",
+    "Regulation"
+   ],
+   [
+    "92e50efb-4bf4-48ce-9177-e4413d7854c3",
+    "Repeal Acts"
+   ],
+   [
+    "f5b8aa82-6808-4222-b710-bc465ca99b94",
+    "Rule"
+   ],
+   [
+    "48b61d77-fca2-41db-9bce-a83f80c19736",
+    "Schedule"
+   ],
+   [
+    "2a848ca5-6396-457e-ad63-67e54e39f18e",
+    "Schedule Order"
+   ],
+   [
+    "25867d05-fe0e-407b-b015-c429d3fe6bca",
+    "Schordrule"
+   ],
+   [
+    "f30d1176-e47c-4206-9493-9e493fe121e9",
+    "Section"
+   ],
+   [
+    "276c164f-ec49-48ed-9487-b1ef8d86bad0",
+    "Spent Acts"
+   ]
+  ],
+  "acts": {
+   "Acts": 269,
+   "Acts Not Enforced": 0,
+   "Repeal Acts": 0,
+   "Spent Acts": 0
+  }
+ },
+ {
+  "state": "Maharashtra",
+  "uuid": "a7d86087-8156-4e75-915c-745b930bcab4",
+  "items": 14306,
+  "colls": [
+   [
+    "e59312b4-3c4f-4dbf-8c85-905d5bbe32b1",
+    "Act Amendments"
+   ],
+   [
+    "829fe264-6afa-4d1f-a0fa-ceb3f4d15477",
+    "Acts"
+   ],
+   [
+    "335bf135-1301-457c-9ed5-87af6e306b90",
+    "Acts Not Enforced"
+   ],
+   [
+    "b1b4027d-e359-4a66-80f0-63514a0f7a6e",
+    "Annexure"
+   ],
+   [
+    "801f125a-aceb-46d4-825e-32af047065ef",
+    "Appendix"
+   ],
+   [
+    "d68843b9-c629-42dd-a5f6-5307e1b9edea",
+    "Circular"
+   ],
+   [
+    "5130282a-7220-49e8-a703-e332bf7fb9f7",
+    "Form"
+   ],
+   [
+    "32715353-ef48-460d-9cf7-212db69f3dc0",
+    "Notification"
+   ],
+   [
+    "8104c25c-32b6-4266-a5ef-408892e070df",
+    "Order"
+   ],
+   [
+    "c20802cf-48fd-455f-9cda-86d2ae284e0e",
+    "Order Footnote"
+   ],
+   [
+    "1c725af3-a719-47e7-8703-5d2b9fd3aa03",
+    "Ordinance"
+   ],
+   [
+    "6097714f-8809-4ba9-a665-48f616e60cd2",
+    "Preamble"
+   ],
+   [
+    "64592750-5382-4e88-8c22-c1d306bbd21d",
+    "Regulation"
+   ],
+   [
+    "d5ceb0d6-eac1-40dc-9123-12ac34737a45",
+    "Repeal Acts"
+   ],
+   [
+    "b1433936-4a8a-43d9-9b5e-e702f7d56f3b",
+    "Rule"
+   ],
+   [
+    "26ac399c-b75c-4552-914c-ffb77134e189",
+    "Schedule"
+   ],
+   [
+    "4c8e5dc4-9ec6-4ef2-8387-0075782c6dc0",
+    "Schedule Order"
+   ],
+   [
+    "07d317b0-3698-4c93-8a4c-19452473221d",
+    "Schordrule"
+   ],
+   [
+    "aa5aa811-566d-4c62-a050-5ee8bd2790a2",
+    "Section"
+   ],
+   [
+    "9d0338e5-9edd-44d4-8e83-8e9588f7d56f",
+    "Spent Acts"
+   ]
+  ],
+  "acts": {
+   "Acts": 472,
+   "Acts Not Enforced": 0,
+   "Repeal Acts": 2,
+   "Spent Acts": 0
+  }
+ },
+ {
+  "state": "Manipur",
+  "uuid": "2809e55a-baac-4e04-b4ff-17010dbccf0a",
+  "items": 248,
+  "colls": [
+   [
+    "3e1ad224-e299-430a-b514-a57f2f90face",
+    "Act Amendments"
+   ],
+   [
+    "3a89c229-5d3f-487d-ad18-66810487d574",
+    "Acts"
+   ],
+   [
+    "66ad8f5b-fa28-49e8-91ff-2f60d0eb9a83",
+    "Acts Not Enforced"
+   ],
+   [
+    "d5a9726c-bd27-4021-a428-adcbf3dc1f62",
+    "Annexure"
+   ],
+   [
+    "d69f408f-cd9b-4279-8879-00eddc45d298",
+    "Appendix"
+   ],
+   [
+    "fb78eb20-907c-4d6c-85f0-aa34faa74ad8",
+    "Circular"
+   ],
+   [
+    "bc9084e5-e114-479f-8db5-832153a53a39",
+    "Form"
+   ],
+   [
+    "bc639e43-68c6-46ee-99d4-02f68d497965",
+    "Notification"
+   ],
+   [
+    "b13ce98a-4eda-4e3c-b309-87c49878194c",
+    "Order"
+   ],
+   [
+    "f0f9e936-7dc5-428d-be2e-f1b5fbca4ab0",
+    "Order Footnote"
+   ],
+   [
+    "a92a9920-0404-4323-9699-cc24f50cfce7",
+    "Ordinance"
+   ],
+   [
+    "b671a95a-dcfa-4abf-8bcb-942bc9a445ad",
+    "Preamble"
+   ],
+   [
+    "aa87b6ff-5e18-42b8-932b-780cde1a6970",
+    "Regulation"
+   ],
+   [
+    "3eb2bf86-7881-4f9c-b6dd-8b29f2d5bcf2",
+    "Repeal Acts"
+   ],
+   [
+    "62d54fd4-f0b3-49be-a6d9-6a3453acf90f",
+    "Rule"
+   ],
+   [
+    "2055c9da-7db3-421b-91ad-adfaf6c2952c",
+    "Schedule"
+   ],
+   [
+    "0e8f2d6c-352d-4cca-a9f8-54caec06eddc",
+    "Schedule Order"
+   ],
+   [
+    "2f75b2ab-295b-4cfe-b27e-c51d24557aa0",
+    "Schordrule"
+   ],
+   [
+    "7b26d27f-b43a-44df-b66d-089d29fc5ebe",
+    "Section"
+   ],
+   [
+    "c19602ad-0926-4e72-b199-75e011fba389",
+    "Spent Acts"
+   ]
+  ],
+  "acts": {
+   "Acts": 224,
+   "Acts Not Enforced": 0,
+   "Repeal Acts": 0,
+   "Spent Acts": 0
+  }
+ },
+ {
+  "state": "Meghalaya",
+  "uuid": "822afe65-8c01-43fe-9e2c-a17e1a3abe80",
+  "items": 3190,
+  "colls": [
+   [
+    "9fc4b0e6-48c2-4ef0-b464-2b1a8a8295b6",
+    "Act Amendments"
+   ],
+   [
+    "abbe897c-4569-450a-944f-9c85d0d2df4d",
+    "Acts"
+   ],
+   [
+    "2cf2836c-dd0f-445d-88a1-351c8880da3d",
+    "Acts Not Enforced"
+   ],
+   [
+    "ef456afe-7acc-4d6d-ba50-63c3470836fb",
+    "Annexure"
+   ],
+   [
+    "44940352-293c-4eaf-99ea-9c5c221d278f",
+    "Appendix"
+   ],
+   [
+    "e3297358-6329-4a75-97b2-0a1cfd2ee668",
+    "Circular"
+   ],
+   [
+    "865c4f0d-043f-43cc-abbf-cd1254b23d7d",
+    "Form"
+   ],
+   [
+    "e632b158-9bbe-47a0-b7c9-7561e895927f",
+    "Notification"
+   ],
+   [
+    "2406460f-305d-421c-ba5c-591db38f7d74",
+    "Order"
+   ],
+   [
+    "43ab0cfa-9e9e-4b57-b574-f0b08b4cffa2",
+    "Order Footnote"
+   ],
+   [
+    "9a5b95c1-2c88-4cca-9960-cdd47e8f2a73",
+    "Ordinance"
+   ],
+   [
+    "bbac01bb-424a-4fa5-a2c2-7ed3778a3a3e",
+    "Preamble"
+   ],
+   [
+    "267923d7-8b57-420f-8564-16cb03a07fb3",
+    "Regulation"
+   ],
+   [
+    "972d15ac-f949-41ee-a009-c852ed046dc4",
+    "Repeal Acts"
+   ],
+   [
+    "9a9e688c-3aa3-49d5-b27f-ed0ca72c1068",
+    "Rule"
+   ],
+   [
+    "6977bb65-40d9-4840-b0b1-c62a3ed050f2",
+    "Schedule"
+   ],
+   [
+    "cafe1a13-a909-4039-935d-b8b619598bf6",
+    "Schedule Order"
+   ],
+   [
+    "dbda0d56-2118-4df9-b936-4f12747e243b",
+    "Schordrule"
+   ],
+   [
+    "5b958e8f-9657-4f60-a137-7bc33721f04a",
+    "Section"
+   ],
+   [
+    "01795a5d-96a0-4010-b6c7-275f41ee4e09",
+    "Spent Acts"
+   ]
+  ],
+  "acts": {
+   "Acts": 109,
+   "Acts Not Enforced": 0,
+   "Repeal Acts": 0,
+   "Spent Acts": 0
+  }
+ },
+ {
+  "state": "Mizoram",
+  "uuid": "6c0d2522-bd5a-479b-bda6-68da90301ad5",
+  "items": 138,
+  "colls": [
+   [
+    "66d53de7-8952-4fcb-a73b-6c401ff68c13",
+    "Act Amendments"
+   ],
+   [
+    "968a74cb-3576-4274-8696-1e44dfaa2782",
+    "Acts"
+   ],
+   [
+    "141f86e6-4e96-4e60-b342-e5b6ded70e80",
+    "Acts Not Enforced"
+   ],
+   [
+    "f9c828ad-1e95-4815-85db-1ef04db2718e",
+    "Annexure"
+   ],
+   [
+    "8006176e-95b6-4ac4-8d70-e83e5dd0de59",
+    "Appendix"
+   ],
+   [
+    "b5fd8ada-5dbb-4c22-8906-8658a227285d",
+    "Circular"
+   ],
+   [
+    "c6eaae28-0389-4123-b641-d3598b20261a",
+    "Form"
+   ],
+   [
+    "6cc680c3-aae3-46bd-9f59-1acecc7cee63",
+    "Notification"
+   ],
+   [
+    "a2a16810-c054-4e33-b9dc-ac9b16735c1d",
+    "Order"
+   ],
+   [
+    "b62cebe1-5c0c-4abd-8439-22e9c8f0f9ef",
+    "Order Footnote"
+   ],
+   [
+    "8944f4cf-635c-4c73-9a7b-3e9ae6ac3d97",
+    "Ordinance"
+   ],
+   [
+    "27080385-0e23-4329-9723-9b23354c7641",
+    "Preamble"
+   ],
+   [
+    "0d91469d-39e4-436c-b8ac-9fd46128c122",
+    "Regulation"
+   ],
+   [
+    "e2032962-aeb7-4a59-941c-663471db5dc1",
+    "Repeal Acts"
+   ],
+   [
+    "56c48cd3-84b4-4a50-a129-6f399dc05bf7",
+    "Rule"
+   ],
+   [
+    "202e1702-032e-4c9e-93ab-e0ea8aed0ac4",
+    "Schedule"
+   ],
+   [
+    "9b384640-239e-40d2-bb3b-3ca0f3bd00bd",
+    "Schedule Order"
+   ],
+   [
+    "efbf42d6-f1f8-40d1-9663-25ddb8e97aae",
+    "Schordrule"
+   ],
+   [
+    "5cfb551d-60eb-4e26-8f86-7355fad29d89",
+    "Section"
+   ],
+   [
+    "cd2419c3-1dd2-4bdd-9b68-5d71f1821af6",
+    "Spent Acts"
+   ]
+  ],
+  "acts": {
+   "Acts": 114,
+   "Acts Not Enforced": 0,
+   "Repeal Acts": 0,
+   "Spent Acts": 0
+  }
+ },
+ {
+  "state": "Nagaland",
+  "uuid": "25361ec3-e3ac-4fc1-9202-fafae0613dd6",
+  "items": 250,
+  "colls": [
+   [
+    "1e0ae379-bcab-44f1-a20c-08fed74026ef",
+    "Act Amendments"
+   ],
+   [
+    "8d828482-977c-46fe-9a89-e302b236bc34",
+    "Acts"
+   ],
+   [
+    "75ab1eee-bcc2-4851-954c-8bdef9ce9f66",
+    "Acts Not Enforced"
+   ],
+   [
+    "de84371a-1d08-49f9-bbb9-2e3f890df31b",
+    "Annexure"
+   ],
+   [
+    "c81f3021-64a2-4219-8ddb-2fa73effa1bd",
+    "Appendix"
+   ],
+   [
+    "94f366fe-2837-4040-8fb2-d9ffc80339da",
+    "Circular"
+   ],
+   [
+    "de3b68f6-4a02-413c-8a85-68bf16b92c0c",
+    "Form"
+   ],
+   [
+    "3d0fa2a7-3375-408f-ba64-c6d4c5874d2b",
+    "Notification"
+   ],
+   [
+    "897ca0de-73db-44b2-bd80-da7fe002b313",
+    "Order"
+   ],
+   [
+    "ff365098-573b-4934-b0a9-86cb23319aec",
+    "Order Footnote"
+   ],
+   [
+    "2c5098b9-47a1-4419-b9e6-8684e06124fb",
+    "Ordinance"
+   ],
+   [
+    "912721d6-95b2-41dc-81d2-bfb247667674",
+    "Preamble"
+   ],
+   [
+    "68e6315d-ac1e-4001-a39d-68f61b58b367",
+    "Regulation"
+   ],
+   [
+    "13b94e08-a43c-45a0-8813-776ee72154bf",
+    "Repeal Acts"
+   ],
+   [
+    "2c088cdf-8e94-4949-9a11-f5cf634bdab7",
+    "Rule"
+   ],
+   [
+    "f1322d1b-f865-4b39-939e-991c5a50c9cc",
+    "Schedule"
+   ],
+   [
+    "8223e09c-8882-4ac8-903f-e5896eb5fe5a",
+    "Schedule Order"
+   ],
+   [
+    "7512453f-352f-407a-abba-3b57f8ea9f6e",
+    "Schordrule"
+   ],
+   [
+    "4e04e4e2-296d-4826-aa94-3a585f22f6ac",
+    "Section"
+   ],
+   [
+    "3f512ac4-5475-46e6-98be-24e8d9d55b98",
+    "Spent Acts"
+   ]
+  ],
+  "acts": {
+   "Acts": 246,
+   "Acts Not Enforced": 0,
+   "Repeal Acts": 0,
+   "Spent Acts": 0
+  }
+ },
+ {
+  "state": "Odisha",
+  "uuid": "0520eb78-194f-44b6-b0fd-a5249c627ae9",
+  "items": 520,
+  "colls": [
+   [
+    "d1509676-e089-4a2f-af40-a7c42ccf5dff",
+    "Act Amendments"
+   ],
+   [
+    "e90d7d35-bc7b-4919-bcfc-a5c598e70333",
+    "Acts"
+   ],
+   [
+    "bf7fd58f-0f8b-44d7-a848-c6406525123e",
+    "Acts Not Enforced"
+   ],
+   [
+    "85add3a8-237f-46a4-a2a7-11b4362d81e9",
+    "Annexure"
+   ],
+   [
+    "59c84476-413b-4ddd-aeb9-5b6261f343f4",
+    "Appendix"
+   ],
+   [
+    "d05f9dac-7865-45f6-96f8-43e6c7af815b",
+    "Circular"
+   ],
+   [
+    "10d5a5ff-0c21-4134-bf9c-c84e85f56ed6",
+    "Form"
+   ],
+   [
+    "89a4de08-ddaf-40b7-9ae2-0600e627bba7",
+    "Notification"
+   ],
+   [
+    "0db41e8a-fa83-4916-bbf2-9230cd5036c9",
+    "Order"
+   ],
+   [
+    "1e6d29f0-b528-49d3-b662-5821233c190d",
+    "Order Footnote"
+   ],
+   [
+    "3679cb13-5e3c-47f6-af99-5340f7414c4e",
+    "Ordinance"
+   ],
+   [
+    "a2c77dd3-255f-4c14-afc0-e7732bb19fda",
+    "Preamble"
+   ],
+   [
+    "c596351f-2b95-4570-8fb0-120a16afab4d",
+    "Regulation"
+   ],
+   [
+    "caf70da8-a1ad-4b80-9bc5-f3c954dab596",
+    "Repeal Acts"
+   ],
+   [
+    "b89cb8e4-84c5-4067-8aa7-4b4b34a4cb59",
+    "Rule"
+   ],
+   [
+    "89d949d4-2b13-4c59-90b6-8b041f288062",
+    "Schedule"
+   ],
+   [
+    "787f6068-17f3-4fdc-bab4-f2bfe7820bc2",
+    "Schedule Order"
+   ],
+   [
+    "795c3f3b-810e-4f59-b8b2-30b82756ac36",
+    "Schordrule"
+   ],
+   [
+    "4691e7d9-3c04-4cc9-9bb3-cb7b1e1d756e",
+    "Section"
+   ],
+   [
+    "66cf77c1-3615-4afc-a361-4e224e7b57db",
+    "Spent Acts"
+   ]
+  ],
+  "acts": {
+   "Acts": 343,
+   "Acts Not Enforced": 0,
+   "Repeal Acts": 0,
+   "Spent Acts": 0
+  }
+ },
+ {
+  "state": "Puducherry",
+  "uuid": "75b8f931-4f0b-434d-a62b-a325817a7ba1",
+  "items": 151,
+  "colls": [
+   [
+    "f568d023-2d32-404b-bab2-e98f3ff40039",
+    "Act Amendments"
+   ],
+   [
+    "c07ee7a6-a75f-47d7-bb96-1716976540d4",
+    "Acts"
+   ],
+   [
+    "32b4f1fa-b268-4eeb-bbc9-721289030746",
+    "Acts Not Enforced"
+   ],
+   [
+    "10137a0a-e0c8-4dae-9e35-3cb3aecd9cf9",
+    "Annexure"
+   ],
+   [
+    "13bb3074-78b6-4cc7-8ed4-18c4a0ce58b1",
+    "Appendix"
+   ],
+   [
+    "cf263f4a-68b7-4aa9-9b5a-5d7ae92c8ee3",
+    "Circular"
+   ],
+   [
+    "b3397b3b-c74b-4a0d-b562-185dbb296976",
+    "Form"
+   ],
+   [
+    "8bef4537-d8f0-4ce4-adbd-b96b971b4957",
+    "Notification"
+   ],
+   [
+    "07030d08-d96c-4799-864c-014abc7b2928",
+    "Order"
+   ],
+   [
+    "73d0fafb-eedd-40aa-8ca7-15ba5760cc44",
+    "Order Footnote"
+   ],
+   [
+    "98ec43d1-b0bf-4b13-b3c2-c9ceb0961edf",
+    "Ordinance"
+   ],
+   [
+    "12f90761-2cbb-4cd6-a9b4-7561e5553138",
+    "Preamble"
+   ],
+   [
+    "8ff88880-910a-44a0-993a-b2b86c392cd6",
+    "Regulation"
+   ],
+   [
+    "e6f14a13-3bf6-48db-8af2-4a0183118536",
+    "Repeal Acts"
+   ],
+   [
+    "cc135063-5c49-4bda-b90d-eb73b560e96c",
+    "Rule"
+   ],
+   [
+    "3fdf8611-9736-4ffe-b605-919db709acc4",
+    "Schedule"
+   ],
+   [
+    "0bb6beda-f94a-4fb1-98ac-c5780b32e5e1",
+    "Schedule Order"
+   ],
+   [
+    "be5fbe00-0acf-4809-99ce-5479f8333f2f",
+    "Schordrule"
+   ],
+   [
+    "1d4aeb33-b805-4d8a-b184-32a87f7a8ffc",
+    "Section"
+   ],
+   [
+    "47e1dc5c-3e33-4eb0-8f69-997aa3fff526",
+    "Spent Acts"
+   ]
+  ],
+  "acts": {
+   "Acts": 104,
+   "Acts Not Enforced": 0,
+   "Repeal Acts": 0,
+   "Spent Acts": 0
+  }
+ },
+ {
+  "state": "Punjab",
+  "uuid": "81a9a476-09e5-4c08-b75e-b0d01eab4a9e",
+  "items": 1505,
+  "colls": [
+   [
+    "0881fb10-1774-4666-ac97-4d6c54a43706",
+    "Act Amendments"
+   ],
+   [
+    "5aa32dfd-bf0a-4ff2-b610-8c4c7ea2c68b",
+    "Acts"
+   ],
+   [
+    "694c27c8-6f08-46f0-aef0-03864bc0d100",
+    "Acts Not Enforced"
+   ],
+   [
+    "c321fad7-0ea8-46ad-b6a0-de514defa54c",
+    "Annexure"
+   ],
+   [
+    "29397a6e-b304-49d9-8669-64a1a54ab5f7",
+    "Appendix"
+   ],
+   [
+    "3e0cb5d9-c990-4a07-9025-9d5155d90b12",
+    "Circular"
+   ],
+   [
+    "92c57349-e4a8-4825-9579-b933194b839d",
+    "Form"
+   ],
+   [
+    "e44a5fd0-c3b5-4202-b2ee-d0743ab676ec",
+    "Notification"
+   ],
+   [
+    "82c40b59-4d95-45e3-b150-b8466882c974",
+    "Order"
+   ],
+   [
+    "dd3b7f54-675d-4497-b3b4-7335c21318fd",
+    "Order Footnote"
+   ],
+   [
+    "af61fa02-e761-49ed-ac6d-ae2f3a317e9c",
+    "Ordinance"
+   ],
+   [
+    "ca5d0aa7-ead9-46bd-bd08-d39b38fd3015",
+    "Preamble"
+   ],
+   [
+    "7c3f570a-5ce5-4caf-9d0a-993b9ccebf2f",
+    "Regulation"
+   ],
+   [
+    "b23e55da-fc95-4f34-a924-1c239dfa82fa",
+    "Repeal Acts"
+   ],
+   [
+    "1f183339-5825-4aa3-b58f-40eb3b751217",
+    "Rule"
+   ],
+   [
+    "2ab8d297-40e8-4a7a-8b16-bc61ff9e4507",
+    "Schedule"
+   ],
+   [
+    "01afb46f-64de-4813-ba58-d2ddad77e0db",
+    "Schedule Order"
+   ],
+   [
+    "fb5febc3-d599-4181-be83-9466d1da311d",
+    "Schordrule"
+   ],
+   [
+    "3ba98df0-895e-4705-b297-f855b77bbb23",
+    "Section"
+   ],
+   [
+    "bea3f271-7758-4805-be70-e004a35e7542",
+    "Spent Acts"
+   ]
+  ],
+  "acts": {
+   "Acts": 354,
+   "Acts Not Enforced": 0,
+   "Repeal Acts": 0,
+   "Spent Acts": 0
+  }
+ },
+ {
+  "state": "Rajasthan",
+  "uuid": "1ff54a39-9b71-49f0-baf8-8e76d5a879c0",
+  "items": 8717,
+  "colls": [
+   [
+    "60f24372-7ec8-4014-b4fc-ebe3379635f8",
+    "Act Amendments"
+   ],
+   [
+    "0467f6df-ce14-4899-be3a-3e34af983728",
+    "Acts"
+   ],
+   [
+    "bb923ca3-8c3f-4ff9-a914-b71e6564c8d1",
+    "Acts Not Enforced"
+   ],
+   [
+    "766c792a-d769-488e-a635-d7a87658d22a",
+    "Annexure"
+   ],
+   [
+    "96d80278-631c-4699-a57e-46ee6545c209",
+    "Appendix"
+   ],
+   [
+    "0985caec-da22-40f1-95e2-05779dd85884",
+    "Circular"
+   ],
+   [
+    "a01c47d6-8a06-4f93-970c-3569a75f4f5d",
+    "Form"
+   ],
+   [
+    "64e94c7e-91f4-46c1-ac7f-27323b0b41fc",
+    "Notification"
+   ],
+   [
+    "dbc27a4a-47af-4728-b902-9fe43d2b33d4",
+    "Order"
+   ],
+   [
+    "d328203f-5dc8-4104-9e6d-8d02b9dff1f1",
+    "Order Footnote"
+   ],
+   [
+    "815b3c8b-9147-4e1d-82af-87eecef189f6",
+    "Ordinance"
+   ],
+   [
+    "3d4644b5-b492-4e33-a98e-366a38922d1e",
+    "Preamble"
+   ],
+   [
+    "c24f5b51-ec02-4b23-9f81-32bac351d63b",
+    "Regulation"
+   ],
+   [
+    "22e2f12e-825a-497a-98cb-3ea7057a2f9b",
+    "Repeal Acts"
+   ],
+   [
+    "00913c65-3fa7-46c5-a05f-90b28d2d2c59",
+    "Rule"
+   ],
+   [
+    "61c0e119-816f-4897-a843-4929745bd0e9",
+    "Schedule"
+   ],
+   [
+    "e70d533f-4d45-4ecd-8838-531e60879c9f",
+    "Schedule Order"
+   ],
+   [
+    "5bfede70-8697-4e70-b93d-d485e2fcaa09",
+    "Schordrule"
+   ],
+   [
+    "b4f14eea-717f-464c-bdee-7372c895ae43",
+    "Section"
+   ],
+   [
+    "a46b65c2-cb6c-46f8-a008-a2e06ef1f2f4",
+    "Spent Acts"
+   ]
+  ],
+  "acts": {
+   "Acts": 481,
+   "Acts Not Enforced": 0,
+   "Repeal Acts": 0,
+   "Spent Acts": 0
+  }
+ },
+ {
+  "state": "Sikkim",
+  "uuid": "a3332b34-1b52-483d-87d1-22f810ca1a1e",
+  "items": 134,
+  "colls": [
+   [
+    "aa2d581c-12a2-4eaa-b16c-cb302cc399ee",
+    "Act Amendments"
+   ],
+   [
+    "f3278e66-0877-4994-9b40-85e707ef32d1",
+    "Acts"
+   ],
+   [
+    "17de0dd7-3fde-4f3f-a8aa-c4245ae2457b",
+    "Acts Not Enforced"
+   ],
+   [
+    "7124dba6-acbc-45ea-87f0-d3437602cca1",
+    "Annexure"
+   ],
+   [
+    "11f0a085-8f46-466f-a175-4293e6f34308",
+    "Appendix"
+   ],
+   [
+    "cf5dc607-8596-4d97-965e-ca7bfe3fcc1b",
+    "Circular"
+   ],
+   [
+    "98defd81-c3d6-498b-8db6-7fdb0f93584f",
+    "Form"
+   ],
+   [
+    "f2d3b409-93e0-472e-b517-625cc2417f67",
+    "Notification"
+   ],
+   [
+    "35c7617f-14a0-4f18-8ade-e749e5ff2f9c",
+    "Order"
+   ],
+   [
+    "707fd29f-ca58-43f3-9c26-4a734041c0f6",
+    "Order Footnote"
+   ],
+   [
+    "ba1667f2-1883-4ab9-ad15-a824d1fe16b8",
+    "Ordinance"
+   ],
+   [
+    "a874bfee-4cd7-43ff-bf6c-108567292ff8",
+    "Preamble"
+   ],
+   [
+    "73b385ea-76b3-4335-9e5c-c7c17833a5ee",
+    "Regulation"
+   ],
+   [
+    "4955f256-da35-4c33-b88c-ab4a3dcf9270",
+    "Repeal Acts"
+   ],
+   [
+    "3372471e-935d-4f4b-92e2-77b73ca4456c",
+    "Rule"
+   ],
+   [
+    "6f90905a-df1c-4016-862e-36016ee6971e",
+    "Schedule"
+   ],
+   [
+    "5e703e84-667e-4a2b-9126-82f1dc59ad8e",
+    "Schedule Order"
+   ],
+   [
+    "4664d3e6-8417-4cc4-b1c3-eefd38017129",
+    "Schordrule"
+   ],
+   [
+    "bf2a5b3a-6e36-479a-ab43-72d2ff557a62",
+    "Section"
+   ],
+   [
+    "8c41c0ac-1ec2-421b-92c6-7d2936cd6eff",
+    "Spent Acts"
+   ]
+  ],
+  "acts": {
+   "Acts": 126,
+   "Acts Not Enforced": 0,
+   "Repeal Acts": 0,
+   "Spent Acts": 0
+  }
+ },
+ {
+  "state": "Tamil Nadu",
+  "uuid": "5192bc04-1a44-4a14-809e-d959d6f17413",
+  "items": 2007,
+  "colls": [
+   [
+    "d0759a7a-bb02-40ac-b49d-f58c8875dc65",
+    "Act Amendments"
+   ],
+   [
+    "07e8cfc0-8e72-4f42-bbac-5dd79d56e1aa",
+    "Acts"
+   ],
+   [
+    "b610fafb-6938-4284-b3f1-edf4ae8eb798",
+    "Acts Not Enforced"
+   ],
+   [
+    "5380d0c6-ec59-4aef-87ce-0063dc0f226d",
+    "Annexure"
+   ],
+   [
+    "768d52d8-4960-4393-b531-f7e9889057ef",
+    "Appendix"
+   ],
+   [
+    "7be6e727-23d4-4d7a-98c5-050dee3ed362",
+    "Circular"
+   ],
+   [
+    "d61866ae-3783-42d0-9830-e03c59eae94c",
+    "Form"
+   ],
+   [
+    "f3d5c3f6-def5-4afe-a199-e4020192f08c",
+    "Notification"
+   ],
+   [
+    "29fea667-aa5c-4390-9c4a-829420c9ba5e",
+    "Order"
+   ],
+   [
+    "9d58b060-1325-49c8-9758-57e79dfb753e",
+    "Order Footnote"
+   ],
+   [
+    "1b50e093-e87e-4239-bae1-8672d94b7096",
+    "Ordinance"
+   ],
+   [
+    "054dcf06-7849-44b2-ab16-24bb7ae006e4",
+    "Preamble"
+   ],
+   [
+    "bf43ae0c-0909-4514-9565-7e02f67f65d2",
+    "Regulation"
+   ],
+   [
+    "53ad3985-c90d-4d7b-9101-787b763fd0ab",
+    "Repeal Acts"
+   ],
+   [
+    "c6488fcb-50a3-47b3-9743-d4fc7529dc8e",
+    "Rule"
+   ],
+   [
+    "e9eb8bc9-3989-471d-8439-1e21640fa1d3",
+    "Schedule"
+   ],
+   [
+    "1ef17e71-ec50-49af-bdcd-700e34af40d3",
+    "Schedule Order"
+   ],
+   [
+    "f0c507f8-de7a-437b-82f1-9cfe60b75902",
+    "Schordrule"
+   ],
+   [
+    "f77ffc85-4c77-4bda-a76c-5f4254e60898",
+    "Section"
+   ],
+   [
+    "42d1e456-0fd2-4981-8ec1-4094ee603405",
+    "Spent Acts"
+   ]
+  ],
+  "acts": {
+   "Acts": 404,
+   "Acts Not Enforced": 0,
+   "Repeal Acts": 0,
+   "Spent Acts": 0
+  }
+ },
+ {
+  "state": "Telangana",
+  "uuid": "63a13e3c-4624-41c4-b765-a3dc8cec7315",
+  "items": 1892,
+  "colls": [
+   [
+    "b0c3b6ec-9fc8-4817-b3e0-0dd2f4ed4ce4",
+    "Act Amendments"
+   ],
+   [
+    "054717c0-5b42-4260-905b-1549c82885af",
+    "Acts"
+   ],
+   [
+    "f111b2f7-df1c-445c-ba7a-a1f7a88851a2",
+    "Acts Not Enforced"
+   ],
+   [
+    "0c41e7bb-b3ce-4b7a-bfd5-124dff2df22e",
+    "Annexure"
+   ],
+   [
+    "cb72724b-a5fa-4cef-a683-5ac5d7a88f15",
+    "Appendix"
+   ],
+   [
+    "cb4eb865-9fd5-4d73-93e3-3fed940fdda7",
+    "Circular"
+   ],
+   [
+    "d86928d9-0b16-49f3-bd4d-8d3c77179192",
+    "Form"
+   ],
+   [
+    "96be2d76-3832-42de-926c-aeaf35c6755d",
+    "Notification"
+   ],
+   [
+    "62856151-3249-4cd1-a545-97a1e86dbf40",
+    "Order"
+   ],
+   [
+    "717065ce-e9f1-4d49-b700-edf341b680aa",
+    "Order Footnote"
+   ],
+   [
+    "4e51d9b9-554f-4597-b273-857a65f182ac",
+    "Ordinance"
+   ],
+   [
+    "438c8163-f950-4a42-b751-c4550118b2ad",
+    "Preamble"
+   ],
+   [
+    "0688b6a8-89bd-4a6e-b7f2-9cc26c411215",
+    "Regulation"
+   ],
+   [
+    "c3bfdecf-e54a-40a4-aa9b-e377e33145d0",
+    "Repeal Acts"
+   ],
+   [
+    "7bbf6b34-8430-4e47-8d59-ba8e9295114a",
+    "Rule"
+   ],
+   [
+    "1b76e31d-9cda-4347-8944-d1bd88f4c12a",
+    "Schedule"
+   ],
+   [
+    "49f00553-93cc-46a4-b5c0-a4aad8d8127f",
+    "Schedule Order"
+   ],
+   [
+    "0562f42d-6903-4b51-8eff-ba2cc3941bff",
+    "Schordrule"
+   ],
+   [
+    "4f7016ce-af6d-46fa-8cad-ead6dd40e1bf",
+    "Section"
+   ],
+   [
+    "54153d43-8347-4ff5-a614-f614dc37d3c5",
+    "Spent Acts"
+   ]
+  ],
+  "acts": {
+   "Acts": 293,
+   "Acts Not Enforced": 0,
+   "Repeal Acts": 0,
+   "Spent Acts": 0
+  }
+ },
+ {
+  "state": "Tripura",
+  "uuid": "f4a6d3af-0395-4d1b-be4a-080a4112ce14",
+  "items": 769,
+  "colls": [
+   [
+    "0f18285e-eb88-4dfd-8bd9-715e3f1786c3",
+    "Act Amendments"
+   ],
+   [
+    "e3ccc3b5-59d8-484b-87c5-a0ba5a5f0293",
+    "Acts"
+   ],
+   [
+    "4e6b0ca6-c37a-4b1e-bb7c-020b01e4fe68",
+    "Acts Not Enforced"
+   ],
+   [
+    "7bd4dd85-d2e0-43ac-89f9-dd09b40f9647",
+    "Annexure"
+   ],
+   [
+    "be61e52b-bbfe-4bd4-922a-1cbfef7be6b1",
+    "Appendix"
+   ],
+   [
+    "0e80efef-7b75-42cc-ad54-d2f8b51daf55",
+    "Circular"
+   ],
+   [
+    "7e9b0dcf-6abd-4322-91c7-97b17f8ecba9",
+    "Form"
+   ],
+   [
+    "c4d88975-134c-4eed-babb-3012934b0baa",
+    "Notification"
+   ],
+   [
+    "146355ab-16d2-4f86-a444-9a07c23a550b",
+    "Order"
+   ],
+   [
+    "3085cf68-afe4-437d-b457-b82499124736",
+    "Order Footnote"
+   ],
+   [
+    "6fb997a4-ad96-4c56-a619-5ed3eb2c58e1",
+    "Ordinance"
+   ],
+   [
+    "331df4a8-ec85-4662-a736-f1391ea1494f",
+    "Preamble"
+   ],
+   [
+    "54dae189-f86d-49ef-acbd-8388e48e1ff9",
+    "Regulation"
+   ],
+   [
+    "7886e13b-5ef5-466d-8b07-6f4adc8e6896",
+    "Repeal Acts"
+   ],
+   [
+    "fefaeef7-f679-4ae6-9abe-cf860d882b40",
+    "Rule"
+   ],
+   [
+    "3f219be9-9936-4d98-a188-89ba4858f8d3",
+    "Schedule"
+   ],
+   [
+    "3ffa2ea9-0713-4c23-866a-c8068671f42e",
+    "Schedule Order"
+   ],
+   [
+    "7344268d-800c-461b-bbea-07f1a3d9a533",
+    "Schordrule"
+   ],
+   [
+    "60c623e0-2500-43e5-b9ae-6327a41924e9",
+    "Section"
+   ],
+   [
+    "d05e5b50-9894-4c86-b6d2-ecdc3cef7959",
+    "Spent Acts"
+   ]
+  ],
+  "acts": {
+   "Acts": 131,
+   "Acts Not Enforced": 0,
+   "Repeal Acts": 0,
+   "Spent Acts": 0
+  }
+ },
+ {
+  "state": "Uttar Pradesh",
+  "uuid": "6135e1cc-c0fa-46c4-a7f8-e76901f33e1e",
+  "items": 12197,
+  "colls": [
+   [
+    "ddf9dbce-199b-4e96-831d-5b9e36523aed",
+    "Act Amendments"
+   ],
+   [
+    "2f024a57-64fd-40c0-b2d0-ec0fa87200d1",
+    "Acts"
+   ],
+   [
+    "b41f2de1-e2b8-4ed3-87b6-2dbd0449dd53",
+    "Acts Not Enforced"
+   ],
+   [
+    "4a93d108-0561-4354-9d28-389d9452ea64",
+    "Annexure"
+   ],
+   [
+    "250d5f90-147c-4098-a100-88ab8a483630",
+    "Appendix"
+   ],
+   [
+    "f1034c27-012e-4171-a4fc-1accc598a549",
+    "Circular"
+   ],
+   [
+    "aea18ba0-43af-4d67-81f8-4e43a397a6cb",
+    "Form"
+   ],
+   [
+    "35d11c2c-d7d0-419b-a5a9-27cfddab7f53",
+    "Notification"
+   ],
+   [
+    "ac7d62b6-d048-4b22-8701-6f2cc8ac95c4",
+    "Order"
+   ],
+   [
+    "f0c108d0-dfe1-461e-bbb1-584c4e70c119",
+    "Order Footnote"
+   ],
+   [
+    "caa07d14-9bdb-4580-bb26-a3d84909a32d",
+    "Ordinance"
+   ],
+   [
+    "f022863b-ea58-4ee5-b9e6-b53f37f2d780",
+    "Preamble"
+   ],
+   [
+    "8baa3e7f-3fe7-49e3-bcc1-03ec7a71faf3",
+    "Regulation"
+   ],
+   [
+    "188e5398-d488-40d6-9832-cd104c051f33",
+    "Repeal Acts"
+   ],
+   [
+    "37b84e29-5670-46ea-8944-ab61b98a1d58",
+    "Rule"
+   ],
+   [
+    "01f97a15-fe6e-46cc-94a0-02303278084c",
+    "Schedule"
+   ],
+   [
+    "6c717219-0ffb-4f4c-bb58-cbe7ab259c6f",
+    "Schedule Order"
+   ],
+   [
+    "ecb28e73-f430-436f-932b-bf7a801ec67d",
+    "Schordrule"
+   ],
+   [
+    "194645aa-5197-4dd9-aa55-e8933de97dc0",
+    "Section"
+   ],
+   [
+    "b56ffe12-a62d-41a7-af2f-0c9d7a90f39a",
+    "Spent Acts"
+   ]
+  ],
+  "acts": {
+   "Acts": 424,
+   "Acts Not Enforced": 0,
+   "Repeal Acts": 1,
+   "Spent Acts": 0
+  }
+ },
+ {
+  "state": "Uttarakhand",
+  "uuid": "2a81358e-e2dd-4648-a7ac-f7f4b4c1f4f8",
+  "items": 923,
+  "colls": [
+   [
+    "27dd958b-9ca2-4b41-ab4f-6ed9ade22236",
+    "Act Amendments"
+   ],
+   [
+    "49260583-8718-46b3-a602-578081256c3e",
+    "Acts"
+   ],
+   [
+    "fbeb67ee-f727-457b-9e2a-8ab99d3f782e",
+    "Acts Not Enforced"
+   ],
+   [
+    "f64a42dc-9bd6-4133-884e-98cf8cf4f0d1",
+    "Annexure"
+   ],
+   [
+    "edc9909a-4a3c-4c76-a506-d195f42e98f8",
+    "Appendix"
+   ],
+   [
+    "b183f644-2600-4be1-be3d-7191285f66a0",
+    "Circular"
+   ],
+   [
+    "169aeb4b-f384-4f66-a30f-64e28ce9088f",
+    "Form"
+   ],
+   [
+    "f55e7136-2b48-40ac-9711-b0cc0dd3581b",
+    "Notification"
+   ],
+   [
+    "567cf0c5-9b39-4580-8f0d-969a70c01d84",
+    "Order"
+   ],
+   [
+    "edb2f7a8-1a80-4833-946a-62add797170b",
+    "Order Footnote"
+   ],
+   [
+    "d23be860-9c69-432e-b4d9-d40d305f9fe4",
+    "Ordinance"
+   ],
+   [
+    "f8df6957-2dc1-40a8-9c3a-118dcf5cf0dc",
+    "Preamble"
+   ],
+   [
+    "34e47571-e9e6-4d3a-85fa-8bbbc9e1d2b3",
+    "Regulation"
+   ],
+   [
+    "57e64f34-7a5a-44d3-9f81-abe0f18c5c07",
+    "Repeal Acts"
+   ],
+   [
+    "3dd5fa44-0c6d-4787-9c51-6b1d6383b42b",
+    "Rule"
+   ],
+   [
+    "7bf763dc-ede0-4ef8-afb5-8e49ac1e1e47",
+    "Schedule"
+   ],
+   [
+    "7ea0bec6-1fa4-45f2-b71b-cf18beb92183",
+    "Schedule Order"
+   ],
+   [
+    "18123ca7-3229-4c21-8939-8ebb2deba5c5",
+    "Schordrule"
+   ],
+   [
+    "76206ddd-7fb5-4819-9703-e74c0723c349",
+    "Section"
+   ],
+   [
+    "c0423326-76fb-408a-8465-4ae8637020ac",
+    "Spent Acts"
+   ]
+  ],
+  "acts": {
+   "Acts": 279,
+   "Acts Not Enforced": 0,
+   "Repeal Acts": 0,
+   "Spent Acts": 0
+  }
+ },
+ {
+  "state": "West Bengal",
+  "uuid": "e0dab548-10ed-4f21-8b7a-2cd5a2edbbbc",
+  "items": 1932,
+  "colls": [
+   [
+    "3bcfbccc-1f47-4504-b68b-d639487da7c8",
+    "Act Amendments"
+   ],
+   [
+    "b3859ed1-00f9-4a80-9c81-950b7402a953",
+    "Acts"
+   ],
+   [
+    "8644243a-3a4f-4d2a-abe7-9e76725e8a0b",
+    "Acts Not Enforced"
+   ],
+   [
+    "db7be5c7-477f-4c3f-b786-db86cc179c14",
+    "Annexure"
+   ],
+   [
+    "0f15d136-3f06-4b57-8c63-4c453dd62e82",
+    "Appendix"
+   ],
+   [
+    "ee3c3785-f4e3-4350-b4e6-fbc0333f367e",
+    "Circular"
+   ],
+   [
+    "3cec2612-6391-45cb-87b9-95fdf2a82686",
+    "Form"
+   ],
+   [
+    "6e0bff3b-13a6-4f35-a3f7-7e4831231c74",
+    "Notification"
+   ],
+   [
+    "000de901-6ab8-4558-bbee-61d934c1f799",
+    "Order"
+   ],
+   [
+    "3d11c3db-93de-4277-a767-232a203e95c7",
+    "Order Footnote"
+   ],
+   [
+    "85d5a50c-26f8-4211-bee7-377a2927f2af",
+    "Ordinance"
+   ],
+   [
+    "e897b177-0df3-4ceb-a3bb-fe124b05cbda",
+    "Preamble"
+   ],
+   [
+    "7cfbddda-ac32-4fc4-8223-7e58b733a58e",
+    "Regulation"
+   ],
+   [
+    "79593052-5294-4a40-8ade-c5300a1434bd",
+    "Repeal Acts"
+   ],
+   [
+    "e48fc45f-0cb7-4b4c-b784-a47138709992",
+    "Rule"
+   ],
+   [
+    "83c109d0-c6e6-48db-8172-4655bb5ec04c",
+    "Schedule"
+   ],
+   [
+    "e814ca09-a8dd-4a7c-bfaf-2fe51f1322f5",
+    "Schedule Order"
+   ],
+   [
+    "597b3f82-2ab7-47c9-bd77-c01989493680",
+    "Schordrule"
+   ],
+   [
+    "9521f3e9-ad5b-4726-bdc7-cdd7c5f726e2",
+    "Section"
+   ],
+   [
+    "26de24fe-a7f7-440a-a124-4fa8c8e890ef",
+    "Spent Acts"
+   ]
+  ],
+  "acts": {
+   "Acts": 802,
+   "Acts Not Enforced": 0,
+   "Repeal Acts": 0,
+   "Spent Acts": 0
+  }
+ }
+]

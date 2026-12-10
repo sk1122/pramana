@@ -1,0 +1,12 @@
+import IndiaLaw.CorpusKernel
+import IndiaLaw.Corpus.A.CoastGuardAct1978
+import IndiaLaw.Corpus.A.SuppressionOfUnlawfulActsAgainstSafetyOfMaritimeNavigationAndFixedPlatformsOnContinentalShelfAct2002
+
+namespace IndiaLaw.Corpus.R.SuppressionOfUnlawfulActsAgainstSafetyOfMaritimeNavigationAndFixedPlatformsOnContinentalShelfAct2002
+open IndiaLaw.Corpus
+
+/-- The Acts this Act's references point into. -/
+def ix : Index := [IndiaLaw.Corpus.A.CoastGuardAct1978.index, IndiaLaw.Corpus.A.SuppressionOfUnlawfulActsAgainstSafetyOfMaritimeNavigationAndFixedPlatformsOnContinentalShelfAct2002.index]
+
+
+end IndiaLaw.Corpus.R.SuppressionOfUnlawfulActsAgainstSafetyOfMaritimeNavigationAndFixedPlatformsOnContinentalShelfAct2002

@@ -1,0 +1,63 @@
+import IndiaLaw.Corpus.R.NationalGreenTribunalAct2010
+
+namespace IndiaLaw.Corpus.R.NationalGreenTribunalAct2010
+open IndiaLaw.Corpus
+
+def ok1 : List Ref := [
+  ⟨⟨"national-green-tribunal-act-2010", "2", "(1)(d)"⟩, ⟨"national-green-tribunal-act-2010", "5", "(2)"⟩, "sub-section (2) of section 5"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "2", "(1)(h)"⟩, ⟨"national-green-tribunal-act-2010", "5", "(1)"⟩, "sub-section (1) of section 5"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "2", "(1)(n)"⟩, ⟨"national-green-tribunal-act-2010", "3", ""⟩, "section 3"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "4", "(4)(b)"⟩, ⟨"national-green-tribunal-act-2010", "4", "(3)"⟩, "sub-section (3)"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "6", "(1)"⟩, ⟨"national-green-tribunal-act-2010", "5", ""⟩, "section 5"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "10", "(3)"⟩, ⟨"national-green-tribunal-act-2010", "10", "(2)"⟩, "sub-section (2)"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "10", "(4)"⟩, ⟨"national-green-tribunal-act-2010", "10", "(2)"⟩, "sub-section (2)"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "10", "(5)"⟩, ⟨"national-green-tribunal-act-2010", "10", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "14", "(2)"⟩, ⟨"national-green-tribunal-act-2010", "14", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "15", "(2)"⟩, ⟨"national-green-tribunal-act-2010", "15", "(1)(a)"⟩, "clauses (a), (b) and (c) of sub-section (1)"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "15", "(2)"⟩, ⟨"national-green-tribunal-act-2010", "15", "(1)(b)"⟩, "clauses (a), (b) and (c) of sub-section (1)"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "15", "(2)"⟩, ⟨"national-green-tribunal-act-2010", "15", "(1)(c)"⟩, "clauses (a), (b) and (c) of sub-section (1)"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "18", "(1)"⟩, ⟨"national-green-tribunal-act-2010", "14", ""⟩, "sections 14 and 15"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "18", "(1)"⟩, ⟨"national-green-tribunal-act-2010", "15", ""⟩, "sections 14 and 15"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "18", "(1)"⟩, ⟨"national-green-tribunal-act-2010", "16", ""⟩, "section 16"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "18", "(2)"⟩, ⟨"national-green-tribunal-act-2010", "16", ""⟩, "section 16"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "18", "(2)(a)"⟩, ⟨"national-green-tribunal-act-2010", "16", ""⟩, "section 16"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "24", "(1)"⟩, ⟨"public-liability-insurance-act-1991", "7A", "(3)"⟩, "sub-section (3) of section 7A of the Public Liability Insurance Act, 1991"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "24", "(2)"⟩, ⟨"national-green-tribunal-act-2010", "24", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "25", "(2)"⟩, ⟨"national-green-tribunal-act-2010", "25", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "27", "(2)"⟩, ⟨"national-green-tribunal-act-2010", "27", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "28", "(2)"⟩, ⟨"national-green-tribunal-act-2010", "28", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "34", "(2)"⟩, ⟨"national-green-tribunal-act-2010", "34", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "35", "(2)(a)"⟩, ⟨"national-green-tribunal-act-2010", "4", "(4)(a)"⟩, "clause (a) of sub-section (4) of section 4"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "35", "(2)(b)"⟩, ⟨"national-green-tribunal-act-2010", "4", "(4)(b)"⟩, "clause (b) of sub-section (4) of section 4"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "35", "(2)(c)"⟩, ⟨"national-green-tribunal-act-2010", "4", "(4)(c)"⟩, "clause (c) of sub-section (4) of section 4"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "35", "(2)(e)"⟩, ⟨"national-green-tribunal-act-2010", "6", "(3)"⟩, "sub-section (3) of section 6"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "35", "(2)(f)"⟩, ⟨"national-green-tribunal-act-2010", "9", ""⟩, "section 9"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "35", "(2)(g)"⟩, ⟨"national-green-tribunal-act-2010", "10", "(4)"⟩, "sub-section (4) of section 10"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "35", "(2)(h)"⟩, ⟨"national-green-tribunal-act-2010", "12", "(2)"⟩, "sub-section (2) of section 12"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "35", "(2)(h)"⟩, ⟨"national-green-tribunal-act-2010", "12", "(4)"⟩, "sub-section (4) of that section"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "35", "(2)(i)"⟩, ⟨"national-green-tribunal-act-2010", "13", ""⟩, "section 13"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "35", "(2)(j)"⟩, ⟨"national-green-tribunal-act-2010", "18", "(1)"⟩, "sub-section (1) of section 18"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "35", "(2)(k)"⟩, ⟨"national-green-tribunal-act-2010", "19", "(4)(k)"⟩, "clause (k) of sub-section (4) of section 19"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "35", "(2)(l)"⟩, ⟨"national-green-tribunal-act-2010", "24", "(2)"⟩, "sub-section (2) of section 24"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "38", "(8)"⟩, ⟨"national-green-tribunal-act-2010", "38", "(2)"⟩, "sub-sections (2) to (7)"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "38", "(8)"⟩, ⟨"national-green-tribunal-act-2010", "38", "(3)"⟩, "sub-sections (2) to (7)"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "38", "(8)"⟩, ⟨"national-green-tribunal-act-2010", "38", "(4)"⟩, "sub-sections (2) to (7)"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "38", "(8)"⟩, ⟨"national-green-tribunal-act-2010", "38", "(5)"⟩, "sub-sections (2) to (7)"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "38", "(8)"⟩, ⟨"national-green-tribunal-act-2010", "38", "(6)"⟩, "sub-sections (2) to (7)"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "38", "(8)"⟩, ⟨"national-green-tribunal-act-2010", "38", "(7)"⟩, "sub-sections (2) to (7)"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "38", "(8)"⟩, ⟨"general-clauses-act-1897", "6", ""⟩, "section 6 of the General Clauses Act, 1897"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "38", "(8)"⟩, ⟨"national-green-tribunal-act-2010", "14", ""⟩, "sections 14"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "38", "(8)"⟩, ⟨"national-green-tribunal-act-2010", "15", ""⟩, "sections 15"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "38", "(8)(n)"⟩, ⟨"national-green-tribunal-act-2010", "36", ""⟩, "section 36"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "38", "(8)(a)"⟩, ⟨"national-green-tribunal-act-2010", "28", ""⟩, "section 28"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "38", "(8)(a)"⟩, ⟨"national-green-tribunal-act-2010", "29", ""⟩, "section 29"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "38", "(8)(a)"⟩, ⟨"national-green-tribunal-act-2010", "3", ""⟩, "section 3 of the National Green Tribunal Act, 2010"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "38", "(8)(a)"⟩, ⟨"national-green-tribunal-act-2010", "13", ""⟩, "section 13"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "38", "(8)(a)"⟩, ⟨"national-green-tribunal-act-2010", "38", "(4)"⟩, "sub-section (4)"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "38", "(8)(a)"⟩, ⟨"national-green-tribunal-act-2010", "2", ""⟩, "section 2"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "38", "(8)(a)"⟩, ⟨"national-green-tribunal-act-2010", "31", ""⟩, "section 31"⟩,
+  ⟨⟨"national-green-tribunal-act-2010", "38", "(8)(a)"⟩, ⟨"national-green-tribunal-act-2010", "5", ""⟩, "section 5"⟩]
+
+theorem ok1_resolve : ok1.all (Ref.resolves ix) = true := by decide +kernel
+
+end IndiaLaw.Corpus.R.NationalGreenTribunalAct2010

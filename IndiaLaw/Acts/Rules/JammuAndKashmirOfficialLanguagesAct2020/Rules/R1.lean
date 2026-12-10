@@ -1,0 +1,26 @@
+import IndiaLaw.Acts.Rules.JammuAndKashmirOfficialLanguagesAct2020.RuleKinds
+
+namespace IndiaLaw.Acts.Rules.JammuAndKashmirOfficialLanguagesAct2020
+open IndiaLaw.Txt
+
+def R1_s1 : T := txt!"(1) This Act may be called the Jammu and Kashmir Official Languages Act, 2020. (2) It extends to the Union territory of Jammu and Kashmir. (3) It shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoint: Provided that the Administrator may appoint different dates for different areas in the Union territory."
+def R1_s2 : T := txt!"this Act, unless the context otherwise requires,— (a) “Administrator” means the Lieutenant Governor of the Union territory of Jammu and Kashmir appointed by the President under article 239 of the Constitution; (b) “Union territory” means the Union territory of Jammu and Kashmir."
+def R1_s3 : T := txt!"With effect from such date as the Administrator may, by notification in the Official Gazette, appoint in this behalf, the Kashmiri, Dogri, Urdu, Hindi and English languages shall be the official languages to be used for all or any of the official purposes of the Union territory: Provided that the English language may continue to be used, for those administrative and legislative purposes, in the Union territory for which it was being used before the commencement of this Act: Provided further that the business in the Legislative Assembly of the Union territory shall be transacted in the official language or languages of the Union territory."
+def R1_s4 : T := txt!"(1) The Administrator may, for the promotion and development of regional languages of the Union territory, take necessary steps to strengthen the existing institutional mechanisms such as the Academy of Art, Culture and languages in the Union territory. (2) The institutional mechanisms referred to in sub-section (1) shall make special efforts for the promotion and development of Gojri, Pahari and Punjabi languages. STATEMENT OF OBJECTS AND REASONS Section 47 of the Jammu and Kashmir Reorganisation Act, 2019 (34 of 2019) provides for official language or languages of the Union territory of Jammu and Kashmir and language or languages to be used in Legislative Assembly of the Union territory of Jammu and Kashmir. The said section provides that the Legislative Assembly may by law adopt any one or more of the languages in use in the Union territory of Jammu and Kashmir or Hindi as the official language or languages to be used for all or any of the official purposes of the Union territory of Jammu and Kashmir. 2. Section 73 of the said Act empowers the President to suspend the operation of all or any of the provisions of the Act for such period as he thinks fit and make such incidental and consequential provisions as may appear to him to be necessary or expedient for administering the Union territory of Jammu and Kashmir in accordance with the provisions of the said Act. Vide the Order S.O. number 3937(E), dated the 31st October, 2019 issued by the Government of India, any reference therein to the Legislature or Legislative Assembly of the Union territory of Jammu and Kashmir shall, in so far as it relates to the functions and powers thereof, be construed, unless the context otherwise requires, as a reference to Parliament."
+def R1_s5 : T := txt!"(a) that the Kashmiri, Dogri, Urdu, Hindi and English languages shall be the official languages to be used for all or any of the official purposes of the Union territory; (b) for the empowerment of the Administrator to appoint different dates for different official purposes or for different areas in the said Union territory; and (c) that the English language may continue to be used, for those administrative and legislative purposes in the Union territory for which it was being used before the commencement of the proposed legislation. 4. The Bill seeks to achieve the above objectives. AMIT SHAH. N EW D ELHI ; The 10th, September, 2020."
+
+def rulesR1 : List Rule := [
+  ⟨R1_s1, 13, txt!"may", txt!"may", .power, .nobody, .unionTerritory, 1⟩,
+  ⟨R1_s1, 97, txt!"the Union territory of Jammu and Kashmir. (3) It shall", txt!"shall", .duty, .unionTerritory, .centralGovernment, 1⟩,
+  ⟨R1_s2, 59, txt!"Administrator” means", txt!"means", .definition, .administrator, .lieutenantGovernor, 1⟩,
+  ⟨R1_s2, 223, txt!"Union territory” means", txt!"means", .definition, .unionTerritory, .nobody, 1⟩,
+  ⟨R1_s3, 30, txt!"the Administrator may, by notification in the Official Gazette, appoint in this behalf, the Kashmiri, Dogri, Urdu, Hindi and English languages shall", txt!"shall", .duty, .administrator, .unionTerritory, 1⟩,
+  ⟨R1_s3, 545, txt!"the Union territory shall", txt!"shall", .duty, .unionTerritory, .nobody, 1⟩,
+  ⟨R1_s4, 4, txt!"The Administrator may", txt!"may", .power, .administrator, .unionTerritory, 1⟩,
+  ⟨R1_s4, 233, txt!"the Union territory. (2) The institutional mechanisms referred to in sub-section (1) shall", txt!"shall", .duty, .unionTerritory, .nobody, 1⟩,
+  ⟨R1_s4, 1556, txt!"the Union territory of Jammu and Kashmir shall", txt!"shall", .duty, .unionTerritory, .parliament, 1⟩,
+  ⟨R1_s5, 64, txt!"shall", txt!"shall", .duty, .nobody, .unionTerritory, 1⟩]
+
+theorem rulesR1_ok : rulesR1.all Rule.ok = true := by decide +kernel
+
+end IndiaLaw.Acts.Rules.JammuAndKashmirOfficialLanguagesAct2020

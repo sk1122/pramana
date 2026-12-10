@@ -1,0 +1,24 @@
+# Successors of chapters of the repealed codes that other Acts cite. Matched by title, checked by reading.
+code	old	title	new_act	new_chapter	relation	note
+ipc	III	OF PUNISHMENTS	bns	II	same
+ipc	IV	GENERAL EXCEPTIONS	bns	III	same
+ipc	V	OF ABETMENT	bns	IV	merged	BNS Chapter IV joins abetment, criminal conspiracy and attempt
+ipc	VA	CRIMINAL CONSPIRACY	bns	IV	merged
+ipc	IX	OF OFFENCES BY OR RELATING TO PUBLIC SERVANTS	bns	XII	same
+ipc	IXA	OF OFFENCES RELATING TO ELECTIONS	bns	IX	same
+ipc	XII	OF OFFENCES RELATING TO COIN AND GOVERNMENT STAMPS	bns	X	broadened	adds currency-notes and bank-notes
+ipc	XVI	OF OFFENCES AFFECTING THE HUMAN BODY	bns	VI	split	sexual offences moved to BNS Chapter V
+ipc	XVII	OF OFFENCES AGAINST PROPERTY	bns	XVII	same
+ipc	XXII	OF CRIMINAL INTIMIDATION, INSULT AND ANNOYANCE	bns	XIX	merged	joined with defamation
+ipc	XXIII	OF ATTEMPTS TO COMMIT OFFENCES	bns	IV	merged	the single section (IPC s.511) is BNS s.62, in Chapter IV
+crpc	VIII	SECURITY FOR KEEPING THE PEACE AND FOR GOOD BEHAVIOUR	bnss	IX	same
+crpc	IX	ORDER FOR MAINTENANCE OF WIVES, CHILDREN AND PARENTS	bnss	X	same
+crpc	XII	INFORMATION TO THE POLICE AND THEIR POWERS TO INVESTIGATE	bnss	XIII	same
+crpc	XXIA	PLEA BARGAINING	bnss	XXIII	same
+crpc	XXIII	EVIDENCE IN INQUIRIES AND TRIALS	bnss	XXV	same
+crpc	XXVI	PROVISIONS AS TO OFFENCES AFFECTING THE ADMINISTRATION OF JUSTICE	bnss	XXVIII	same
+crpc	XXIX	APPEALS	bnss	XXXI	same
+crpc	XXX	REFERENCE AND REVISION	bnss	XXXII	same
+crpc	XXXIV	DISPOSAL OF PROPERTY	bnss	XXXVI	same
+crpc	XXXV	IRREGULAR PROCEEDINGS	bnss	XXXVII	same
+crpc	XXXVI	LIMITATION FOR TAKING COGNIZANCE OF CERTAIN OFFENCES	bnss	XXXVIII	same

@@ -1,0 +1,63 @@
+import IndiaLaw.Corpus.R.ExportImportBankOfIndiaAct1981
+
+namespace IndiaLaw.Corpus.R.ExportImportBankOfIndiaAct1981
+open IndiaLaw.Corpus
+
+def ok1 : List Ref := [
+  ⟨⟨"export-import-bank-of-india-act-1981", "2", "(a)"⟩, ⟨"export-import-bank-of-india-act-1981", "6", ""⟩, "section 6"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "2", "(c)"⟩, ⟨"export-import-bank-of-india-act-1981", "3", ""⟩, "section 3"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "6", "(3)"⟩, ⟨"export-import-bank-of-india-act-1981", "6", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "6", "(3)"⟩, ⟨"export-import-bank-of-india-act-1981", "6", "(2)"⟩, "sub-section (2)"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "6", "(6)"⟩, ⟨"export-import-bank-of-india-act-1981", "6", "(7)"⟩, "sub-section (7)"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "6", "(6)"⟩, ⟨"export-import-bank-of-india-act-1981", "6", "(1)(b)"⟩, "clause (b) or clause (c) or clause (d) or clause (e) of sub-section (1)"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "6", "(6)"⟩, ⟨"export-import-bank-of-india-act-1981", "6", "(1)(c)"⟩, "clause (b) or clause (c) or clause (d) or clause (e) of sub-section (1)"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "6", "(6)"⟩, ⟨"export-import-bank-of-india-act-1981", "6", "(1)(d)"⟩, "clause (b) or clause (c) or clause (d) or clause (e) of sub-section (1)"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "6", "(6)"⟩, ⟨"export-import-bank-of-india-act-1981", "6", "(1)(e)"⟩, "clause (b) or clause (c) or clause (d) or clause (e) of sub-section (1)"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "6", "(11)"⟩, ⟨"export-import-bank-of-india-act-1981", "6", "(10)"⟩, "sub-section (10)"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "7", "(2)"⟩, ⟨"export-import-bank-of-india-act-1981", "7", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "10", "(3)"⟩, ⟨"export-import-bank-of-india-act-1981", "10", "(1)"⟩, "sub-sections (1) and (2)"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "10", "(3)"⟩, ⟨"export-import-bank-of-india-act-1981", "10", "(2)"⟩, "sub-sections (1) and (2)"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "11", "(a)"⟩, ⟨"export-import-bank-of-india-act-1981", "11", "(a)"⟩, "clause (a)"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "16", "(c)"⟩, ⟨"export-import-bank-of-india-act-1981", "17", ""⟩, "section 17"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "17", "(1)"⟩, ⟨"export-import-bank-of-india-act-1981", "17", "(2)"⟩, "sub-sections (2) and (3)"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "17", "(1)"⟩, ⟨"export-import-bank-of-india-act-1981", "17", "(3)"⟩, "sub-sections (2) and (3)"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "17", "(1)"⟩, ⟨"export-import-bank-of-india-act-1981", "17", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "17", "(1)"⟩, ⟨"export-import-bank-of-india-act-1981", "10", "(2)(b)"⟩, "clause (b) or clause (c) or clause (d) or clause (q) or clause (r) or clause (s) or clause (w) or clause (x) of sub-section (2) of section 10"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "17", "(1)"⟩, ⟨"export-import-bank-of-india-act-1981", "10", "(2)(c)"⟩, "clause (b) or clause (c) or clause (d) or clause (q) or clause (r) or clause (s) or clause (w) or clause (x) of sub-section (2) of section 10"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "17", "(1)"⟩, ⟨"export-import-bank-of-india-act-1981", "10", "(2)(d)"⟩, "clause (b) or clause (c) or clause (d) or clause (q) or clause (r) or clause (s) or clause (w) or clause (x) of sub-section (2) of section 10"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "17", "(1)"⟩, ⟨"export-import-bank-of-india-act-1981", "10", "(2)(q)"⟩, "clause (b) or clause (c) or clause (d) or clause (q) or clause (r) or clause (s) or clause (w) or clause (x) of sub-section (2) of section 10"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "17", "(1)"⟩, ⟨"export-import-bank-of-india-act-1981", "10", "(2)(r)"⟩, "clause (b) or clause (c) or clause (d) or clause (q) or clause (r) or clause (s) or clause (w) or clause (x) of sub-section (2) of section 10"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "17", "(1)"⟩, ⟨"export-import-bank-of-india-act-1981", "10", "(2)(s)"⟩, "clause (b) or clause (c) or clause (d) or clause (q) or clause (r) or clause (s) or clause (w) or clause (x) of sub-section (2) of section 10"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "17", "(1)"⟩, ⟨"export-import-bank-of-india-act-1981", "10", "(2)(w)"⟩, "clause (b) or clause (c) or clause (d) or clause (q) or clause (r) or clause (s) or clause (w) or clause (x) of sub-section (2) of section 10"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "17", "(1)"⟩, ⟨"export-import-bank-of-india-act-1981", "10", "(2)(x)"⟩, "clause (b) or clause (c) or clause (d) or clause (q) or clause (r) or clause (s) or clause (w) or clause (x) of sub-section (2) of section 10"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "17", "(2)"⟩, ⟨"export-import-bank-of-india-act-1981", "17", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "17", "(4)"⟩, ⟨"export-import-bank-of-india-act-1981", "17", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "17", "(4)"⟩, ⟨"export-import-bank-of-india-act-1981", "10", "(2)(b)"⟩, "clause (b) or clause (c) or clause (d) or clause (q) or clause (r) or clause (s) or clause (w) or clause (x) of sub-section (2) of section 10"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "17", "(4)"⟩, ⟨"export-import-bank-of-india-act-1981", "10", "(2)(c)"⟩, "clause (b) or clause (c) or clause (d) or clause (q) or clause (r) or clause (s) or clause (w) or clause (x) of sub-section (2) of section 10"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "17", "(4)"⟩, ⟨"export-import-bank-of-india-act-1981", "10", "(2)(d)"⟩, "clause (b) or clause (c) or clause (d) or clause (q) or clause (r) or clause (s) or clause (w) or clause (x) of sub-section (2) of section 10"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "17", "(4)"⟩, ⟨"export-import-bank-of-india-act-1981", "10", "(2)(q)"⟩, "clause (b) or clause (c) or clause (d) or clause (q) or clause (r) or clause (s) or clause (w) or clause (x) of sub-section (2) of section 10"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "17", "(4)"⟩, ⟨"export-import-bank-of-india-act-1981", "10", "(2)(r)"⟩, "clause (b) or clause (c) or clause (d) or clause (q) or clause (r) or clause (s) or clause (w) or clause (x) of sub-section (2) of section 10"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "17", "(4)"⟩, ⟨"export-import-bank-of-india-act-1981", "10", "(2)(s)"⟩, "clause (b) or clause (c) or clause (d) or clause (q) or clause (r) or clause (s) or clause (w) or clause (x) of sub-section (2) of section 10"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "17", "(4)"⟩, ⟨"export-import-bank-of-india-act-1981", "10", "(2)(w)"⟩, "clause (b) or clause (c) or clause (d) or clause (q) or clause (r) or clause (s) or clause (w) or clause (x) of sub-section (2) of section 10"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "17", "(4)"⟩, ⟨"export-import-bank-of-india-act-1981", "10", "(2)(x)"⟩, "clause (b) or clause (c) or clause (d) or clause (q) or clause (r) or clause (s) or clause (w) or clause (x) of sub-section (2) of section 10"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "18", "(1)(a)"⟩, ⟨"export-import-bank-of-india-act-1981", "17", "(1)"⟩, "sub-section (1) of section 17"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "18", "(2)"⟩, ⟨"export-import-bank-of-india-act-1981", "18", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "19", "(3)"⟩, ⟨"export-import-bank-of-india-act-1981", "24", ""⟩, "section 24"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "19", "(4)"⟩, ⟨"export-import-bank-of-india-act-1981", "24", "(2)"⟩, "sub-sections (2), (3), (4) and (6) of section 24"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "19", "(4)"⟩, ⟨"export-import-bank-of-india-act-1981", "24", "(3)"⟩, "sub-sections (2), (3), (4) and (6) of section 24"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "19", "(4)"⟩, ⟨"export-import-bank-of-india-act-1981", "24", "(4)"⟩, "sub-sections (2), (3), (4) and (6) of section 24"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "19", "(4)"⟩, ⟨"export-import-bank-of-india-act-1981", "24", "(6)"⟩, "sub-sections (2), (3), (4) and (6) of section 24"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "23", "(2)"⟩, ⟨"export-import-bank-of-india-act-1981", "23", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "25", ""⟩, ⟨"export-import-bank-of-india-act-1981", "19", "(4)"⟩, "sub-section (4) of section 19"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "26", "(2)"⟩, ⟨"export-import-bank-of-india-act-1981", "26", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "26", "(3)"⟩, ⟨"export-import-bank-of-india-act-1981", "26", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "26", "(4)"⟩, ⟨"export-import-bank-of-india-act-1981", "26", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "26", "(5)"⟩, ⟨"export-import-bank-of-india-act-1981", "26", "(3)"⟩, "sub-section (3)"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "26", "(5)"⟩, ⟨"export-import-bank-of-india-act-1981", "26", "(4)"⟩, "sub-section (4)"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "27", "(2)"⟩, ⟨"export-import-bank-of-india-act-1981", "27", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "30", "(2)"⟩, ⟨"reserve-bank-of-india-act-1934", "45A", "(c)"⟩, "clause (c) of section 45A of the Reserve Bank of India Act, 1934"⟩,
+  ⟨⟨"export-import-bank-of-india-act-1981", "41", ""⟩, ⟨"export-import-bank-of-india-act-1981", "30", ""⟩, "section 30"⟩]
+
+theorem ok1_resolve : ok1.all (Ref.resolves ix) = true := by decide +kernel
+
+end IndiaLaw.Corpus.R.ExportImportBankOfIndiaAct1981

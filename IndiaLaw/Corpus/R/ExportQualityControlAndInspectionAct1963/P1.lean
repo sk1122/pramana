@@ -1,0 +1,60 @@
+import IndiaLaw.Corpus.R.ExportQualityControlAndInspectionAct1963
+
+namespace IndiaLaw.Corpus.R.ExportQualityControlAndInspectionAct1963
+open IndiaLaw.Corpus
+
+def ok1 : List Ref := [
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "2", "(a)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "10K", ""⟩, "section 10K"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "2", "(ab)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "10M", ""⟩, "section 10M"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "2", "(ac)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "3", ""⟩, "section 3"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "2", "(d)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "6", "(a)"⟩, "clause (a) of section 6"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "3", "(1)(f)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "7", ""⟩, "section 7"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "3", "(3)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "3", "(1)(a)"⟩, "clauses (a) and (f) of sub-section (1)"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "3", "(3)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "3", "(1)(f)"⟩, "clauses (a) and (f) of sub-section (1)"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "5", "(1)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "7", ""⟩, "section 7"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "6", "(d)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "7", ""⟩, "section 7"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "6", "(d)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "6", "(c)"⟩, "clause (c)"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "7", "(2)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "7", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "7", "(3)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "6", ""⟩, "section 6"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "7", "(3A)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "7", "(3)"⟩, "sub-section (3)"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "7", "(4)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "7", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "7", "(4)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "7", "(3A)"⟩, "sub-section (3A)"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "7", "(5)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "7", "(6)"⟩, "sub-section (6)"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "10", "(3)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "10", "(1)"⟩, "sub-sections (1) and (2)"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "10", "(3)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "10", "(2)"⟩, "sub-sections (1) and (2)"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "10", "(5)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "10", "(4)"⟩, "sub-section (4)"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "10A", "(a)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "7", "(1)"⟩, "sub-section (1) of section 7"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "10B", "(a)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "7", "(1)"⟩, "sub-section (1) of section 7"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "10C", "(2)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "10C", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "10C", "(2)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "10L", ""⟩, "section 10L"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "10C", "(4)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "10C", "(3)"⟩, "sub-section (3)"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "10C", "(5)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "10C", "(3)"⟩, "sub-section (3)"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "10C", "(6)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "10C", "(5)"⟩, "sub-section (5)"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "10F", "(a)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "7", "(1)"⟩, "sub-section (1) of section 7"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "10H", ""⟩, ⟨"export-quality-control-and-inspection-act-1963", "10G", ""⟩, "section 10G"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "10P", "(1)(a)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "10M", ""⟩, "section 10M"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "10P", "(2)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "10P", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "11", "(1)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "6", "(d)"⟩, "clause (d) of section 6"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "11", "(1)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "7", ""⟩, "section 7"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "11", "(1)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "8", "(1)"⟩, "sub-section (1) of section 8"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "11", "(2)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "11", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "11B", "(1)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "7", "(1)"⟩, "sub-section (1) of section 7"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "11B", "(1)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "7", "(2)"⟩, "sub-section (2) of that section"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "11B", "(2)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "10B", ""⟩, "section 10B"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "11B", "(3)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "7", "(1)"⟩, "sub-section (1) of section 7"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "11B", "(3)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "7", "(2)"⟩, "sub-section (2) of that section"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "12", "(2)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "12", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "15", ""⟩, ⟨"export-quality-control-and-inspection-act-1963", "7", "(1)"⟩, "sub-section (1) of section 7"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "15", ""⟩, ⟨"export-quality-control-and-inspection-act-1963", "7", "(2)"⟩, "sub-section (2) of that section"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "16", "(1)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "7", "(1)"⟩, "sub-section (1) of section 7"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "16A", "(2)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "16A", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "17", "(2)(a)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "5", "(2)"⟩, "sub-section (2) of section 5"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "17", "(2)(a)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "5", "(3)"⟩, "sub-section (3) of that section"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "17", "(2)(f)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "7", ""⟩, "section 7"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "17", "(2)(ff)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "7", "(3)"⟩, "sub-section (3) of section 7"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "17", "(2)(g)"⟩, ⟨"export-quality-control-and-inspection-act-1963", "7", ""⟩, "section 7"⟩,
+  ⟨⟨"export-quality-control-and-inspection-act-1963", "18", ""⟩, ⟨"export-quality-control-and-inspection-act-1963", "6", "(a)"⟩, "clause (a) of section 6"⟩]
+
+theorem ok1_resolve : ok1.all (Ref.resolves ix) = true := by decide +kernel
+
+end IndiaLaw.Corpus.R.ExportQualityControlAndInspectionAct1963

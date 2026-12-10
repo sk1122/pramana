@@ -1,0 +1,61 @@
+import IndiaLaw.Corpus.R.InsecticidesAct1968
+
+namespace IndiaLaw.Corpus.R.InsecticidesAct1968
+open IndiaLaw.Corpus
+
+def ok1 : List Ref := [
+  ⟨⟨"insecticides-act-1968", "3", "(b)"⟩, ⟨"insecticides-act-1968", "4", ""⟩, "section 4"⟩,
+  ⟨⟨"insecticides-act-1968", "3", "(c)"⟩, ⟨"insecticides-act-1968", "16", ""⟩, "section 16"⟩,
+  ⟨⟨"insecticides-act-1968", "3", "(f)"⟩, ⟨"insecticides-act-1968", "19", ""⟩, "section 19"⟩,
+  ⟨⟨"insecticides-act-1968", "3", "(g)"⟩, ⟨"insecticides-act-1968", "20", ""⟩, "section 20"⟩,
+  ⟨⟨"insecticides-act-1968", "3", "(i)"⟩, ⟨"insecticides-act-1968", "12", ""⟩, "section 12"⟩,
+  ⟨⟨"insecticides-act-1968", "4", "(2)"⟩, ⟨"insecticides-act-1968", "4", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"insecticides-act-1968", "4", "(4)"⟩, ⟨"insecticides-act-1968", "4", "(3)"⟩, "sub-section (3)"⟩,
+  ⟨⟨"insecticides-act-1968", "4", "(5)"⟩, ⟨"insecticides-act-1968", "6", ""⟩, "section 6"⟩,
+  ⟨⟨"insecticides-act-1968", "5", "(3)"⟩, ⟨"insecticides-act-1968", "5", "(2)"⟩, "sub-section (2)"⟩,
+  ⟨⟨"insecticides-act-1968", "9", "(2)"⟩, ⟨"insecticides-act-1968", "9", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"insecticides-act-1968", "9", "(3A)"⟩, ⟨"insecticides-act-1968", "9", "(3)"⟩, "sub-section (3)"⟩,
+  ⟨⟨"insecticides-act-1968", "10", ""⟩, ⟨"insecticides-act-1968", "9", ""⟩, "section 9"⟩,
+  ⟨⟨"insecticides-act-1968", "11", ""⟩, ⟨"insecticides-act-1968", "9", ""⟩, "section 9"⟩,
+  ⟨⟨"insecticides-act-1968", "13", "(2)"⟩, ⟨"insecticides-act-1968", "13", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"insecticides-act-1968", "13", "(4)"⟩, ⟨"insecticides-act-1968", "13", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"insecticides-act-1968", "14", "(1)(a)"⟩, ⟨"insecticides-act-1968", "13", ""⟩, "section 13"⟩,
+  ⟨⟨"insecticides-act-1968", "14", "(2)"⟩, ⟨"insecticides-act-1968", "13", ""⟩, "section 13"⟩,
+  ⟨⟨"insecticides-act-1968", "15", "(1)"⟩, ⟨"insecticides-act-1968", "13", ""⟩, "section 13"⟩,
+  ⟨⟨"insecticides-act-1968", "15", "(1)"⟩, ⟨"insecticides-act-1968", "14", ""⟩, "section 14"⟩,
+  ⟨⟨"insecticides-act-1968", "15", "(2)"⟩, ⟨"insecticides-act-1968", "15", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"insecticides-act-1968", "17", "(1)(b)"⟩, ⟨"insecticides-act-1968", "27", ""⟩, "section 27"⟩,
+  ⟨⟨"insecticides-act-1968", "17", "(1)(d)"⟩, ⟨"insecticides-act-1968", "9", "(1)"⟩, "sub-section (1) of section 9"⟩,
+  ⟨⟨"insecticides-act-1968", "18", "(1)(b)"⟩, ⟨"insecticides-act-1968", "27", ""⟩, "section 27"⟩,
+  ⟨⟨"insecticides-act-1968", "18", "(2)"⟩, ⟨"insecticides-act-1968", "9", "(1)"⟩, "sub-section (1) of section 9"⟩,
+  ⟨⟨"insecticides-act-1968", "20", "(1)"⟩, ⟨"insecticides-act-1968", "21", "(1)(a)"⟩, "clause (a) and clause (d) of sub-section (1) of section 21"⟩,
+  ⟨⟨"insecticides-act-1968", "20", "(1)"⟩, ⟨"insecticides-act-1968", "21", "(1)(d)"⟩, "clause (a) and clause (d) of sub-section (1) of section 21"⟩,
+  ⟨⟨"insecticides-act-1968", "22", "(1)"⟩, ⟨"insecticides-act-1968", "21", "(1)(b)"⟩, "clause (b) of sub-section (1) of section 21"⟩,
+  ⟨⟨"insecticides-act-1968", "22", "(2)"⟩, ⟨"insecticides-act-1968", "21", "(1)(d)"⟩, "clause (d) of sub-section (1) of section 21"⟩,
+  ⟨⟨"insecticides-act-1968", "22", "(2)(a)"⟩, ⟨"insecticides-act-1968", "18", ""⟩, "section 18"⟩,
+  ⟨⟨"insecticides-act-1968", "22", "(3)"⟩, ⟨"insecticides-act-1968", "21", "(1)(d)"⟩, "clause (d) of sub-section (1) of section 21"⟩,
+  ⟨⟨"insecticides-act-1968", "24", "(1)"⟩, ⟨"insecticides-act-1968", "22", "(6)"⟩, "sub-section (6) of section 22"⟩,
+  ⟨⟨"insecticides-act-1968", "24", "(4)"⟩, ⟨"insecticides-act-1968", "24", "(3)"⟩, "sub-section (3)"⟩,
+  ⟨⟨"insecticides-act-1968", "24", "(4)"⟩, ⟨"insecticides-act-1968", "22", "(6)"⟩, "sub-section (6) of section 22"⟩,
+  ⟨⟨"insecticides-act-1968", "24", "(5)"⟩, ⟨"insecticides-act-1968", "24", "(4)"⟩, "sub-section (4)"⟩,
+  ⟨⟨"insecticides-act-1968", "25", "(2)"⟩, ⟨"insecticides-act-1968", "25", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"insecticides-act-1968", "27", "(1)"⟩, ⟨"insecticides-act-1968", "26", ""⟩, "section 26"⟩,
+  ⟨⟨"insecticides-act-1968", "27", "(1)"⟩, ⟨"insecticides-act-1968", "3", "(e)"⟩, "clause (e) of section 3"⟩,
+  ⟨⟨"insecticides-act-1968", "29", "(1)(a)"⟩, ⟨"insecticides-act-1968", "3", "(k)(i)"⟩, "sub-clause (i) or sub-clause (iii) or sub-clause (viii) of clause (k) of section 3"⟩,
+  ⟨⟨"insecticides-act-1968", "29", "(1)(a)"⟩, ⟨"insecticides-act-1968", "27", ""⟩, "section 27"⟩,
+  ⟨⟨"insecticides-act-1968", "30", "(2)"⟩, ⟨"insecticides-act-1968", "17", ""⟩, "section 17"⟩,
+  ⟨⟨"insecticides-act-1968", "31A", "(2)"⟩, ⟨"insecticides-act-1968", "31A", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"insecticides-act-1968", "31A", "(3)"⟩, ⟨"insecticides-act-1968", "31A", "(2)"⟩, "sub-section (2)"⟩,
+  ⟨⟨"insecticides-act-1968", "31A", "(3)"⟩, ⟨"insecticides-act-1968", "31A", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"insecticides-act-1968", "31A", "(4)"⟩, ⟨"insecticides-act-1968", "31A", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"insecticides-act-1968", "33", "(2)"⟩, ⟨"insecticides-act-1968", "33", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"insecticides-act-1968", "36", "(2)(g)"⟩, ⟨"insecticides-act-1968", "10", ""⟩, "section 10"⟩,
+  ⟨⟨"insecticides-act-1968", "36", "(2)(k)"⟩, ⟨"insecticides-act-1968", "14", "(2)"⟩, "sub-section (2) of section 14"⟩,
+  ⟨⟨"insecticides-act-1968", "36", "(2)(o)"⟩, ⟨"insecticides-act-1968", "22", "(5)"⟩, "sub-section (5) of section 22"⟩,
+  ⟨⟨"insecticides-act-1968", "36", "(2)(p)"⟩, ⟨"insecticides-act-1968", "24", "(1)"⟩, "sub-section (1) of section 24"⟩,
+  ⟨⟨"insecticides-act-1968", "37", "(2)(a)"⟩, ⟨"insecticides-act-1968", "15", ""⟩, "section 15"⟩,
+  ⟨⟨"insecticides-act-1968", "38", "(2)"⟩, ⟨"insecticides-act-1968", "3", ""⟩, "section 3"⟩]
+
+theorem ok1_resolve : ok1.all (Ref.resolves ix) = true := by decide +kernel
+
+end IndiaLaw.Corpus.R.InsecticidesAct1968

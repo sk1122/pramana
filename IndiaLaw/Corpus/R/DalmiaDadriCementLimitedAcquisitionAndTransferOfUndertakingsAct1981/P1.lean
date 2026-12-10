@@ -1,0 +1,61 @@
+import IndiaLaw.Corpus.R.DalmiaDadriCementLimitedAcquisitionAndTransferOfUndertakingsAct1981
+
+namespace IndiaLaw.Corpus.R.DalmiaDadriCementLimitedAcquisitionAndTransferOfUndertakingsAct1981
+open IndiaLaw.Corpus
+
+def ok1 : List Ref := [
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "2", "(c)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "14", ""⟩, "section 14"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "4", "(2)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "3", ""⟩, "section 3"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "4", "(4)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "4", "(3)"⟩, "sub-section (3)"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "4", "(4)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "7", ""⟩, "section 7"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "4", "(4)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "8", ""⟩, "section 8"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "4", "(5)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "3", ""⟩, "section 3"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "4", "(5)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "6", ""⟩, "section 6"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "4", "(6)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "3", ""⟩, "section 3"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "4", "(6)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "6", ""⟩, "section 6"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "5", "(1)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "6", ""⟩, "section 6"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "5", "(2)(a)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "6", ""⟩, "section 6"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "5", "(2)(b)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "6", ""⟩, "section 6"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "5", "(2)(c)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "6", ""⟩, "section 6"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "6", "(1)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "3", ""⟩, "sections 3 and 4"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "6", "(1)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "4", ""⟩, "sections 3 and 4"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "6", "(2)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "6", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "7", ""⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "3", ""⟩, "section 3"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "8", "(1)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "7", ""⟩, "section 7"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "8", "(2)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "8", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "8", "(2)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "7", ""⟩, "section 7"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "8", "(3)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "3", ""⟩, "section 3"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "8", "(3)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "7", ""⟩, "section 7"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "8", "(3)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "8", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "9", ""⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "3", ""⟩, "section 3"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "9", ""⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "6", "(1)"⟩, "sub-section (1) of section 6"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "10", "(1)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "6", ""⟩, "section 6"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "10", "(3)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "3", ""⟩, "section 3"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "11", "(2)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "11", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "12", "(1)(a)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "6", "(1)"⟩, "sub-section (1) of section 6"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "13", "(2)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "13", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "14", "(1)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "7", ""⟩, "section 7 and section 8"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "14", "(1)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "8", ""⟩, "section 7 and section 8"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "15", "(1)(a)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "7", ""⟩, "section 7"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "15", "(1)(a)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "8", ""⟩, "section 8"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "15", "(4)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "15", "(2)"⟩, "sub-section (2)"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "19", "(1)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "17", ""⟩, "section 17"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "25", ""⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "3", ""⟩, "section 3"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "27", "(1)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "30", ""⟩, "section 30 and section 31"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "27", "(1)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "31", ""⟩, "section 30 and section 31"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "27", "(2)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "27", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "28A", "(1)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "28", ""⟩, "section 28"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "28A", "(2)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "28A", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "28A", "(5)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "28A", "(2)"⟩, "sub-section (2)"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "28A", "(6)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "28A", "(1)"⟩, "sub-section (1)"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "28A", "(6)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "28A", "(4)"⟩, "sub-section (4)"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "30", "(2)(a)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "4", "(3)"⟩, "sub-section (3) of section 4"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "30", "(2)(b)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "13", ""⟩, "section 13"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "30", "(2)(c)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "28A", "(1)"⟩, "sub-section (1) of section 28A"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "30", "(2)(cb)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "28A", "(2)"⟩, "sub-section (2) of section 28A"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "32", "(2)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "18", ""⟩, "sections 18, 19"⟩,
+  ⟨⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "32", "(2)"⟩, ⟨"dalmia-dadri-cement-limited-acquisition-and-transfer-of-undertakings-act-1981", "19", ""⟩, "sections 18, 19"⟩]
+
+theorem ok1_resolve : ok1.all (Ref.resolves ix) = true := by decide +kernel
+
+end IndiaLaw.Corpus.R.DalmiaDadriCementLimitedAcquisitionAndTransferOfUndertakingsAct1981

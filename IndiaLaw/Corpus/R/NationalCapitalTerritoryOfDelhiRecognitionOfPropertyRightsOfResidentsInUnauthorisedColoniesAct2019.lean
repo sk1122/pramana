@@ -1,0 +1,12 @@
+import IndiaLaw.CorpusKernel
+import IndiaLaw.Corpus.A.IndianStampAct1899
+import IndiaLaw.Corpus.A.NationalCapitalTerritoryOfDelhiRecognitionOfPropertyRightsOfResidentsInUnauthorisedColoniesAct2019
+
+namespace IndiaLaw.Corpus.R.NationalCapitalTerritoryOfDelhiRecognitionOfPropertyRightsOfResidentsInUnauthorisedColoniesAct2019
+open IndiaLaw.Corpus
+
+/-- The Acts this Act's references point into. -/
+def ix : Index := [IndiaLaw.Corpus.A.IndianStampAct1899.index, IndiaLaw.Corpus.A.NationalCapitalTerritoryOfDelhiRecognitionOfPropertyRightsOfResidentsInUnauthorisedColoniesAct2019.index]
+
+
+end IndiaLaw.Corpus.R.NationalCapitalTerritoryOfDelhiRecognitionOfPropertyRightsOfResidentsInUnauthorisedColoniesAct2019
