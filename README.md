@@ -280,5 +280,6 @@ the code's name, so a citation worded another way ("the said Code, section 309")
 
 Our own work here (the Lean kernel and proofs, the tools, the hand-made readings in `data/`, and the site) is
 dedicated to the public domain under [CC0 1.0](LICENSE). The texts of the law that the model is generated from are
-official texts of the Government of India, which section 52(1)(q) of the Copyright Act, 1957 allows anyone to
-reproduce; the central Acts come through [lexifina/india-law](https://github.com/lexifina/india-law), also CC0.
+official texts of the Government of India. Section 52(1)(q) of the Copyright Act, 1957 permits reproducing matter
+published in the Official Gazette, and an Act of a Legislature when it is published together with commentary or other
+original matter, as it is here. CC0 does not extend to those texts. The central Acts come through [lexifina/india-law](https://github.com/lexifina/india-law), also CC0.
