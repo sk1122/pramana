@@ -107,6 +107,7 @@ PAGES = [  # file, English, Hindi, sections from the long page
     ("laws.html", "Central laws", "केंद्रीय क़ानून", ["codes", "checked", "names", "fines", "power", "repeal", "lookup", "flags"]),
     ("states.html", "States", "राज्य", []),
     ("method.html", "How sure", "पद्धति", ["trust"]),
+    ("use.html", "Use it", "उपयोग", []),
 ]
 PAGEOF = {s: p for p, _, _, ss in PAGES for s in ss}
 PAGEOF.update({"pmb": "bills.html", "states": "states.html", "replay": "constitution.html", "amend": "constitution.html"})
@@ -572,6 +573,7 @@ tiles = [
      spark([pc(v["old_code_acts"], v["acts"]) for _, v in sorted(by, key=lambda x: -pc(x[1]["old_code_acts"], x[1]["acts"]))], "var(--gold)")),
     ("method.html", "How sure", "पद्धति", "var(--green)", fmt(D.get("theorems", 0)), "theorems checked by the Lean kernel",
      spark([D.get("mutants", 0), D.get("survivors", 0)], "var(--green)")),
+    ("use.html", "Use it", "उपयोग", "var(--red)", "14", "tools your AI assistant can call over MCP, for lawyers, CAs and builders", ""),
 ]
 tile_html = '<div class="tiles">' + "".join(
     f'<a class="tile" href="{p}" style="--c:{c}"><h3>{E(n)}</h3><div class="n">{v}</div><div class="s">{E(s)}</div>{sp}</a>'
@@ -830,6 +832,102 @@ grades_sec = (
     + ", ".join(f"{fmt(v)} {k}" for k, v in FC.most_common()) + ".</p></section>")
 PAGEOF["grades"] = "method.html"
 
+
+# --- Use it: the MCP server, with examples taken from its live answers ---------------------------------------------
+MCP_URL = "https://pramana.satyam.fyi/mcp"
+USE_CSS = """<style>
+.uc{display:grid;grid-template-columns:1fr 1fr;gap:28px 36px;margin-top:22px}
+.uc .case{border-top:2px solid var(--c,var(--blue));padding-top:14px}
+.uc .wide{grid-column:1/-1}
+.uc h3{margin:0 0 6px;font-size:19px}
+.uc .q{color:var(--soft);margin:0 0 10px}
+.uc .q b{color:var(--ink);font-weight:600}
+.uc pre,.conn pre{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:12px 14px;overflow:auto;font-size:12.5px;line-height:1.5;margin:0;white-space:pre-wrap}
+.uc .tool{font-size:12px;color:var(--soft);margin-top:8px}.uc .tool code{color:var(--blue)}
+.conn{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;margin-top:18px;align-items:start}
+.conn .plans{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--rule);margin-top:14px}
+.conn .plans div{padding:12px 10px 0 0}.conn .plans b{display:block;font-size:22px}
+.tl{columns:2;column-gap:40px;margin-top:16px}
+.tl div{break-inside:avoid;padding:9px 0;border-top:1px solid var(--rule)}
+.tl code{color:var(--blue);font-size:13px}.tl span{display:block;color:var(--soft);font-size:14px;margin-top:2px}
+@media (max-width:860px){.uc,.conn{grid-template-columns:1fr}.tl{columns:1}.conn .plans{grid-template-columns:1fr 1fr 1fr}}
+</style>"""
+
+USE_CASES = [  # (colour, who, title, what you ask, tool, answer excerpt as the server returned it, wide)
+    ("var(--blue)", "Lawyers", "Check every citation in a draft",
+     "Paste a petition or judgment. Each citation comes back checked against the law in force on the date you give.",
+     "check_citations",
+     "“Section 420 of the IPC”\n  status: repealed_code (IPC repealed from 1 July 2024)\n  successor: BNS 318(4), read by hand against both texts\n\n“Section 438 of the CrPC”\n  status: repealed_code\n  successor: BNSS 482 (anticipatory bail; CrPC 482 is now BNSS 528)\n\n“section 17(5)(b) of the CGST Act, 2017”\n  status: ok", True),
+    ("var(--blue)", "Lawyers", "Old code to new, with what changed",
+     "Ask for the successor of any IPC, CrPC or Evidence Act section.",
+     "old_to_new",
+     "Evidence Act 133 → BSA 138\n  changed words: “not illegal merely because it proceeds upon\n  the uncorroborated testimony of an accomplice” became\n  “not illegal if it proceeds upon the corroborated testimony”\n\nIPC 377 → no successor (the BNS has no such offence)", False),
+    ("var(--blue)", "Lawyers", "Is it bailable? Which court?",
+     "The BNSS First Schedule row for the exact sub-section.",
+     "offence_classification",
+     "BNS 318(4): Cheating and dishonestly inducing\n  delivery of property\n  punishment: imprisonment for 7 years and fine\n  cognizable, non-bailable\n  triable by: Magistrate of the first class", False),
+    ("var(--saffron)", "Tax practitioners", "Is this GST notice time-barred?",
+     "Give the financial year, the ground and the date on the notice.",
+     "gst_notice_time_limit",
+     "FY 2019-20, s.73, notice dated 15 June 2024\n  annual return due: 31 Mar 2021 (95/2020, as amended by 4/2021)\n  order limit, s.73(10): 31 Mar 2024\n  extended under s.168A: 31 Aug 2024 (56/2023-Central Tax)\n  last date for the notice, s.73(2): 31 May 2024\n  verdict: late", False),
+    ("var(--saffron)", "Tax practitioners", "The rate on the date of supply",
+     "CGST rate, exemption and compensation cess on any day since 1 July 2017.",
+     "gst_rate_on_date",
+     "HSN 8703, 1 June 2019\n  CGST 14% (1/2017-CT(Rate), Schedule IV, S. No. 165)\n  cess: 17% up to 1500 cc, 20% above, 22% for SUVs\n\nHSN 8703, today\n  CGST 9% for small cars, 20% for others (9/2025)\n  cess: Nil", False),
+    ("var(--saffron)", "Tax practitioners", "Where does this notification get its power?",
+     "From the notification, through the Acts, up to the Constitution.",
+     "gst_chain_of_authority",
+     "9/2023-Central Tax\n  ← CGST Act s.168A (power to extend time limits)\n  ← IGST Act s.20, UTGST Act s.21\n  ← Constitution art. 246A, 269A\n  ← art. 279A (issued on the GST Council's recommendation)", False),
+    ("var(--teal)", "Everyone", "The text as it stood on a day",
+     "Constitution articles on any date since 1950, and the text of 882 Acts today.",
+     "get_provision",
+     "Article 21A on 1 June 2009\n  not yet in force; in force from 1 April 2010\n  “The State shall provide free and compulsory education to\n  all children of the age of six to fourteen years ...”", False),
+]
+
+def _case(c, who, h, q, tool, ans, wide):
+    return (f'<div class="case{" wide" if wide else ""}" style="--c:{c}"><h3>{E(h)}</h3><p class="q"><b>{E(who)}.</b> {E(q)}</p>'
+            f'<pre>{E(ans)}</pre><div class="tool">Tool: <code>{tool}</code>. Answer as the server returned it, shortened.</div></div>')
+
+TOOLS = [
+    ("check_citations", "Every citation in a text, checked: repealed, omitted, not yet in force, or no such section."),
+    ("get_provision", "Text of a section, sub-section or article; Constitution articles on any date."),
+    ("old_to_new", "IPC, CrPC or Evidence Act section to its BNS, BNSS or BSA successor."),
+    ("new_to_old", "The reverse: what a new-code section replaced."),
+    ("offence_classification", "Punishment, cognizable, bailable and court, from the BNSS First Schedule."),
+    ("search_law", "Full-text search over the Acts, with everyday terms such as cheque bounce or FIR."),
+    ("get_gst_notification", "A GST notification with its text, and what amended or rescinded it."),
+    ("get_gst_circular", "A GST circular, instruction or order."),
+    ("search_gst_documents", "Full-text search over 1,318 notifications and 365 circulars."),
+    ("gst_chain_of_authority", "The power behind a notification, up to the Constitution."),
+    ("gst_rate_on_date", "CGST rate, exemption and compensation cess on any date since 1 July 2017."),
+    ("gst_notice_time_limit", "Last dates for a demand notice and order under ss.73, 74 and 74A."),
+    ("gst_rate_2017", "The rate schedule exactly as first issued in 2017."),
+    ("about_pramana", "What the data covers, where each part comes from, and how sure it is."),
+]
+
+CLAUDE_CFG = ('{\n  "mcpServers": {\n    "pramana": {\n      "type": "http",\n      "url": "' + MCP_URL + '",\n'
+              '      "headers": { "Authorization": "Bearer YOUR_KEY" }\n    }\n  }\n}')
+use_body = USE_CSS + (
+    '<section class="f" id="connect"><div class="kicker">For your AI assistant</div><h2>Connect it once, then just ask</h2>'
+    '<p class="lede">Pramana is also an MCP server, the standard way for Claude and other AI assistants to call outside tools. '
+    'Your assistant asks it about the law and gets the official text back with its source, instead of answering from memory.</p>'
+    '<div class="conn"><div><pre>' + E(CLAUDE_CFG) + '</pre>'
+    '<p class="proof">In Claude, add it as a custom connector with this address, or put the lines above in your MCP settings. '
+    'Any client that speaks MCP over HTTP works the same way.</p></div>'
+    '<div><p style="margin-top:0">Every call needs an API key. To get one, '
+    '<a href="https://github.com/sk1122/pramana/issues">open an issue on GitHub</a>.</p>'
+    '<div class="plans"><div><b>100</b>calls a day, free</div><div><b>20,000</b>calls a day, Pro</div><div><b>1,000,000</b>calls a day, Enterprise</div></div>'
+    '</div></div></section>'
+    '<section class="f" id="cases"><h2>What people ask it</h2>'
+    '<p class="lede">Real questions, with the answers the live server gave on 11 December 2026.</p>'
+    '<div class="uc">' + "".join(_case(*c) for c in USE_CASES) + '</div></section>'
+    '<section class="f" id="tools"><h2>The fourteen tools</h2><div class="tl">'
+    + "".join(f'<div><code>{n}</code><span>{E(d)}</span></div>' for n, d in TOOLS) + '</div></section>'
+    '<section class="f" id="limits"><h2>What it does not do</h2>'
+    '<p class="lede">Every answer says where its text comes from: the Gazette, the official Constitution, India Code, or CBIC. '
+    'It reports the law as written and computes dates from it. It does not know about court rulings, stays, or anything published after the data date, '
+    'and it is not legal advice. Findings are graded on the <a href="method.html#grades">How sure</a> page.</p></section>')
+
 # --- site-wide search: every section heading on every page, every Act, every replayed provision ---------------------
 def search_index(pages):
     idx = []
@@ -872,6 +970,8 @@ W("states.html", shell("states.html", "States", "राज्य", "The laws of 
                        "Each State and Union territory makes its own laws. We read them with the same checks as Parliament's.", states_ins + state_body))
 W("method.html", shell("method.html", "How sure", "पद्धति", "How sure we are, and how it works",
                        "What Lean proves, what our scripts only read, and how we test the checker itself.", method_ins + grades_sec + sections(["trust"])))
+W("use.html", shell("use.html", "Use it", "उपयोग", "Ask the law from your own AI assistant",
+                    "Fourteen tools for lawyers, tax practitioners and builders, answering from the checked text with its source.", use_body))
 for f_, ks in PAGE_KEYS.items():
     W("data-" + f_.replace(".html", ".js"), "const D=" + json.dumps({k: (D[k] if sub is None else {x: D[k][x] for x in sub if x in D[k]}) for k, sub in ks.items()},
                                                                    ensure_ascii=False, separators=(",", ":")) + ";\n")

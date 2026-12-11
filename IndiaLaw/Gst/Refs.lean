@@ -1499,7 +1499,6 @@ def ok10 : List Ref := [
   ⟨⟨"cgstr", "42", "(1)/expl1"⟩, ⟨"cgstr", "42", "(1)(b)"⟩, "clause (b)"⟩,
   ⟨⟨"cgstr", "42", "(1)(h)"⟩, ⟨"cgstr", "42", "(1)(f)"⟩, "clause (f)"⟩,
   ⟨⟨"cgstr", "42", "(1)/proviso"⟩, ⟨"cgstr", "42", "(1)(b)"⟩, "clause (b)"⟩,
-  ⟨⟨"cgstr", "42", "(1)/expl2"⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"cgstr", "42", "(2)"⟩, ⟨"cgstr", "42", "(2)(b)"⟩, "clause (b)"⟩,
   ⟨⟨"cgstr", "42", "(2)"⟩, ⟨"cgstr", "42", "(1)"⟩, "sub-rule (1)"⟩,
   ⟨⟨"cgstr", "42", "(2)(a)"⟩, ⟨"cgstr", "42", "(1)"⟩, "sub-rule (1)"⟩,
@@ -1527,14 +1526,12 @@ def ok10 : List Ref := [
   ⟨⟨"cgstr", "43", "(1)/expl2"⟩, ⟨"cgst", "18", "(4)"⟩, "sub-section (4) of section 18"⟩,
   ⟨⟨"cgstr", "43", "(1)(d)"⟩, ⟨"cgstr", "43", "(1)(c)"⟩, "clause (c)"⟩,
   ⟨⟨"cgstr", "43", "(1)/proviso"⟩, ⟨"cgstr", "43", "(1)(b)"⟩, "clause (b)"⟩,
-  ⟨⟨"cgstr", "43", "(1)/expl2"⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"cgstr", "43", "(2)"⟩, ⟨"cgstr", "43", "(2)(b)"⟩, "clause (b)"⟩,
   ⟨⟨"cgstr", "43", "(2)(a)"⟩, ⟨"cgstr", "43", "(1)"⟩, "sub-rule (1)"⟩,
   ⟨⟨"cgstr", "43", "(2)(a)"⟩, ⟨"cgst", "50", "(1)"⟩, "sub-section (1)of section 50"⟩,
   ⟨⟨"cgstr", "43", "(2)(b)"⟩, ⟨"cgstr", "43", "(1)"⟩, "sub-rule (1)"⟩,
   ⟨⟨"cgstr", "43", "(4)"⟩, ⟨"cgstr", "43", "(2)"⟩, "sub-rule (2)"⟩,
   ⟨⟨"cgstr", "43", "(5)/expl1"⟩, ⟨"cgstr", "42", ""⟩, "rule 42"⟩,
-  ⟨⟨"cgstr", "43", "(5)/expl1(d)"⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"cgstr", "43", "(5)/expl2"⟩, ⟨"cgstr", "42", ""⟩, "rule 42"⟩,
   ⟨⟨"cgstr", "43", "(5)/expl2(ix)"⟩, ⟨"cgst", "20", "(1)"⟩, "sub-section (1) of section 20"⟩,
   ⟨⟨"cgstr", "43", "(5)/expl3"⟩, ⟨"cgstr", "42", ""⟩, "rule 42"⟩,
@@ -1549,14 +1546,14 @@ def ok10 : List Ref := [
   ⟨⟨"cgstr", "44", "(4)"⟩, ⟨"cgstr", "44", "(1)"⟩, "sub-rule (1)"⟩,
   ⟨⟨"cgstr", "44", "(4)"⟩, ⟨"cgst", "18", "(4)"⟩, "sub-section (4) of section 18"⟩,
   ⟨⟨"cgstr", "44", "(5)"⟩, ⟨"cgstr", "44", "(3)"⟩, "sub-rule (3)"⟩,
-  ⟨⟨"cgstr", "44", "(6)"⟩, ⟨"cgst", "18", "(6)"⟩, "sub-section (6) of section 18"⟩]
+  ⟨⟨"cgstr", "44", "(6)"⟩, ⟨"cgst", "18", "(6)"⟩, "sub-section (6) of section 18"⟩,
+  ⟨⟨"cgstr", "44", "(6)"⟩, ⟨"cgstr", "44", "(1)(b)"⟩, "clause (b) of sub-rule (1)"⟩,
+  ⟨⟨"cgstr", "44A", ""⟩, ⟨"cgst", "140", ""⟩, "section 140"⟩,
+  ⟨⟨"cgstr", "45", "(2)"⟩, ⟨"cgstr", "55", ""⟩, "rule 55"⟩]
 
 theorem ok10_resolve : ok10.all (Ref.resolves ix) = true := by decide +kernel
 
 def ok11 : List Ref := [
-  ⟨⟨"cgstr", "44", "(6)"⟩, ⟨"cgstr", "44", "(1)(b)"⟩, "clause (b) of sub-rule (1)"⟩,
-  ⟨⟨"cgstr", "44A", ""⟩, ⟨"cgst", "140", ""⟩, "section 140"⟩,
-  ⟨⟨"cgstr", "45", "(2)"⟩, ⟨"cgstr", "55", ""⟩, "rule 55"⟩,
   ⟨⟨"cgstr", "45", "(4)"⟩, ⟨"cgst", "143", ""⟩, "section 143"⟩,
   ⟨⟨"cgstr", "45", "(1)"⟩, ⟨"cgst", "17", ""⟩, "section 17"⟩,
   ⟨⟨"cgstr", "45", "(2)"⟩, ⟨"cgst", "17", "(3)"⟩, "sub-section (3) of section 17"⟩,
@@ -1703,14 +1700,14 @@ def ok11 : List Ref := [
   ⟨⟨"cgstr", "83A", "(1)"⟩, ⟨"cgstr", "83", "(1)(b)"⟩, "clause (b) of sub-rule(1) of rule 83"⟩,
   ⟨⟨"cgstr", "83A", "(1)"⟩, ⟨"cgstr", "83A", "(2)"⟩, "sub-rule (2)"⟩,
   ⟨⟨"cgstr", "83A", "(6)(i)"⟩, ⟨"cgstr", "83", "(1)(b)"⟩, "clause (b) of sub-rule (1) of rule 83"⟩,
-  ⟨⟨"cgstr", "83A", "(6)(i)"⟩, ⟨"cgstr", "83A", "(2)"⟩, "sub-rule (2)"⟩]
+  ⟨⟨"cgstr", "83A", "(6)(i)"⟩, ⟨"cgstr", "83A", "(2)"⟩, "sub-rule (2)"⟩,
+  ⟨⟨"cgstr", "83A", "(6)(i)"⟩, ⟨"cgstr", "83A", "(3)"⟩, "sub-rule (3)"⟩,
+  ⟨⟨"cgstr", "83A", "(6)(ii)"⟩, ⟨"cgstr", "83A", "(6)(i)"⟩, "clause (i)"⟩,
+  ⟨⟨"cgstr", "83A", "(9)(ii)"⟩, ⟨"cgstr", "83A", "(10)"⟩, "sub-rule (10)"⟩]
 
 theorem ok11_resolve : ok11.all (Ref.resolves ix) = true := by decide +kernel
 
 def ok12 : List Ref := [
-  ⟨⟨"cgstr", "83A", "(6)(i)"⟩, ⟨"cgstr", "83A", "(3)"⟩, "sub-rule (3)"⟩,
-  ⟨⟨"cgstr", "83A", "(6)(ii)"⟩, ⟨"cgstr", "83A", "(6)(i)"⟩, "clause (i)"⟩,
-  ⟨⟨"cgstr", "83A", "(9)(ii)"⟩, ⟨"cgstr", "83A", "(10)"⟩, "sub-rule (10)"⟩,
   ⟨⟨"cgstr", "83A", "(13)/expl1(a)"⟩, ⟨"cgstr", "83A", "(7)"⟩, "sub-rule 7"⟩,
   ⟨⟨"cgstr", "83C", "(2)"⟩, ⟨"cgstr", "19", ""⟩, "rule 19"⟩,
   ⟨⟨"cgstr", "84", "(1)"⟩, ⟨"cgstr", "83", ""⟩, "rule 83"⟩,
@@ -1789,7 +1786,6 @@ def ok12 : List Ref := [
   ⟨⟨"cgstr", "89", "(2)(d)"⟩, ⟨"cgstr", "89", "(1)/proviso"⟩, "sub-rule (1)"⟩,
   ⟨⟨"cgstr", "89", "(2)(e)"⟩, ⟨"cgstr", "89", "(1)/proviso"⟩, "sub-rule (1)"⟩,
   ⟨⟨"cgstr", "89", "(2)(h)"⟩, ⟨"cgst", "54", "(3)/proviso"⟩, "sub-section (3) of section 54"⟩,
-  ⟨⟨"cgstr", "89", "(2)(ha)"⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"cgstr", "89", "(2)(ha)"⟩, ⟨"cgst", "54", "(3)/proviso"⟩, "sub-section (3) of section 54"⟩,
   ⟨⟨"cgstr", "89", "(2)/proviso"⟩, ⟨"cgstr", "89", "(2)(a)"⟩, "clause (a)"⟩,
   ⟨⟨"cgstr", "89", "(2)/proviso"⟩, ⟨"cgstr", "89", "(2)(b)"⟩, "clause (b)"⟩,
@@ -1857,15 +1853,15 @@ def ok12 : List Ref := [
   ⟨⟨"cgstr", "96", "(5A)"⟩, ⟨"cgstr", "96", "(1)(a)"⟩, "clause (a)"⟩,
   ⟨⟨"cgstr", "96", "(5A)"⟩, ⟨"cgstr", "96", "(4)(c)"⟩, "clause (c) of sub-rule (4)"⟩,
   ⟨⟨"cgstr", "96", "(5B)"⟩, ⟨"cgstr", "96", "(4)(b)"⟩, "clause (b) of sub-rule (4)"⟩,
-  ⟨⟨"cgstr", "96", "(5C)"⟩, ⟨"cgstr", "96", "(5A)"⟩, "sub-rules (5A) and (5B)"⟩]
+  ⟨⟨"cgstr", "96", "(5C)"⟩, ⟨"cgstr", "96", "(5A)"⟩, "sub-rules (5A) and (5B)"⟩,
+  ⟨⟨"cgstr", "96", "(5C)"⟩, ⟨"cgstr", "96", "(5B)"⟩, "sub-rules (5A) and (5B)"⟩,
+  ⟨⟨"cgstr", "96", "(5C)"⟩, ⟨"cgstr", "89", ""⟩, "rule 89"⟩,
+  ⟨⟨"cgstr", "96", "(9)"⟩, ⟨"cgstr", "89", ""⟩, "rule 89"⟩,
+  ⟨⟨"cgstr", "96A", "(1)"⟩, ⟨"cgst", "50", "(1)"⟩, "sub-section (1) of section 50"⟩]
 
 theorem ok12_resolve : ok12.all (Ref.resolves ix) = true := by decide +kernel
 
 def ok13 : List Ref := [
-  ⟨⟨"cgstr", "96", "(5C)"⟩, ⟨"cgstr", "96", "(5B)"⟩, "sub-rules (5A) and (5B)"⟩,
-  ⟨⟨"cgstr", "96", "(5C)"⟩, ⟨"cgstr", "89", ""⟩, "rule 89"⟩,
-  ⟨⟨"cgstr", "96", "(9)"⟩, ⟨"cgstr", "89", ""⟩, "rule 89"⟩,
-  ⟨⟨"cgstr", "96A", "(1)"⟩, ⟨"cgst", "50", "(1)"⟩, "sub-section (1) of section 50"⟩,
   ⟨⟨"cgstr", "96A", "(2)/proviso"⟩, ⟨"cgst", "37", ""⟩, "section 37 of the Act"⟩,
   ⟨⟨"cgstr", "96A", "(3)"⟩, ⟨"cgstr", "96A", "(1)"⟩, "sub-rule (1)"⟩,
   ⟨⟨"cgstr", "96A", "(3)"⟩, ⟨"cgst", "79", ""⟩, "section 79"⟩,
@@ -2000,7 +1996,6 @@ def ok13 : List Ref := [
   ⟨⟨"cgstr", "133", "(5)(b)"⟩, ⟨"cgstr", "129", ""⟩, "rule 129"⟩,
   ⟨⟨"cgstr", "138", "(1)/proviso"⟩, ⟨"cgst", "24", "(i)"⟩, "clauses (i) and (ii) of section 24"⟩,
   ⟨⟨"cgstr", "138", "(1)/proviso"⟩, ⟨"cgst", "24", "(ii)"⟩, "clauses (i) and (ii) of section 24"⟩,
-  ⟨⟨"cgstr", "138", "(1)/expl1"⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"cgstr", "138", "(1)/expl2"⟩, ⟨"cgst", "15", ""⟩, "section 15"⟩,
   ⟨⟨"cgstr", "138", "(3)"⟩, ⟨"cgstr", "138", "(2)"⟩, "sub-rule (2)"⟩,
   ⟨⟨"cgstr", "138", "(3)/proviso"⟩, ⟨"cgstr", "138", "(1)/proviso#4"⟩, "sub-rule (1)"⟩,
@@ -2011,21 +2006,18 @@ def ok13 : List Ref := [
   ⟨⟨"cgstr", "138", "(9)/proviso"⟩, ⟨"cgstr", "138", "(1)"⟩, "sub-rule (1)"⟩,
   ⟨⟨"cgstr", "138", "(12)"⟩, ⟨"cgstr", "138", "(11)"⟩, "sub-rule (11)"⟩,
   ⟨⟨"cgstr", "138", "(14)(d)"⟩, ⟨"cgstr", "138", "(14)(d)"⟩, "clause (d) of sub-rule (14) of rule 138"⟩,
-  ⟨⟨"cgstr", "138", "(14)(e)"⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩]
-
-theorem ok13_resolve : ok13.all (Ref.resolves ix) = true := by decide +kernel
-
-def ok14 : List Ref := [
-  ⟨⟨"cgstr", "138", "(14)(j)"⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"cgstr", "138", "(14)(n)"⟩, ⟨"cgstr", "55", ""⟩, "rule 55"⟩,
   ⟨⟨"cgstr", "138", "(14)/expl1"⟩, ⟨"cgstr", "138", ""⟩, "rule 138"⟩,
   ⟨⟨"cgstr", "138A", "(1)/proviso"⟩, ⟨"cgstr", "138A", "(1)(b)"⟩, "clause (b)"⟩,
   ⟨⟨"cgstr", "138A", "(2)"⟩, ⟨"cgstr", "48", "(4)"⟩, "sub-rule (4) of rule 48"⟩,
   ⟨⟨"cgstr", "138A", "(3)"⟩, ⟨"cgstr", "138A", "(2)"⟩, "sub-rule (2)"⟩,
-  ⟨⟨"cgstr", "138A", "(5)"⟩, ⟨"cgstr", "138A", "(1)(b)"⟩, "clause (b) of sub-rule (1)"⟩,
+  ⟨⟨"cgstr", "138A", "(5)"⟩, ⟨"cgstr", "138A", "(1)(b)"⟩, "clause (b) of sub-rule (1)"⟩]
+
+theorem ok13_resolve : ok13.all (Ref.resolves ix) = true := by decide +kernel
+
+def ok14 : List Ref := [
   ⟨⟨"cgstr", "138E", ""⟩, ⟨"cgstr", "138", "(1)"⟩, "sub-rule (1) of rule 138"⟩,
   ⟨⟨"cgstr", "138E", "(a)"⟩, ⟨"cgst", "10", ""⟩, "section 10"⟩,
-  ⟨⟨"cgstr", "138E", "(a)"⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"cgstr", "138E", "(b)"⟩, ⟨"cgstr", "138E", "(a)"⟩, "clause (a)"⟩,
   ⟨⟨"cgstr", "138E", "(c)"⟩, ⟨"cgstr", "138E", "(a)"⟩, "clause (a)"⟩,
   ⟨⟨"cgstr", "138E", "/expl1"⟩, ⟨"cgstr", "138E", "(a)"⟩, "clauses (a) and (b)"⟩,
@@ -2165,11 +2157,7 @@ def ok14 : List Ref := [
   ⟨⟨"cgstr", "162", "(4)"⟩, ⟨"cgst", "132", "(1)(c)"⟩, "clause (c) of sub-section (1) of section 132 of the Act"⟩,
   ⟨⟨"cgstr", "162", "(4)"⟩, ⟨"cgst", "132", "(1)(d)"⟩, "clause (d) of sub-section (1) of section 132 of the Act"⟩,
   ⟨⟨"cgstr", "162", "(4)"⟩, ⟨"cgst", "132", "(1)(e)"⟩, "clause (e) of sub-section (1) of section 132 of the Act"⟩,
-  ⟨⟨"cgstr", "162", "(4)"⟩, ⟨"cgst", "132", "(1)(f)"⟩, "clause (f) of sub-section (1) of section 132 of the Act"⟩]
-
-theorem ok14_resolve : ok14.all (Ref.resolves ix) = true := by decide +kernel
-
-def ok15 : List Ref := [
+  ⟨⟨"cgstr", "162", "(4)"⟩, ⟨"cgst", "132", "(1)(f)"⟩, "clause (f) of sub-section (1) of section 132 of the Act"⟩,
   ⟨⟨"cgstr", "162", "(4)"⟩, ⟨"cgst", "132", "(1)(h)"⟩, "clause (h) of sub-section (1) of section 132 of the Act"⟩,
   ⟨⟨"cgstr", "162", "(4)"⟩, ⟨"cgst", "132", "(1)(i)"⟩, "clause (i) of sub-section (1) of section 132 of the Act"⟩,
   ⟨⟨"cgstr", "162", "(4)"⟩, ⟨"cgstr", "162", "(3)"⟩, "sub-rule (3)"⟩,
@@ -2177,7 +2165,11 @@ def ok15 : List Ref := [
   ⟨⟨"cgstr", "162", "(7)"⟩, ⟨"cgstr", "162", "(6)"⟩, "sub-rule (6)"⟩,
   ⟨⟨"cgstr", "162", "(7)"⟩, ⟨"cgstr", "162", "(3)"⟩, "sub-rule (3)"⟩,
   ⟨⟨"cgstr", "162", "(8)"⟩, ⟨"cgstr", "162", "(3)"⟩, "sub-rule (3)"⟩,
-  ⟨⟨"cgstr", "163", "(1)(c)"⟩, ⟨"cgst", "158A", "(1)"⟩, "sub-section (1) of section 158A"⟩,
+  ⟨⟨"cgstr", "163", "(1)(c)"⟩, ⟨"cgst", "158A", "(1)"⟩, "sub-section (1) of section 158A"⟩]
+
+theorem ok14_resolve : ok14.all (Ref.resolves ix) = true := by decide +kernel
+
+def ok15 : List Ref := [
   ⟨⟨"cgstr", "163", "(2)"⟩, ⟨"cgstr", "163", "(1)(c)"⟩, "clause (c) of sub-rule (1)"⟩,
   ⟨⟨"cgstr", "163", "(3)"⟩, ⟨"cgstr", "163", "(1)"⟩, "sub-rule (1)"⟩,
   ⟨⟨"cgstr", "164", "(1)"⟩, ⟨"cgst", "128A", "(1)(a)"⟩, "clause (a) of sub-section (1) of section 128A"⟩,
@@ -2296,6 +2288,6 @@ def unresolved : List Ref := [
 
 theorem unresolved_in_model : unresolved.all (fun r => !r.resolves ix) = true := by decide +kernel
 
-theorem counts : (ok1.length + ok2.length + ok3.length + ok4.length + ok5.length + ok6.length + ok7.length + ok8.length + ok9.length + ok10.length + ok11.length + ok12.length + ok13.length + ok14.length + ok15.length, unresolved.length) = (2184, 33) := by decide +kernel
+theorem counts : (ok1.length + ok2.length + ok3.length + ok4.length + ok5.length + ok6.length + ok7.length + ok8.length + ok9.length + ok10.length + ok11.length + ok12.length + ok13.length + ok14.length + ok15.length, unresolved.length) = (2176, 33) := by decide +kernel
 
 end IndiaLaw.Gst.Refs

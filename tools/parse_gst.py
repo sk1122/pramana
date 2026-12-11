@@ -526,7 +526,7 @@ ITEM = r"(?:\(\w{1,5}\)|\d{1,3}[A-Z]{0,3}\b)"
 LIST = rf"{ITEM}(?:\s*(?:\(both inclusive\))?\s*(?:,|and|or|to)\s*{ITEM})*"
 PIECE = re.compile(rf"\b({KW})\s+({LIST})")
 OF_PIECE = re.compile(rf"^\s*,?\s*(?:of|in)\s+(?:the\s+said\s+)?({KW})\s*({ITEM})")
-NAMED = re.compile(r"^\s*,?\s*(?:of|under|in)\s+(?:the\s+)?((?:(?:[A-Z][\w()&'’-]*|\(No\.\s*\d+\)|\([A-Z][\w ]*\))\s+(?:(?:and|of|to|for|the)\s+)?){1,10}"
+NAMED = re.compile(r"^\s*,?\s*(?:of|under|in)\s+(?:the\s+)?((?:(?:[A-Z][\w()&'’-]*|(?<=Union )territory|\(No\.\s*\d+\)|\([A-Z][\w ]*\))\s+(?:(?:and|of|to|for|the)\s+)?){1,10}"
                    r"(?:Act|Rules)(?:,\s*\d{4})?(?:\s*\(\s*\d+\s+of\s+\d{4}\s*\))?|said\s+Act|said\s+[Rr]ules|Act|these\s+rules)")
 LVL = {"section": 0, "rule": 0, "sub-section": 1, "sub-rule": 1, "clause": 2, "sub-clause": 3}
 
@@ -563,6 +563,8 @@ def read_refs(text, default_section_doc, default_rule_doc, here_doc=None, here_n
     text = re.sub(r"\b([Ss])ub\s*-?\s*(sections?|rules?|clauses?)\b", lambda m: m.group(1).lower() + "ub-" + m.group(2), text)
     for m in PIECE.finditer(text):
         if m.start() < pos:
+            continue
+        if re.search(r"Part\s+[IVX]+\s*,\s*$", text[max(0, m.start() - 20):m.start()]):  # Gazette of India, Part II, Section 3: not a provision
             continue
         lvl, fam = kwlevel(m.group(1))
         items = expand(m.group(2))

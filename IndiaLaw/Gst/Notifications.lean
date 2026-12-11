@@ -1347,9 +1347,7 @@ def empOk1 : List Ref := [
   ⟨⟨"notification", "20/2017-Central Tax", ""⟩, ⟨"cgst", "39", "(6)"⟩, "sub-section (6) of section 39"⟩,
   ⟨⟨"notification", "22/2017-Central Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "23/2017-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
-  ⟨⟨"notification", "23/2017-Central Tax", ""⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"notification", "24/2017-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
-  ⟨⟨"notification", "24/2017-Central Tax", ""⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"notification", "25/2017-Central Tax", ""⟩, ⟨"cgst", "39", "(6)"⟩, "sub-section (6) of section 39"⟩,
   ⟨⟨"notification", "25/2017-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "25/2017-Central Tax", ""⟩, ⟨"igst", "20", ""⟩, "section 20 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017)"⟩,
@@ -1360,20 +1358,16 @@ def empOk1 : List Ref := [
   ⟨⟨"notification", "29/2017-Central Tax", ""⟩, ⟨"cgst", "37", "(1)/proviso#2"⟩, "sub-section (1) of section 37"⟩,
   ⟨⟨"notification", "29/2017-Central Tax", ""⟩, ⟨"cgst", "39", "(6)"⟩, "sub-section (6) of section 39"⟩,
   ⟨⟨"notification", "29/2017-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
-  ⟨⟨"notification", "29/2017-Central Tax", ""⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"notification", "31/2017-Central Tax", ""⟩, ⟨"cgst", "39", "(6)"⟩, "sub-section (6) of section 39"⟩,
   ⟨⟨"notification", "31/2017-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
-  ⟨⟨"notification", "31/2017-Central Tax", ""⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"notification", "32/2017-Central Tax", ""⟩, ⟨"cgst", "23", "(2)"⟩, "sub-section (2) of section 23 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "33/2017-Central Tax", ""⟩, ⟨"cgst", "1", "(3)"⟩, "sub-section (3) of section 1 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "34/2017-Central Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "35/2017-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
-  ⟨⟨"notification", "35/2017-Central Tax", ""⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"notification", "36/2017-Central Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "37/2017-Central Tax", ""⟩, ⟨"cgst", "54", ""⟩, "section 54 of the Central Goods and Services Tax Act, 2017"⟩,
   ⟨⟨"notification", "37/2017-Central Tax", ""⟩, ⟨"igst", "20", ""⟩, "section 20 of the Integrated Goods and Services Tax Act, 2017"⟩,
   ⟨⟨"notification", "37/2017-Central Tax", ""⟩, ⟨"cgstr", "96A", "(5)"⟩, "sub-rule (5) of rule 96A of the Central Goods and Services Tax Rules, 2017"⟩,
-  ⟨⟨"notification", "37/2017-Central Tax", ""⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"notification", "38/2017-Central Tax", ""⟩, ⟨"cgst", "23", "(2)"⟩, "sub-section (2) of section 23 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "39/2017-Central Tax", ""⟩, ⟨"cgst", "6", "(1)"⟩, "sub-section (1) of section 6 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "40/2017-Central Tax", ""⟩, ⟨"cgst", "148", ""⟩, "section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
@@ -1382,10 +1376,8 @@ def empOk1 : List Ref := [
   ⟨⟨"notification", "42/2017-Central Tax", ""⟩, ⟨"cgst", "39", "(6)"⟩, "sub-section (6) of section 39"⟩,
   ⟨⟨"notification", "42/2017-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "42/2017-Central Tax", ""⟩, ⟨"igst", "20", ""⟩, "section 20 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017)"⟩,
-  ⟨⟨"notification", "42/2017-Central Tax", ""⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"notification", "43/2017-Central Tax", ""⟩, ⟨"cgst", "39", "(6)"⟩, "sub-section (6) of section 39"⟩,
   ⟨⟨"notification", "43/2017-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
-  ⟨⟨"notification", "43/2017-Central Tax", ""⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"notification", "44/2017-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "44/2017-Central Tax", ""⟩, ⟨"cgstr", "40", "(1)(b)"⟩, "clause (b) of sub-rule (1) of rule 40 of the Central Goods and Services Tax Rules, 2017"⟩,
   ⟨⟨"notification", "45/2017-Central Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
@@ -1393,7 +1385,6 @@ def empOk1 : List Ref := [
   ⟨⟨"notification", "47/2017-Central Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "48/2017-Central Tax", ""⟩, ⟨"cgst", "147", ""⟩, "section 147 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "49/2017-Central Tax", ""⟩, ⟨"cgstr", "89", "(2)(g)"⟩, "clause (g) of sub-rule (2) of rule 89 of the Central Goods and Services Tax Rules, 2017"⟩,
-  ⟨⟨"notification", "49/2017-Central Tax", ""⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"notification", "50/2017-Central Tax", ""⟩, ⟨"cgst", "128", ""⟩, "section 128 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "51/2017-Central Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "52/2017-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
@@ -1407,7 +1398,6 @@ def empOk1 : List Ref := [
   ⟨⟨"notification", "57/2017-Central Tax", ""⟩, ⟨"cgst", "148", ""⟩, "section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "58/2017-Central Tax", ""⟩, ⟨"cgst", "37", "(1)/proviso#2"⟩, "sub-section (1) of section 37"⟩,
   ⟨⟨"notification", "58/2017-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
-  ⟨⟨"notification", "58/2017-Central Tax", ""⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"notification", "59/2017-Central Tax", ""⟩, ⟨"cgst", "39", "(6)"⟩, "sub-section (6) of section 39"⟩,
   ⟨⟨"notification", "59/2017-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "60/2017-Central Tax", ""⟩, ⟨"cgst", "39", "(6)"⟩, "sub-section (6) of section 39"⟩,
@@ -1415,32 +1405,24 @@ def empOk1 : List Ref := [
   ⟨⟨"notification", "61/2017-Central Tax", ""⟩, ⟨"cgst", "39", "(6)"⟩, "sub-section (6) of section 39"⟩,
   ⟨⟨"notification", "61/2017-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "61/2017-Central Tax", ""⟩, ⟨"igst", "20", ""⟩, "section 20 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017)"⟩,
-  ⟨⟨"notification", "61/2017-Central Tax", ""⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"notification", "62/2017-Central Tax", ""⟩, ⟨"cgst", "39", "(6)"⟩, "sub-section (6) of section 39"⟩,
   ⟨⟨"notification", "62/2017-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
-  ⟨⟨"notification", "62/2017-Central Tax", ""⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"notification", "63/2017-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "63/2017-Central Tax", ""⟩, ⟨"cgstr", "45", "(3)"⟩, "sub-rule (3) of rule 45 of the Central Goods and Services Tax Rules, 2017"⟩,
   ⟨⟨"notification", "64/2017-Central Tax", ""⟩, ⟨"cgst", "128", ""⟩, "section 128 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "65/2017-Central Tax", ""⟩, ⟨"cgst", "23", "(2)"⟩, "sub-section (2) of section 23 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "66/2017-Central Tax", ""⟩, ⟨"cgst", "148", ""⟩, "section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
-  ⟨⟨"notification", "66/2017-Central Tax", ""⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"notification", "67/2017-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "67/2017-Central Tax", ""⟩, ⟨"cgstr", "40", "(1)(b)"⟩, "clause (b) of sub-rule (1) of rule 40 of the Central Goods and Services Tax Rules, 2017"⟩,
-  ⟨⟨"notification", "67/2017-Central Tax", ""⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"notification", "68/2017-Central Tax", ""⟩, ⟨"cgst", "39", "(6)"⟩, "sub-section (6) of section 39"⟩,
   ⟨⟨"notification", "68/2017-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
-  ⟨⟨"notification", "68/2017-Central Tax", ""⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"notification", "69/2017-Central Tax", ""⟩, ⟨"cgst", "39", "(6)"⟩, "sub-section (6) of section 39"⟩,
   ⟨⟨"notification", "69/2017-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "69/2017-Central Tax", ""⟩, ⟨"igst", "20", ""⟩, "section 20 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017)"⟩,
-  ⟨⟨"notification", "69/2017-Central Tax", ""⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"notification", "70/2017-Central Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "71/2017-Central Tax", ""⟩, ⟨"cgst", "148", ""⟩, "section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
-  ⟨⟨"notification", "71/2017-Central Tax", ""⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"notification", "72/2017-Central Tax", ""⟩, ⟨"cgst", "37", "(1)/proviso#2"⟩, "sub-section (1) of section 37"⟩,
   ⟨⟨"notification", "72/2017-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
-  ⟨⟨"notification", "72/2017-Central Tax", ""⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"notification", "73/2017-Central Tax", ""⟩, ⟨"cgst", "128", ""⟩, "section 128 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "74/2017-Central Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "75/2017-Central Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
@@ -1453,10 +1435,8 @@ def empOk1 : List Ref := [
   ⟨⟨"notification", "7/2018-Central Tax", ""⟩, ⟨"cgst", "128", ""⟩, "section 128 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "8/2018-Central Tax", ""⟩, ⟨"cgst", "39", "(6)"⟩, "sub-section (6) of section 39"⟩,
   ⟨⟨"notification", "8/2018-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
-  ⟨⟨"notification", "8/2018-Central Tax", ""⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"notification", "9/2018-Central Tax", ""⟩, ⟨"cgst", "146", ""⟩, "section 146 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "9/2018-Central Tax", ""⟩, ⟨"igst", "20", ""⟩, "section 20 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017)"⟩,
-  ⟨⟨"notification", "9/2018-Central Tax", ""⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"notification", "10/2018-Central Tax", ""⟩, ⟨"cgst", "6", "(1)"⟩, "sub-section (1) of section 6 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "11/2018-Central Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "12/2018-Central Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
@@ -1469,11 +1449,6 @@ def empOk1 : List Ref := [
   ⟨⟨"notification", "18/2018-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "19/2018-Central Tax", ""⟩, ⟨"cgst", "39", "(6)"⟩, "sub-section (6) of section 39"⟩,
   ⟨⟨"notification", "19/2018-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
-  ⟨⟨"notification", "19/2018-Central Tax", ""⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩]
-
-theorem empOk1_exist : empOk1.all (Ref.resolves IndiaLaw.Gst.Refs.ix) = true := by decide +kernel
-
-def empOk2 : List Ref := [
   ⟨⟨"notification", "20/2018-Central Tax", ""⟩, ⟨"cgst", "148", ""⟩, "section 148 of the said Act"⟩,
   ⟨⟨"notification", "21/2018-Central Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "22/2018-Central Tax", ""⟩, ⟨"cgst", "128", ""⟩, "section 128 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
@@ -1482,43 +1457,41 @@ def empOk2 : List Ref := [
   ⟨⟨"notification", "24/2018-Central Tax", ""⟩, ⟨"cgstr", "83", "(3)"⟩, "sub-rule (3) of rule 83 of the Central Goods and Services Tax Rules, 2017"⟩,
   ⟨⟨"notification", "25/2018-Central Tax", ""⟩, ⟨"cgst", "39", "(6)"⟩, "sub-section (6) of section 39"⟩,
   ⟨⟨"notification", "25/2018-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
-  ⟨⟨"notification", "25/2018-Central Tax", ""⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"notification", "26/2018-Central Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "27/2018-Central Tax", ""⟩, ⟨"cgst", "67", "(8)"⟩, "sub-section (8) of section 67 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "28/2018-Central Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "29/2018-Central Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "30/2018-Central Tax", ""⟩, ⟨"cgst", "39", "(6)"⟩, "sub-section (6) of section 39"⟩,
   ⟨⟨"notification", "30/2018-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
-  ⟨⟨"notification", "30/2018-Central Tax", ""⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"notification", "31/2018-Central Tax", ""⟩, ⟨"cgst", "148", ""⟩, "section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "32/2018-Central Tax", ""⟩, ⟨"cgst", "37", "(1)/proviso#2"⟩, "sub-section (1) of section 37"⟩,
   ⟨⟨"notification", "32/2018-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "33/2018-Central Tax", ""⟩, ⟨"cgst", "148", ""⟩, "section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "34/2018-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "35/2018-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
-  ⟨⟨"notification", "36/2018-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
+  ⟨⟨"notification", "36/2018-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩]
+
+theorem empOk1_exist : empOk1.all (Ref.resolves IndiaLaw.Gst.Refs.ix) = true := by decide +kernel
+
+def empOk2 : List Ref := [
   ⟨⟨"notification", "37/2018-Central Tax", ""⟩, ⟨"cgst", "37", "(1)/proviso#2"⟩, "sub-section (1) of section 37"⟩,
   ⟨⟨"notification", "37/2018-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "38/2018-Central Tax", ""⟩, ⟨"cgst", "148", ""⟩, "section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "39/2018-Central Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "40/2018-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "40/2018-Central Tax", ""⟩, ⟨"cgstr", "45", "(3)"⟩, "sub-rule (3) of rule 45 of the Central Goods and Services Tax Rules, 2017"⟩,
-  ⟨⟨"notification", "40/2018-Central Tax", ""⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"notification", "41/2018-Central Tax", ""⟩, ⟨"cgst", "128", ""⟩, "section 128 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "42/2018-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "42/2018-Central Tax", ""⟩, ⟨"cgstr", "40", "(1)(b)"⟩, "clause (b) of sub-rule (1) of rule 40 of the Central Goods and Services Tax Rules, 2017"⟩,
   ⟨⟨"notification", "43/2018-Central Tax", ""⟩, ⟨"cgst", "148", ""⟩, "section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
-  ⟨⟨"notification", "43/2018-Central Tax", ""⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"notification", "44/2018-Central Tax", ""⟩, ⟨"cgst", "37", "(1)/proviso#2"⟩, "sub-section (1) of section 37"⟩,
   ⟨⟨"notification", "44/2018-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
-  ⟨⟨"notification", "44/2018-Central Tax", ""⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"notification", "45/2018-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "46/2018-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "47/2018-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "48/2018-Central Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "49/2018-Central Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "50/2018-Central Tax", ""⟩, ⟨"cgst", "1", "(3)"⟩, "sub-section (3) of section 1 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
-  ⟨⟨"notification", "50/2018-Central Tax", ""⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"notification", "51/2018-Central Tax", ""⟩, ⟨"cgst", "1", "(3)"⟩, "sub-section (3) of section 1 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "52/2018-Central Tax", ""⟩, ⟨"cgst", "52", "(1)"⟩, "sub-section (1) of section 52 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "53/2018-Central Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
@@ -1532,7 +1505,6 @@ def empOk2 : List Ref := [
   ⟨⟨"notification", "58/2018-Central Tax", ""⟩, ⟨"cgstr", "81", ""⟩, "rule 81 of the Central Goods and Services Tax Rules, 2017"⟩,
   ⟨⟨"notification", "59/2018-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "59/2018-Central Tax", ""⟩, ⟨"cgstr", "45", "(3)"⟩, "sub-rule (3) of rule 45 of the Central Goods and Services Tax Rules, 2017"⟩,
-  ⟨⟨"notification", "59/2018-Central Tax", ""⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"notification", "60/2018-Central Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "61/2018-Central Tax", ""⟩, ⟨"cgst", "1", "(3)"⟩, "sub-section (3) of section 1"⟩,
   ⟨⟨"notification", "61/2018-Central Tax", ""⟩, ⟨"cgst", "51", ""⟩, "section 51 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
@@ -1559,7 +1531,6 @@ def empOk2 : List Ref := [
   ⟨⟨"notification", "77/2018-Central Tax", ""⟩, ⟨"cgst", "128", ""⟩, "section 128 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "78/2018-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "78/2018-Central Tax", ""⟩, ⟨"cgstr", "45", "(3)"⟩, "sub-rule (3) of rule 45 of the Central Goods and Services Tax Rules, 2017"⟩,
-  ⟨⟨"notification", "78/2018-Central Tax", ""⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"notification", "79/2018-Central Tax", ""⟩, ⟨"cgst", "5", "(1)"⟩, "sub-section (1) of section 5 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "1/2019-Central Tax", ""⟩, ⟨"cgst", "147", ""⟩, "section 147 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "3/2019-Central Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
@@ -1576,10 +1547,8 @@ def empOk2 : List Ref := [
   ⟨⟨"notification", "12/2019-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "13/2019-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "14/2019-Central Tax", ""⟩, ⟨"cgst", "10", "(1)/proviso"⟩, "sub-section (1) of section 10 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
-  ⟨⟨"notification", "14/2019-Central Tax", ""⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"notification", "15/2019-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "15/2019-Central Tax", ""⟩, ⟨"cgstr", "45", "(3)"⟩, "sub-rule (3) of rule 45 of the Central Goods and Services Tax Rules, 2017"⟩,
-  ⟨⟨"notification", "15/2019-Central Tax", ""⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"notification", "16/2019-Central Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "17/2019-Central Tax", ""⟩, ⟨"cgst", "37", "(1)/proviso#2"⟩, "sub-section (1) of section 37"⟩,
   ⟨⟨"notification", "17/2019-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
@@ -1594,7 +1563,6 @@ def empOk2 : List Ref := [
   ⟨⟨"notification", "25/2019-Central Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "26/2019-Central Tax", ""⟩, ⟨"cgst", "39", "(6)"⟩, "sub-section (6) of section 39"⟩,
   ⟨⟨"notification", "26/2019-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
-  ⟨⟨"notification", "26/2019-Central Tax", ""⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"notification", "27/2019-Central Tax", ""⟩, ⟨"cgst", "148", ""⟩, "section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "28/2019-Central Tax", ""⟩, ⟨"cgst", "37", "(1)/proviso#2"⟩, "sub-section (1) of section 37"⟩,
   ⟨⟨"notification", "28/2019-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
@@ -1603,7 +1571,6 @@ def empOk2 : List Ref := [
   ⟨⟨"notification", "31/2019-Central Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "32/2019-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "32/2019-Central Tax", ""⟩, ⟨"cgstr", "45", "(3)"⟩, "sub-rule (3) of rule 45 of the Central Goods and Services Tax Rules, 2017"⟩,
-  ⟨⟨"notification", "32/2019-Central Tax", ""⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"notification", "33/2019-Central Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "34/2019-Central Tax", ""⟩, ⟨"cgst", "148", ""⟩, "section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "35/2019-Central Tax", ""⟩, ⟨"cgst", "148", ""⟩, "section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
@@ -1623,11 +1590,7 @@ def empOk2 : List Ref := [
   ⟨⟨"notification", "48/2019-Central Tax", ""⟩, ⟨"cgst", "128", ""⟩, "section 128 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "49/2019-Central Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "50/2019-Central Tax", ""⟩, ⟨"cgst", "148", ""⟩, "section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
-  ⟨⟨"notification", "52/2019-Central Tax", ""⟩, ⟨"cgst", "148", ""⟩, "section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩]
-
-theorem empOk2_exist : empOk2.all (Ref.resolves IndiaLaw.Gst.Refs.ix) = true := by decide +kernel
-
-def empOk3 : List Ref := [
+  ⟨⟨"notification", "52/2019-Central Tax", ""⟩, ⟨"cgst", "148", ""⟩, "section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "53/2019-Central Tax", ""⟩, ⟨"cgst", "37", "(1)/proviso#2"⟩, "sub-section (1) of section 37"⟩,
   ⟨⟨"notification", "53/2019-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "54/2019-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
@@ -1656,12 +1619,15 @@ def empOk3 : List Ref := [
   ⟨⟨"notification", "69/2019-Central Tax", ""⟩, ⟨"cgstr", "48", ""⟩, "rule 48 of the Central Goods and Services Tax Rules, 2017"⟩,
   ⟨⟨"notification", "69/2019-Central Tax", ""⟩, ⟨"igst", "20", ""⟩, "section 20 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017)"⟩,
   ⟨⟨"notification", "70/2019-Central Tax", ""⟩, ⟨"cgstr", "48", ""⟩, "rule 48 of the Central Goods and Services Tax Rules, 2017"⟩,
-  ⟨⟨"notification", "71/2019-Central Tax", ""⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"notification", "72/2019-Central Tax", ""⟩, ⟨"cgstr", "46", ""⟩, "rule 46 of the Central Goods and Services Tax Rules, 2017"⟩,
   ⟨⟨"notification", "73/2019-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "74/2019-Central Tax", ""⟩, ⟨"cgst", "128", ""⟩, "section 128 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "75/2019-Central Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
-  ⟨⟨"notification", "76/2019-Central Tax", ""⟩, ⟨"cgst", "37", "(1)/proviso#2"⟩, "sub-section (1) of section 37"⟩,
+  ⟨⟨"notification", "76/2019-Central Tax", ""⟩, ⟨"cgst", "37", "(1)/proviso#2"⟩, "sub-section (1) of section 37"⟩]
+
+theorem empOk2_exist : empOk2.all (Ref.resolves IndiaLaw.Gst.Refs.ix) = true := by decide +kernel
+
+def empOk3 : List Ref := [
   ⟨⟨"notification", "76/2019-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "77/2019-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "78/2019-Central Tax", ""⟩, ⟨"cgst", "39", "(6)"⟩, "sub-section (6) of section 39"⟩,
@@ -1713,7 +1679,6 @@ def empOk3 : List Ref := [
   ⟨⟨"notification", "35/2020-Central Tax", ""⟩, ⟨"utgst", "21", ""⟩, "section 21 of Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
   ⟨⟨"notification", "36/2020-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "37/2020-Central Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
-  ⟨⟨"notification", "37/2020-Central Tax", ""⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"notification", "38/2020-Central Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "39/2020-Central Tax", ""⟩, ⟨"cgst", "148", ""⟩, "section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "40/2020-Central Tax", ""⟩, ⟨"cgst", "168A", ""⟩, "section 168A of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
@@ -1721,10 +1686,8 @@ def empOk3 : List Ref := [
   ⟨⟨"notification", "40/2020-Central Tax", ""⟩, ⟨"utgst", "21", ""⟩, "section 21 of Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
   ⟨⟨"notification", "41/2020-Central Tax", ""⟩, ⟨"cgst", "44", "(1)"⟩, "sub-section (1) of section 44 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "41/2020-Central Tax", ""⟩, ⟨"cgstr", "80", ""⟩, "rule 80 of the Central Goods and Services Tax Rules, 2017"⟩,
-  ⟨⟨"notification", "41/2020-Central Tax", ""⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"notification", "42/2020-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "44/2020-Central Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
-  ⟨⟨"notification", "44/2020-Central Tax", ""⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"notification", "45/2020-Central Tax", ""⟩, ⟨"cgst", "148", ""⟩, "section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "46/2020-Central Tax", ""⟩, ⟨"cgst", "168A", ""⟩, "section 168A of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "46/2020-Central Tax", ""⟩, ⟨"igst", "20", ""⟩, "section 20 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017)"⟩,
@@ -1777,11 +1740,7 @@ def empOk3 : List Ref := [
   ⟨⟨"notification", "79/2020-Central Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "80/2020-Central Tax", ""⟩, ⟨"cgst", "44", "(1)"⟩, "sub-section (1) of section 44 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "80/2020-Central Tax", ""⟩, ⟨"cgstr", "80", ""⟩, "rule 80 of the Central Goods and Services Tax Rules, 2017"⟩,
-  ⟨⟨"notification", "82/2020-Central Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩]
-
-theorem empOk3_exist : empOk3.all (Ref.resolves IndiaLaw.Gst.Refs.ix) = true := by decide +kernel
-
-def empOk4 : List Ref := [
+  ⟨⟨"notification", "82/2020-Central Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "83/2020-Central Tax", ""⟩, ⟨"cgst", "37", "(1)/proviso#2"⟩, "sub-section (1) of section 37"⟩,
   ⟨⟨"notification", "83/2020-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "84/2020-Central Tax", ""⟩, ⟨"cgst", "39", "(1)/proviso"⟩, "sub-section (1) of section 39"⟩,
@@ -1818,7 +1777,11 @@ def empOk4 : List Ref := [
   ⟨⟨"notification", "10/2021-Central Tax", ""⟩, ⟨"cgst", "148", ""⟩, "section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "11/2021-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "11/2021-Central Tax", ""⟩, ⟨"cgstr", "45", "(3)"⟩, "sub-rule (3) of rule 45 of the Central Goods and Services Tax Rules, 2017"⟩,
-  ⟨⟨"notification", "12/2021-Central Tax", ""⟩, ⟨"cgst", "37", "(1)/proviso#2"⟩, "sub-section (1) of section 37"⟩,
+  ⟨⟨"notification", "12/2021-Central Tax", ""⟩, ⟨"cgst", "37", "(1)/proviso#2"⟩, "sub-section (1) of section 37"⟩]
+
+theorem empOk3_exist : empOk3.all (Ref.resolves IndiaLaw.Gst.Refs.ix) = true := by decide +kernel
+
+def empOk4 : List Ref := [
   ⟨⟨"notification", "12/2021-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "13/2021-Central Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "14/2021-Central Tax", ""⟩, ⟨"cgst", "168A", ""⟩, "section 168A of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
@@ -1852,7 +1815,6 @@ def empOk4 : List Ref := [
   ⟨⟨"notification", "35/2021-Central Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "36/2021-Central Tax", ""⟩, ⟨"cgst", "25", "(6D)"⟩, "sub-section (6D) of section 25 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "37/2021-Central Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
-  ⟨⟨"notification", "38/2021-Central Tax", ""⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"notification", "40/2021-Central Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "1/2022-Central Tax", ""⟩, ⟨"cgstr", "48", "(4)"⟩, "sub-rule (4) of rule 48 of the Central Goods and Services Tax Rules, 2017"⟩,
   ⟨⟨"notification", "4/2022-Central Tax", ""⟩, ⟨"cgst", "10", "(1)/proviso"⟩, "sub-section (1) of section 10 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
@@ -1868,7 +1830,6 @@ def empOk4 : List Ref := [
   ⟨⟨"notification", "13/2022-Central Tax", ""⟩, ⟨"cgst", "168A", ""⟩, "section 168A of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "13/2022-Central Tax", ""⟩, ⟨"igst", "20", ""⟩, "section 20 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017)"⟩,
   ⟨⟨"notification", "13/2022-Central Tax", ""⟩, ⟨"utgst", "21", ""⟩, "section 21 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
-  ⟨⟨"notification", "13/2022-Central Tax", ""⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"notification", "14/2022-Central Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "15/2022-Central Tax", ""⟩, ⟨"cgst", "23", "(2)"⟩, "sub-section (2) of section 23 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "16/2022-Central Tax", ""⟩, ⟨"cgst", "10", "(1)/proviso"⟩, "sub-section (1) of section 10 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
@@ -1895,8 +1856,7 @@ def empOk4 : List Ref := [
   ⟨⟨"notification", "8/2023-Central Tax", ""⟩, ⟨"cgst", "128", ""⟩, "section 128 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "9/2023-Central Tax", ""⟩, ⟨"cgst", "168A", ""⟩, "section 168A of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "9/2023-Central Tax", ""⟩, ⟨"igst", "20", ""⟩, "section 20 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017)"⟩,
-  ⟨⟨"notification", "9/2023-Central Tax", ""⟩, ⟨"cgst", "21", ""⟩, "section 21"⟩,
-  ⟨⟨"notification", "9/2023-Central Tax", ""⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
+  ⟨⟨"notification", "9/2023-Central Tax", ""⟩, ⟨"utgst", "21", ""⟩, "section 21 of the Union territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
   ⟨⟨"notification", "10/2023-Central Tax", ""⟩, ⟨"cgstr", "48", "(4)"⟩, "sub-rule (4) of rule 48 of the Central Goods and Services Tax Rules, 2017"⟩,
   ⟨⟨"notification", "11/2023-Central Tax", ""⟩, ⟨"cgst", "37", "(1)/proviso"⟩, "sub-section (1) of section 37"⟩,
   ⟨⟨"notification", "11/2023-Central Tax", ""⟩, ⟨"cgst", "168", ""⟩, "section 168 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
@@ -1931,11 +1891,7 @@ def empOk4 : List Ref := [
   ⟨⟨"notification", "35/2023-Central Tax", ""⟩, ⟨"igst", "3", ""⟩, "section 3 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017)"⟩,
   ⟨⟨"notification", "36/2023-Central Tax", ""⟩, ⟨"cgst", "148", ""⟩, "section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "37/2023-Central Tax", ""⟩, ⟨"cgst", "148", ""⟩, "section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
-  ⟨⟨"notification", "38/2023-Central Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩]
-
-theorem empOk4_exist : empOk4.all (Ref.resolves IndiaLaw.Gst.Refs.ix) = true := by decide +kernel
-
-def empOk5 : List Ref := [
+  ⟨⟨"notification", "38/2023-Central Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "40/2023-Central Tax", ""⟩, ⟨"cgst", "5", ""⟩, "section 5 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "40/2023-Central Tax", ""⟩, ⟨"igst", "3", ""⟩, "section 3 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017)"⟩,
   ⟨⟨"notification", "41/2023-Central Tax", ""⟩, ⟨"cgst", "37", "(1)/proviso"⟩, "sub-section (1) of section 37"⟩,
@@ -1957,8 +1913,7 @@ def empOk5 : List Ref := [
   ⟨⟨"notification", "55/2023-Central Tax", ""⟩, ⟨"cgst", "39", "(6)"⟩, "sub-section (6) of section 39 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "56/2023-Central Tax", ""⟩, ⟨"cgst", "168A", ""⟩, "section 168A of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "56/2023-Central Tax", ""⟩, ⟨"igst", "20", ""⟩, "section 20 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017)"⟩,
-  ⟨⟨"notification", "56/2023-Central Tax", ""⟩, ⟨"cgst", "21", ""⟩, "section 21"⟩,
-  ⟨⟨"notification", "56/2023-Central Tax", ""⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
+  ⟨⟨"notification", "56/2023-Central Tax", ""⟩, ⟨"utgst", "21", ""⟩, "section 21 of the Union territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
   ⟨⟨"notification", "1/2024-Central Tax", ""⟩, ⟨"cgst", "39", "(6)"⟩, "sub-section (6) of section 39 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "2/2024-Central Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "4/2024-Central Tax", ""⟩, ⟨"cgst", "148", ""⟩, "section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
@@ -1976,7 +1931,11 @@ def empOk5 : List Ref := [
   ⟨⟨"notification", "11/2024-Central Tax", ""⟩, ⟨"cgst", "5", ""⟩, "section 5 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "11/2024-Central Tax", ""⟩, ⟨"igst", "3", ""⟩, "section 3 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017)"⟩,
   ⟨⟨"notification", "12/2024-Central Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
-  ⟨⟨"notification", "13/2024-Central Tax", ""⟩, ⟨"cgstr", "8", "(4B)"⟩, "sub-rule (4B) of rule 8 of the Central Goods and Services Tax Rules, 2017"⟩,
+  ⟨⟨"notification", "13/2024-Central Tax", ""⟩, ⟨"cgstr", "8", "(4B)"⟩, "sub-rule (4B) of rule 8 of the Central Goods and Services Tax Rules, 2017"⟩]
+
+theorem empOk4_exist : empOk4.all (Ref.resolves IndiaLaw.Gst.Refs.ix) = true := by decide +kernel
+
+def empOk5 : List Ref := [
   ⟨⟨"notification", "14/2024-Central Tax", ""⟩, ⟨"cgst", "44", ""⟩, "section 44 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "15/2024-Central Tax", ""⟩, ⟨"cgst", "52", "(1)"⟩, "sub-section (1) of section 52 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "18/2024-Central Tax", ""⟩, ⟨"cgst", "171", "(2)"⟩, "sub-section (2) of section 171"⟩,
@@ -1986,7 +1945,6 @@ def empOk5 : List Ref := [
   ⟨⟨"notification", "21/2024-Central Tax", ""⟩, ⟨"cgst", "128A", "(1)"⟩, "sub-section (1) of section 128A of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "22/2024-Central Tax", ""⟩, ⟨"cgst", "148", ""⟩, "section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "23/2024-Central Tax", ""⟩, ⟨"cgst", "128", ""⟩, "section 128 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
-  ⟨⟨"notification", "23/2024-Central Tax", ""⟩, ⟨"cgst", "3", ""⟩, "section 3"⟩,
   ⟨⟨"notification", "24/2024-Central Tax", ""⟩, ⟨"cgst", "23", "(2)"⟩, "sub-section (2) of section 23 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "25/2024-Central Tax", ""⟩, ⟨"cgst", "1", "(3)"⟩, "sub-section (3) of section 1"⟩,
   ⟨⟨"notification", "25/2024-Central Tax", ""⟩, ⟨"cgst", "51", ""⟩, "section 51 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
@@ -2012,7 +1970,6 @@ def empOk5 : List Ref := [
   ⟨⟨"notification", "7/2025-Central Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "8/2025-Central Tax", ""⟩, ⟨"cgst", "128", ""⟩, "section 128 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "9/2025-Central Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
-  ⟨⟨"notification", "9/2025-Central Tax", ""⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"notification", "10/2025-Central Tax", ""⟩, ⟨"cgst", "3", ""⟩, "section 3"⟩,
   ⟨⟨"notification", "10/2025-Central Tax", ""⟩, ⟨"cgst", "5", ""⟩, "section 5 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "10/2025-Central Tax", ""⟩, ⟨"igst", "3", ""⟩, "section 3 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017)"⟩,
@@ -2085,11 +2042,7 @@ def empOk5 : List Ref := [
   ⟨⟨"notification", "37/2017-Central Tax (Rate)", ""⟩, ⟨"cgst", "9", "(1)"⟩, "sub-section (1) of section 9 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "38/2017-Central Tax (Rate)", ""⟩, ⟨"cgst", "11", "(1)"⟩, "sub-section (1) of section 11 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "39/2017-Central Tax (Rate)", ""⟩, ⟨"cgst", "9", "(1)"⟩, "sub-section (1) of section 9 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
-  ⟨⟨"notification", "40/2017-Central Tax (Rate)", ""⟩, ⟨"cgst", "11", "(1)"⟩, "sub-section (1) of section 11 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩]
-
-theorem empOk5_exist : empOk5.all (Ref.resolves IndiaLaw.Gst.Refs.ix) = true := by decide +kernel
-
-def empOk6 : List Ref := [
+  ⟨⟨"notification", "40/2017-Central Tax (Rate)", ""⟩, ⟨"cgst", "11", "(1)"⟩, "sub-section (1) of section 11 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "41/2017-Central Tax (Rate)", ""⟩, ⟨"cgst", "9", "(1)"⟩, "sub-section (1) of section 9 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "42/2017-Central Tax (Rate)", ""⟩, ⟨"cgst", "11", "(1)"⟩, "sub-section (1) of section 11 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "43/2017-Central Tax (Rate)", ""⟩, ⟨"cgst", "9", "(3)"⟩, "sub-section (3) of section 9 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
@@ -2132,7 +2085,11 @@ def empOk6 : List Ref := [
   ⟨⟨"notification", "23/2018-Central Tax (Rate)", ""⟩, ⟨"cgst", "11", "(3)"⟩, "sub-section (3) of section 11 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "24/2018-Central Tax (Rate)", ""⟩, ⟨"cgst", "9", "(1)"⟩, "sub-section (1) of section 9"⟩,
   ⟨⟨"notification", "24/2018-Central Tax (Rate)", ""⟩, ⟨"cgst", "15", "(5)"⟩, "sub-section (5) of section 15 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
-  ⟨⟨"notification", "25/2018-Central Tax (Rate)", ""⟩, ⟨"cgst", "11", "(1)"⟩, "sub-sections (1) of section 11 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
+  ⟨⟨"notification", "25/2018-Central Tax (Rate)", ""⟩, ⟨"cgst", "11", "(1)"⟩, "sub-sections (1) of section 11 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩]
+
+theorem empOk5_exist : empOk5.all (Ref.resolves IndiaLaw.Gst.Refs.ix) = true := by decide +kernel
+
+def empOk6 : List Ref := [
   ⟨⟨"notification", "26/2018-Central Tax (Rate)", ""⟩, ⟨"cgst", "11", "(1)"⟩, "sub-section (1) of section 11 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "27/2018-Central Tax (Rate)", ""⟩, ⟨"cgst", "9", "(1)"⟩, "sub-section (1) of section 9"⟩,
   ⟨⟨"notification", "27/2018-Central Tax (Rate)", ""⟩, ⟨"cgst", "11", "(1)"⟩, "sub-section (1) of section 11"⟩,
@@ -2239,11 +2196,7 @@ def empOk6 : List Ref := [
   ⟨⟨"notification", "7/2021-Central Tax (Rate)", ""⟩, ⟨"cgst", "15", "(5)"⟩, "sub-section (5) of section 15"⟩,
   ⟨⟨"notification", "7/2021-Central Tax (Rate)", ""⟩, ⟨"cgst", "148", ""⟩, "section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "8/2021-Central Tax (Rate)", ""⟩, ⟨"cgst", "9", "(1)"⟩, "sub-section (1) of section 9"⟩,
-  ⟨⟨"notification", "8/2021-Central Tax (Rate)", ""⟩, ⟨"cgst", "15", "(5)"⟩, "sub-section (5) of section 15 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩]
-
-theorem empOk6_exist : empOk6.all (Ref.resolves IndiaLaw.Gst.Refs.ix) = true := by decide +kernel
-
-def empOk7 : List Ref := [
+  ⟨⟨"notification", "8/2021-Central Tax (Rate)", ""⟩, ⟨"cgst", "15", "(5)"⟩, "sub-section (5) of section 15 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "9/2021-Central Tax (Rate)", ""⟩, ⟨"cgst", "11", "(1)"⟩, "sub-section (1) of section 11 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "10/2021-Central Tax (Rate)", ""⟩, ⟨"cgst", "9", "(3)"⟩, "sub-section (3) of section 9 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "11/2021-Central Tax (Rate)", ""⟩, ⟨"cgst", "9", "(1)"⟩, "sub-section (1) of section 9 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
@@ -2286,7 +2239,11 @@ def empOk7 : List Ref := [
   ⟨⟨"notification", "4/2022-Central Tax (Rate)", ""⟩, ⟨"cgst", "9", "(4)"⟩, "sub-sections (3) and (4) of section 9"⟩,
   ⟨⟨"notification", "4/2022-Central Tax (Rate)", ""⟩, ⟨"cgst", "11", "(1)"⟩, "sub-section (1) of section 11"⟩,
   ⟨⟨"notification", "4/2022-Central Tax (Rate)", ""⟩, ⟨"cgst", "15", "(5)"⟩, "sub-section (5) of section 15"⟩,
-  ⟨⟨"notification", "4/2022-Central Tax (Rate)", ""⟩, ⟨"cgst", "148", ""⟩, "section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
+  ⟨⟨"notification", "4/2022-Central Tax (Rate)", ""⟩, ⟨"cgst", "148", ""⟩, "section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩]
+
+theorem empOk6_exist : empOk6.all (Ref.resolves IndiaLaw.Gst.Refs.ix) = true := by decide +kernel
+
+def empOk7 : List Ref := [
   ⟨⟨"notification", "5/2022-Central Tax (Rate)", ""⟩, ⟨"cgst", "9", "(3)"⟩, "sub-section (3) of section 9 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "6/2022-Central Tax (Rate)", ""⟩, ⟨"cgst", "9", "(1)"⟩, "sub-section (1) of section 9"⟩,
   ⟨⟨"notification", "6/2022-Central Tax (Rate)", ""⟩, ⟨"cgst", "15", "(5)"⟩, "sub-section (5) of section 15 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
@@ -2391,13 +2348,7 @@ def empOk7 : List Ref := [
   ⟨⟨"notification", "8/2025-Central Tax (Rate)", ""⟩, ⟨"cgst", "9", "(5)"⟩, "sub-section (5) of section 9 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "9/2025-Central Tax (Rate)", ""⟩, ⟨"cgst", "9", "(1)"⟩, "sub-section (1) of section 9"⟩,
   ⟨⟨"notification", "9/2025-Central Tax (Rate)", ""⟩, ⟨"cgst", "15", "(5)"⟩, "sub-section (5) of section 15 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
-  ⟨⟨"notification", "9/2025-Central Tax (Rate)", ""⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"notification", "10/2025-Central Tax (Rate)", ""⟩, ⟨"cgst", "11", "(1)"⟩, "sub-section (1) of section 11 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
-  ⟨⟨"notification", "10/2025-Central Tax (Rate)", ""⟩, ⟨"cgst", "3", ""⟩, "Section 3"⟩]
-
-theorem empOk7_exist : empOk7.all (Ref.resolves IndiaLaw.Gst.Refs.ix) = true := by decide +kernel
-
-def empOk8 : List Ref := [
   ⟨⟨"notification", "11/2025-Central Tax (Rate)", ""⟩, ⟨"cgst", "11", "(1)"⟩, "sub-section (1) of section 11 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "12/2025-Central Tax (Rate)", ""⟩, ⟨"cgst", "11", "(1)"⟩, "sub-section (1) of section 11 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "13/2025-Central Tax (Rate)", ""⟩, ⟨"cgst", "11", "(1)"⟩, "sub-section (1) of section 11 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
@@ -2442,7 +2393,11 @@ def empOk8 : List Ref := [
   ⟨⟨"notification", "4/2017-Integrated Tax", ""⟩, ⟨"igst", "22", ""⟩, "section 22 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017)"⟩,
   ⟨⟨"notification", "4/2017-Integrated Tax", ""⟩, ⟨"igst", "20", ""⟩, "section 20 of the said Act"⟩,
   ⟨⟨"notification", "5/2017-Integrated Tax", ""⟩, ⟨"cgstr", "46", ""⟩, "rule 46 of the Central Goods and Services Tax Rules, 2017"⟩,
-  ⟨⟨"notification", "6/2017-Integrated Tax", ""⟩, ⟨"igst", "20", ""⟩, "section 20 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017)"⟩,
+  ⟨⟨"notification", "6/2017-Integrated Tax", ""⟩, ⟨"igst", "20", ""⟩, "section 20 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017)"⟩]
+
+theorem empOk7_exist : empOk7.all (Ref.resolves IndiaLaw.Gst.Refs.ix) = true := by decide +kernel
+
+def empOk8 : List Ref := [
   ⟨⟨"notification", "6/2017-Integrated Tax", ""⟩, ⟨"cgst", "50", "(1)"⟩, "sub-sections (1) and (3) of section 50"⟩,
   ⟨⟨"notification", "6/2017-Integrated Tax", ""⟩, ⟨"cgst", "50", "(3)"⟩, "sub-sections (1) and (3) of section 50"⟩,
   ⟨⟨"notification", "6/2017-Integrated Tax", ""⟩, ⟨"cgst", "54", "(12)"⟩, "sub-section (12) of section 54"⟩,
@@ -2547,11 +2502,7 @@ def empOk8 : List Ref := [
   ⟨⟨"notification", "35/2017-Integrated Tax (Rate)", ""⟩, ⟨"igst", "5", "(1)"⟩, "sub-section (1) of section 5 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017)"⟩,
   ⟨⟨"notification", "36/2017-Integrated Tax (Rate)", ""⟩, ⟨"igst", "6", "(1)"⟩, "sub-section (1) of section 6 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017)"⟩,
   ⟨⟨"notification", "37/2017-Integrated Tax (Rate)", ""⟩, ⟨"igst", "5", "(3)"⟩, "sub-section (3) of section 5 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017)"⟩,
-  ⟨⟨"notification", "38/2017-Integrated Tax (Rate)", ""⟩, ⟨"igst", "5", "(1)"⟩, "sub-section (1) of section 5 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017)"⟩]
-
-theorem empOk8_exist : empOk8.all (Ref.resolves IndiaLaw.Gst.Refs.ix) = true := by decide +kernel
-
-def empOk9 : List Ref := [
+  ⟨⟨"notification", "38/2017-Integrated Tax (Rate)", ""⟩, ⟨"igst", "5", "(1)"⟩, "sub-section (1) of section 5 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017)"⟩,
   ⟨⟨"notification", "39/2017-Integrated Tax (Rate)", ""⟩, ⟨"igst", "5", "(1)"⟩, "sub-section (1) of section 5"⟩,
   ⟨⟨"notification", "39/2017-Integrated Tax (Rate)", ""⟩, ⟨"igst", "6", "(1)"⟩, "sub-section (1) of section 6"⟩,
   ⟨⟨"notification", "39/2017-Integrated Tax (Rate)", ""⟩, ⟨"igst", "20", "(iv)"⟩, "clause (iv) of section 20 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017)"⟩,
@@ -2596,7 +2547,11 @@ def empOk9 : List Ref := [
   ⟨⟨"notification", "14/2018-Integrated Tax (Rate)", ""⟩, ⟨"igst", "6", "(1)"⟩, "sub-section (1) of section 6"⟩,
   ⟨⟨"notification", "14/2018-Integrated Tax (Rate)", ""⟩, ⟨"igst", "20", "(iv)"⟩, "clause (iv) of section 20 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017)"⟩,
   ⟨⟨"notification", "14/2018-Integrated Tax (Rate)", ""⟩, ⟨"cgst", "15", "(5)"⟩, "sub-section (5) of section 15"⟩,
-  ⟨⟨"notification", "14/2018-Integrated Tax (Rate)", ""⟩, ⟨"cgst", "16", "(1)"⟩, "sub-section (1) of section 16 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
+  ⟨⟨"notification", "14/2018-Integrated Tax (Rate)", ""⟩, ⟨"cgst", "16", "(1)"⟩, "sub-section (1) of section 16 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩]
+
+theorem empOk8_exist : empOk8.all (Ref.resolves IndiaLaw.Gst.Refs.ix) = true := by decide +kernel
+
+def empOk9 : List Ref := [
   ⟨⟨"notification", "15/2018-Integrated Tax (Rate)", ""⟩, ⟨"igst", "6", "(1)"⟩, "sub-section (1) of section 6 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017)"⟩,
   ⟨⟨"notification", "16/2018-Integrated Tax (Rate)", ""⟩, ⟨"igst", "5", "(3)"⟩, "sub-section (3) of section 5 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017)"⟩,
   ⟨⟨"notification", "17/2018-Integrated Tax (Rate)", ""⟩, ⟨"igst", "20", "(i)"⟩, "clause (i) of section 20 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017)"⟩,
@@ -2701,11 +2656,7 @@ def empOk9 : List Ref := [
   ⟨⟨"notification", "5/2020-Integrated Tax (Rate)", ""⟩, ⟨"igst", "5", "(3)"⟩, "sub-sections (3) and (4) of section 5"⟩,
   ⟨⟨"notification", "5/2020-Integrated Tax (Rate)", ""⟩, ⟨"igst", "5", "(4)"⟩, "sub-sections (3) and (4) of section 5"⟩,
   ⟨⟨"notification", "5/2020-Integrated Tax (Rate)", ""⟩, ⟨"igst", "6", "(1)"⟩, "sub-section (1) of section 6"⟩,
-  ⟨⟨"notification", "5/2020-Integrated Tax (Rate)", ""⟩, ⟨"igst", "20", "(xxv)"⟩, "clause (xxv) of section 20 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017)"⟩]
-
-theorem empOk9_exist : empOk9.all (Ref.resolves IndiaLaw.Gst.Refs.ix) = true := by decide +kernel
-
-def empOk10 : List Ref := [
+  ⟨⟨"notification", "5/2020-Integrated Tax (Rate)", ""⟩, ⟨"igst", "20", "(xxv)"⟩, "clause (xxv) of section 20 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017)"⟩,
   ⟨⟨"notification", "5/2020-Integrated Tax (Rate)", ""⟩, ⟨"cgst", "15", "(5)"⟩, "sub-section (5) of section 15"⟩,
   ⟨⟨"notification", "5/2020-Integrated Tax (Rate)", ""⟩, ⟨"cgst", "148", ""⟩, "section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "1/2021-Integrated Tax (Rate)", ""⟩, ⟨"igst", "5", "(1)"⟩, "sub-section (1) of section 5 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017)"⟩,
@@ -2750,7 +2701,11 @@ def empOk10 : List Ref := [
   ⟨⟨"notification", "11/2021-Integrated Tax (Rate)", ""⟩, ⟨"igst", "5", "(1)"⟩, "sub-section (1) of section 5 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017)"⟩,
   ⟨⟨"notification", "12/2021-Integrated Tax (Rate)", ""⟩, ⟨"igst", "6", "(1)"⟩, "sub-section (1) of section 6 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017)"⟩,
   ⟨⟨"notification", "13/2021-Integrated Tax (Rate)", ""⟩, ⟨"igst", "5", "(1)"⟩, "sub-section (1) of section 5 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017)"⟩,
-  ⟨⟨"notification", "13/2021-Integrated Tax (Rate)", ""⟩, ⟨"cgst", "15", "(5)"⟩, "sub-section (5) of section 15 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
+  ⟨⟨"notification", "13/2021-Integrated Tax (Rate)", ""⟩, ⟨"cgst", "15", "(5)"⟩, "sub-section (5) of section 15 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩]
+
+theorem empOk9_exist : empOk9.all (Ref.resolves IndiaLaw.Gst.Refs.ix) = true := by decide +kernel
+
+def empOk10 : List Ref := [
   ⟨⟨"notification", "14/2021-Integrated Tax (Rate)", ""⟩, ⟨"igst", "5", "(1)"⟩, "sub-section (1) of section 5 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017)"⟩,
   ⟨⟨"notification", "14/2021-Integrated Tax (Rate)", ""⟩, ⟨"cgst", "15", "(5)"⟩, "sub-section (5) of section 15 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "15/2021-Integrated Tax (Rate)", ""⟩, ⟨"igst", "5", "(1)"⟩, "sub-sections (1), (3) and (4) of section 5"⟩,
@@ -2855,11 +2810,7 @@ def empOk10 : List Ref := [
   ⟨⟨"notification", "7/2023-Integrated Tax (Rate)", ""⟩, ⟨"igst", "6", "(1)"⟩, "sub-section (1) of section 6"⟩,
   ⟨⟨"notification", "7/2023-Integrated Tax (Rate)", ""⟩, ⟨"igst", "20", "(xxv)"⟩, "clause (xxv) of section 20 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017)"⟩,
   ⟨⟨"notification", "7/2023-Integrated Tax (Rate)", ""⟩, ⟨"cgst", "15", "(5)"⟩, "sub-section (5) of section 15"⟩,
-  ⟨⟨"notification", "7/2023-Integrated Tax (Rate)", ""⟩, ⟨"cgst", "148", ""⟩, "section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩]
-
-theorem empOk10_exist : empOk10.all (Ref.resolves IndiaLaw.Gst.Refs.ix) = true := by decide +kernel
-
-def empOk11 : List Ref := [
+  ⟨⟨"notification", "7/2023-Integrated Tax (Rate)", ""⟩, ⟨"cgst", "148", ""⟩, "section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "8/2023-Integrated Tax (Rate)", ""⟩, ⟨"igst", "5", "(3)"⟩, "sub-section (3) of section 5 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017)"⟩,
   ⟨⟨"notification", "9/2023-Integrated Tax (Rate)", ""⟩, ⟨"igst", "5", "(1)"⟩, "sub-section (1) of section 5 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017)"⟩,
   ⟨⟨"notification", "9/2023-Integrated Tax (Rate)", ""⟩, ⟨"cgst", "15", "(5)"⟩, "sub-section (5) of section 15 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
@@ -2904,7 +2855,11 @@ def empOk11 : List Ref := [
   ⟨⟨"notification", "7/2024-Integrated Tax (Rate)", ""⟩, ⟨"cgst", "16", "(1)"⟩, "sub-section (1) of section 16"⟩,
   ⟨⟨"notification", "7/2024-Integrated Tax (Rate)", ""⟩, ⟨"cgst", "148", ""⟩, "section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "8/2024-Integrated Tax (Rate)", ""⟩, ⟨"igst", "5", "(3)"⟩, "sub-sections (3) and (4) of section 5"⟩,
-  ⟨⟨"notification", "8/2024-Integrated Tax (Rate)", ""⟩, ⟨"igst", "5", "(4)"⟩, "sub-sections (3) and (4) of section 5"⟩,
+  ⟨⟨"notification", "8/2024-Integrated Tax (Rate)", ""⟩, ⟨"igst", "5", "(4)"⟩, "sub-sections (3) and (4) of section 5"⟩]
+
+theorem empOk10_exist : empOk10.all (Ref.resolves IndiaLaw.Gst.Refs.ix) = true := by decide +kernel
+
+def empOk11 : List Ref := [
   ⟨⟨"notification", "8/2024-Integrated Tax (Rate)", ""⟩, ⟨"igst", "6", "(1)"⟩, "sub-section (1) of section 6"⟩,
   ⟨⟨"notification", "8/2024-Integrated Tax (Rate)", ""⟩, ⟨"igst", "20", "(xxv)"⟩, "clause (xxv) of section 20 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017)"⟩,
   ⟨⟨"notification", "8/2024-Integrated Tax (Rate)", ""⟩, ⟨"cgst", "15", "(5)"⟩, "sub-section (5) of section 15"⟩,
@@ -2932,9 +2887,7 @@ def empOk11 : List Ref := [
   ⟨⟨"notification", "8/2025-Integrated Tax (Rate)", ""⟩, ⟨"igst", "5", "(5)"⟩, "sub-section (5) of section 5 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017)"⟩,
   ⟨⟨"notification", "9/2025-Integrated Tax (Rate)", ""⟩, ⟨"igst", "5", "(1)"⟩, "sub-section (1) of section 5 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017)"⟩,
   ⟨⟨"notification", "9/2025-Integrated Tax (Rate)", ""⟩, ⟨"cgst", "15", "(5)"⟩, "sub-section (5) of section 15 of the Central Goods and Services Tax Act, 2017(12 of 2017)"⟩,
-  ⟨⟨"notification", "9/2025-Integrated Tax (Rate)", ""⟩, ⟨"igst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"notification", "10/2025-Integrated Tax (Rate)", ""⟩, ⟨"igst", "6", "(1)"⟩, "sub-section (1) of section 6 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017)"⟩,
-  ⟨⟨"notification", "10/2025-Integrated Tax (Rate)", ""⟩, ⟨"igst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"notification", "11/2025-Integrated Tax (Rate)", ""⟩, ⟨"igst", "6", "(1)"⟩, "sub-section (1) of section 6 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017)"⟩,
   ⟨⟨"notification", "13/2025-Integrated Tax (Rate)", ""⟩, ⟨"igst", "6", "(1)"⟩, "sub-section (1) of section 6 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017)"⟩,
   ⟨⟨"notification", "14/2025-Integrated Tax (Rate)", ""⟩, ⟨"igst", "5", "(1)"⟩, "sub-section (1) of section 5"⟩,
@@ -3009,11 +2962,7 @@ def empOk11 : List Ref := [
   ⟨⟨"notification", "17/2017-Union Territory Tax", ""⟩, ⟨"utgst", "21", ""⟩, "section 21 of the Union Territory Goods and Services Tax Act, 2017"⟩,
   ⟨⟨"notification", "1/2018-Union Territory Tax", ""⟩, ⟨"cgst", "10", "(2)"⟩, "sub-section (2) of section 10 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "1/2018-Union Territory Tax", ""⟩, ⟨"utgst", "21", ""⟩, "section 21 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
-  ⟨⟨"notification", "2/2018-Union Territory Tax", ""⟩, ⟨"utgst", "22", "(1)"⟩, "sub-section (1) of section 22 of the Union Territory Goods and Services Tax Act, 2017"⟩]
-
-theorem empOk11_exist : empOk11.all (Ref.resolves IndiaLaw.Gst.Refs.ix) = true := by decide +kernel
-
-def empOk12 : List Ref := [
+  ⟨⟨"notification", "2/2018-Union Territory Tax", ""⟩, ⟨"utgst", "22", "(1)"⟩, "sub-section (1) of section 22 of the Union Territory Goods and Services Tax Act, 2017"⟩,
   ⟨⟨"notification", "2/2018-Union Territory Tax", ""⟩, ⟨"cgst", "164", ""⟩, "section 164 of Central Goods and Services Tax Act, 2017"⟩,
   ⟨⟨"notification", "2/2018-Union Territory Tax", ""⟩, ⟨"cgstr", "138", "(14)(d)"⟩, "clause (d) of sub-rule 14 of rule 138 of the Central Goods and Services Tax Rules, 2017"⟩,
   ⟨⟨"notification", "3/2018-Union Territory Tax", ""⟩, ⟨"utgst", "22", "(1)"⟩, "sub-section (1) of section 22 of the Union Territory Goods and Services Tax Act, 2017"⟩,
@@ -3050,9 +2999,9 @@ def empOk12 : List Ref := [
   ⟨⟨"notification", "13/2018-Union Territory Tax", ""⟩, ⟨"utgst", "21", ""⟩, "Section 21 of Union Territory Goods and Services Tax Act, 2017"⟩,
   ⟨⟨"notification", "13/2018-Union Territory Tax", ""⟩, ⟨"igst", "20", ""⟩, "Section 20 of the Integrated Goods and Services Tax Act, 2017 (13 of 2017)"⟩,
   ⟨⟨"notification", "13/2018-Union Territory Tax", ""⟩, ⟨"cgst", "52", "(1)"⟩, "sub-section (1) of Section 52 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
-  ⟨⟨"notification", "14/2018-Union Territory Tax", ""⟩, ⟨"utgst", "15", ""⟩, "section 15"⟩,
+  ⟨⟨"notification", "14/2018-Union Territory Tax", ""⟩, ⟨"utgst", "15", ""⟩, "section 15 of the Union territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
   ⟨⟨"notification", "14/2018-Union Territory Tax", ""⟩, ⟨"cgst", "96", ""⟩, "section 96 of Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
-  ⟨⟨"notification", "15/2018-Union Territory Tax", ""⟩, ⟨"utgst", "16", ""⟩, "section 16"⟩,
+  ⟨⟨"notification", "15/2018-Union Territory Tax", ""⟩, ⟨"utgst", "16", ""⟩, "section 16 of the Union territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
   ⟨⟨"notification", "15/2018-Union Territory Tax", ""⟩, ⟨"cgst", "99", ""⟩, "section 99 of Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "2/2019-Union Territory Tax", ""⟩, ⟨"utgst", "21", "(vi)"⟩, "clause (vi) of section 21 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
   ⟨⟨"notification", "2/2019-Union Territory Tax", ""⟩, ⟨"cgst", "23", "(2)"⟩, "sub-section (2) of section 23 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
@@ -3060,7 +3009,11 @@ def empOk12 : List Ref := [
   ⟨⟨"notification", "1/2020-Union Territory Tax", ""⟩, ⟨"cgst", "50", "(1)"⟩, "sub-section (1) of section 50"⟩,
   ⟨⟨"notification", "1/2020-Union Territory Tax", ""⟩, ⟨"cgst", "148", ""⟩, "section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "2/2020-Union Territory Tax", ""⟩, ⟨"utgst", "21", ""⟩, "section 21 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
-  ⟨⟨"notification", "2/2020-Union Territory Tax", ""⟩, ⟨"cgst", "50", "(1)"⟩, "sub-section (1) of section 50"⟩,
+  ⟨⟨"notification", "2/2020-Union Territory Tax", ""⟩, ⟨"cgst", "50", "(1)"⟩, "sub-section (1) of section 50"⟩]
+
+theorem empOk11_exist : empOk11.all (Ref.resolves IndiaLaw.Gst.Refs.ix) = true := by decide +kernel
+
+def empOk12 : List Ref := [
   ⟨⟨"notification", "2/2020-Union Territory Tax", ""⟩, ⟨"cgst", "148", ""⟩, "section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "1/2021-Union Territory Tax", ""⟩, ⟨"utgst", "21", ""⟩, "section 21 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
   ⟨⟨"notification", "1/2021-Union Territory Tax", ""⟩, ⟨"cgst", "50", "(1)"⟩, "sub-section (1) of section 50"⟩,
@@ -3163,11 +3116,7 @@ def empOk12 : List Ref := [
   ⟨⟨"notification", "5/2018-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "8", "(1)"⟩, "sub-section (1) of section 8 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
   ⟨⟨"notification", "6/2018-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(1)"⟩, "sub-section (1) of section 7 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
   ⟨⟨"notification", "7/2018-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "8", "(1)"⟩, "sub-sections (1) of section 8 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
-  ⟨⟨"notification", "8/2018-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "8", "(1)"⟩, "sub-section (1) of section 8 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩]
-
-theorem empOk12_exist : empOk12.all (Ref.resolves IndiaLaw.Gst.Refs.ix) = true := by decide +kernel
-
-def empOk13 : List Ref := [
+  ⟨⟨"notification", "8/2018-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "8", "(1)"⟩, "sub-section (1) of section 8 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
   ⟨⟨"notification", "9/2018-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "8", "(1)"⟩, "sub-section (1) of section 8 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
   ⟨⟨"notification", "9/2018-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "8", "(3)"⟩, "sub-section (3) of section 8 of the said Act"⟩,
   ⟨⟨"notification", "10/2018-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "8", "(1)"⟩, "sub-section (1) of section 8 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
@@ -3193,7 +3142,7 @@ def empOk13 : List Ref := [
   ⟨⟨"notification", "24/2018-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(1)"⟩, "sub-section (1) of section 7 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
   ⟨⟨"notification", "24/2018-Union Territory Tax (Rate)", ""⟩, ⟨"cgst", "15", "(5)"⟩, "sub-section (5) of section 15 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "25/2018-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "8", "(1)"⟩, "sub-section (1) of section 8 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
-  ⟨⟨"notification", "26/2018-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "8", "(1)"⟩, "sub-section (1) of section 8"⟩,
+  ⟨⟨"notification", "26/2018-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "8", "(1)"⟩, "sub-section (1) of section 8 of the Union territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
   ⟨⟨"notification", "27/2018-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(1)"⟩, "sub-section (1) of section 7"⟩,
   ⟨⟨"notification", "27/2018-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "8", "(1)"⟩, "sub-section (1) of section 8"⟩,
   ⟨⟨"notification", "27/2018-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "21", "(v)"⟩, "clause (v) of section 21 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
@@ -3214,7 +3163,11 @@ def empOk13 : List Ref := [
   ⟨⟨"notification", "3/2019-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "21", "(xxvii)"⟩, "clause (xxvii) of section 21 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
   ⟨⟨"notification", "3/2019-Union Territory Tax (Rate)", ""⟩, ⟨"cgst", "15", "(5)"⟩, "sub-section (5) of section 15"⟩,
   ⟨⟨"notification", "3/2019-Union Territory Tax (Rate)", ""⟩, ⟨"cgst", "16", "(1)"⟩, "sub-section (1) of section 16"⟩,
-  ⟨⟨"notification", "3/2019-Union Territory Tax (Rate)", ""⟩, ⟨"cgst", "148", ""⟩, "section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
+  ⟨⟨"notification", "3/2019-Union Territory Tax (Rate)", ""⟩, ⟨"cgst", "148", ""⟩, "section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩]
+
+theorem empOk12_exist : empOk12.all (Ref.resolves IndiaLaw.Gst.Refs.ix) = true := by decide +kernel
+
+def empOk13 : List Ref := [
   ⟨⟨"notification", "4/2019-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "8", "(1)"⟩, "sub-section (1) of section 8 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
   ⟨⟨"notification", "5/2019-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(3)"⟩, "sub-section (3) of section 7 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
   ⟨⟨"notification", "6/2019-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "21", "(xxvii)"⟩, "clause (xxvii) of section 21 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
@@ -3317,11 +3270,7 @@ def empOk13 : List Ref := [
   ⟨⟨"notification", "5/2021-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "8", "(1)"⟩, "sub-section (1) of section 8 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
   ⟨⟨"notification", "6/2021-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(1)"⟩, "sub-sections (1), (3) and (4) of section 7"⟩,
   ⟨⟨"notification", "6/2021-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(3)"⟩, "sub-sections (1), (3) and (4) of section 7"⟩,
-  ⟨⟨"notification", "6/2021-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(4)"⟩, "sub-sections (1), (3) and (4) of section 7"⟩]
-
-theorem empOk13_exist : empOk13.all (Ref.resolves IndiaLaw.Gst.Refs.ix) = true := by decide +kernel
-
-def empOk14 : List Ref := [
+  ⟨⟨"notification", "6/2021-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(4)"⟩, "sub-sections (1), (3) and (4) of section 7"⟩,
   ⟨⟨"notification", "6/2021-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "8", "(1)"⟩, "sub-section (1) of section 8"⟩,
   ⟨⟨"notification", "6/2021-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "21", "(xxvii)"⟩, "clause (xxvii) of section 21 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
   ⟨⟨"notification", "6/2021-Union Territory Tax (Rate)", ""⟩, ⟨"cgst", "15", "(5)"⟩, "sub-section (5) of section 15"⟩,
@@ -3352,7 +3301,7 @@ def empOk14 : List Ref := [
   ⟨⟨"notification", "16/2021-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(3)"⟩, "sub-sections (3) and (4) of section 7"⟩,
   ⟨⟨"notification", "16/2021-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(4)"⟩, "sub-sections (3) and (4) of section 7"⟩,
   ⟨⟨"notification", "16/2021-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "8", "(1)"⟩, "sub-section (1) of section 8"⟩,
-  ⟨⟨"notification", "16/2021-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "21", "(xxvii)"⟩, "clause (xxvii) of section 21"⟩,
+  ⟨⟨"notification", "16/2021-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "21", "(xxvii)"⟩, "clause (xxvii) of section 21 of the Union territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
   ⟨⟨"notification", "16/2021-Union Territory Tax (Rate)", ""⟩, ⟨"cgst", "15", "(5)"⟩, "sub-section (5) of section 15"⟩,
   ⟨⟨"notification", "16/2021-Union Territory Tax (Rate)", ""⟩, ⟨"cgst", "148", ""⟩, "section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "17/2021-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(5)"⟩, "sub-section (5) of section 7 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
@@ -3368,7 +3317,11 @@ def empOk14 : List Ref := [
   ⟨⟨"notification", "22/2021-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "8", "(1)"⟩, "sub-section (1) of section 8"⟩,
   ⟨⟨"notification", "22/2021-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "21", "(xxvii)"⟩, "clause (xxvii) of section 21 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
   ⟨⟨"notification", "22/2021-Union Territory Tax (Rate)", ""⟩, ⟨"cgst", "15", "(5)"⟩, "sub-section (5) of section 15"⟩,
-  ⟨⟨"notification", "22/2021-Union Territory Tax (Rate)", ""⟩, ⟨"cgst", "16", "(1)"⟩, "sub-section (1) of section 16"⟩,
+  ⟨⟨"notification", "22/2021-Union Territory Tax (Rate)", ""⟩, ⟨"cgst", "16", "(1)"⟩, "sub-section (1) of section 16"⟩]
+
+theorem empOk13_exist : empOk13.all (Ref.resolves IndiaLaw.Gst.Refs.ix) = true := by decide +kernel
+
+def empOk14 : List Ref := [
   ⟨⟨"notification", "22/2021-Union Territory Tax (Rate)", ""⟩, ⟨"cgst", "148", ""⟩, "section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "1/2022-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(1)"⟩, "sub-section (1) of section 7 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
   ⟨⟨"notification", "2/2022-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "8", "(1)"⟩, "sub-section (1) of section 8"⟩,
@@ -3385,7 +3338,7 @@ def empOk14 : List Ref := [
   ⟨⟨"notification", "4/2022-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(3)"⟩, "sub-sections (3) and (4) of section 7"⟩,
   ⟨⟨"notification", "4/2022-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(4)"⟩, "sub-sections (3) and (4) of section 7"⟩,
   ⟨⟨"notification", "4/2022-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "8", "(1)"⟩, "sub-section (1) of section 8"⟩,
-  ⟨⟨"notification", "4/2022-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "21", "(xxvii)"⟩, "clause (xxvii) of section 21"⟩,
+  ⟨⟨"notification", "4/2022-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "21", "(xxvii)"⟩, "clause (xxvii) of section 21 of the Union territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
   ⟨⟨"notification", "4/2022-Union Territory Tax (Rate)", ""⟩, ⟨"cgst", "15", "(5)"⟩, "sub-section (5) of section 15"⟩,
   ⟨⟨"notification", "4/2022-Union Territory Tax (Rate)", ""⟩, ⟨"cgst", "148", ""⟩, "section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "5/2022-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(3)"⟩, "sub-section (3) of section 7 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
@@ -3406,13 +3359,13 @@ def empOk14 : List Ref := [
   ⟨⟨"notification", "15/2022-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(4)"⟩, "sub-sections (3) and (4) of section 7"⟩,
   ⟨⟨"notification", "15/2022-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "8", "(1)"⟩, "sub-section (1) and (3) of section 8"⟩,
   ⟨⟨"notification", "15/2022-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "8", "(3)"⟩, "sub-section (1) and (3) of section 8"⟩,
-  ⟨⟨"notification", "15/2022-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "21", "(xxvii)"⟩, "clause (xxvii) of section 21"⟩,
+  ⟨⟨"notification", "15/2022-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "21", "(xxvii)"⟩, "clause (xxvii) of section 21 of the Union territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
   ⟨⟨"notification", "15/2022-Union Territory Tax (Rate)", ""⟩, ⟨"cgst", "15", "(5)"⟩, "sub-section (5) of section 15"⟩,
   ⟨⟨"notification", "15/2022-Union Territory Tax (Rate)", ""⟩, ⟨"cgst", "148", ""⟩, "section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "1/2023-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(3)"⟩, "sub-sections (3) and (4) of section 7"⟩,
   ⟨⟨"notification", "1/2023-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(4)"⟩, "sub-sections (3) and (4) of section 7"⟩,
   ⟨⟨"notification", "1/2023-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "8", "(1)"⟩, "sub-section (1) of section 8"⟩,
-  ⟨⟨"notification", "1/2023-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "21", "(xxvii)"⟩, "clause (xxvii) of section 21"⟩,
+  ⟨⟨"notification", "1/2023-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "21", "(xxvii)"⟩, "clause (xxvii) of section 21 of the Union territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
   ⟨⟨"notification", "1/2023-Union Territory Tax (Rate)", ""⟩, ⟨"cgst", "15", "(5)"⟩, "sub-section (5) of section 15"⟩,
   ⟨⟨"notification", "1/2023-Union Territory Tax (Rate)", ""⟩, ⟨"cgst", "148", ""⟩, "section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "2/2023-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(3)"⟩, "sub-section (3) of section 7 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
@@ -3437,7 +3390,7 @@ def empOk14 : List Ref := [
   ⟨⟨"notification", "7/2023-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(3)"⟩, "sub-sections (3) and (4) of section 7"⟩,
   ⟨⟨"notification", "7/2023-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(4)"⟩, "sub-sections (3) and (4) of section 7"⟩,
   ⟨⟨"notification", "7/2023-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "8", "(1)"⟩, "sub-section (1) of section 8"⟩,
-  ⟨⟨"notification", "7/2023-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "21", "(xxvii)"⟩, "clause (xxvii) of section 21"⟩,
+  ⟨⟨"notification", "7/2023-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "21", "(xxvii)"⟩, "clause (xxvii) of section 21 of the Union territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
   ⟨⟨"notification", "7/2023-Union Territory Tax (Rate)", ""⟩, ⟨"cgst", "15", "(5)"⟩, "sub-section (5) of section 15"⟩,
   ⟨⟨"notification", "7/2023-Union Territory Tax (Rate)", ""⟩, ⟨"cgst", "148", ""⟩, "section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "8/2023-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(3)"⟩, "sub-section (3) of section 7 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
@@ -3455,7 +3408,7 @@ def empOk14 : List Ref := [
   ⟨⟨"notification", "13/2023-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(3)"⟩, "sub-sections (3) and (4) of section 7"⟩,
   ⟨⟨"notification", "13/2023-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(4)"⟩, "sub-sections (3) and (4) of section 7"⟩,
   ⟨⟨"notification", "13/2023-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "8", "(1)"⟩, "sub-section (1) of section 8"⟩,
-  ⟨⟨"notification", "13/2023-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "21", "(xxvii)"⟩, "clause (xxvii) of section 21"⟩,
+  ⟨⟨"notification", "13/2023-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "21", "(xxvii)"⟩, "clause (xxvii) of section 21 of the Union territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
   ⟨⟨"notification", "13/2023-Union Territory Tax (Rate)", ""⟩, ⟨"cgst", "15", "(5)"⟩, "sub-section (5) of section 15"⟩,
   ⟨⟨"notification", "13/2023-Union Territory Tax (Rate)", ""⟩, ⟨"cgst", "148", ""⟩, "section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "14/2023-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(3)"⟩, "sub-section (3) of section 7 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
@@ -3466,16 +3419,12 @@ def empOk14 : List Ref := [
   ⟨⟨"notification", "18/2023-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "8", "(1)"⟩, "sub-section (1) of section 8 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
   ⟨⟨"notification", "20/2023-Union Territory Tax (Rate)", ""⟩, ⟨"cgst", "54", "(3)/proviso"⟩, "sub-section (3) of section 54 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "20/2023-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "21", ""⟩, "section 21 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
-  ⟨⟨"notification", "1/2024-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(1)"⟩, "sub-section (1) of section 7"⟩,
+  ⟨⟨"notification", "1/2024-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(1)"⟩, "sub-section (1) of section 7 of the Union territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
   ⟨⟨"notification", "2/2024-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(1)"⟩, "sub-section (1) of section 7 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
   ⟨⟨"notification", "3/2024-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "8", "(1)"⟩, "sub-section (1) of section 8 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
   ⟨⟨"notification", "5/2024-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(1)"⟩, "sub-section (1) of section 7 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
   ⟨⟨"notification", "6/2024-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(3)"⟩, "sub-section (3) of section 7 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
-  ⟨⟨"notification", "7/2024-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(1)"⟩, "sub-sections (1), (3) and (4) of section 7"⟩]
-
-theorem empOk14_exist : empOk14.all (Ref.resolves IndiaLaw.Gst.Refs.ix) = true := by decide +kernel
-
-def empOk15 : List Ref := [
+  ⟨⟨"notification", "7/2024-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(1)"⟩, "sub-sections (1), (3) and (4) of section 7"⟩,
   ⟨⟨"notification", "7/2024-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(3)"⟩, "sub-sections (1), (3) and (4) of section 7"⟩,
   ⟨⟨"notification", "7/2024-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(4)"⟩, "sub-sections (1), (3) and (4) of section 7"⟩,
   ⟨⟨"notification", "7/2024-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "8", "(1)"⟩, "sub-section (1) of section 8"⟩,
@@ -3486,7 +3435,7 @@ def empOk15 : List Ref := [
   ⟨⟨"notification", "8/2024-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(3)"⟩, "sub-sections (3) and (4) of section 7"⟩,
   ⟨⟨"notification", "8/2024-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(4)"⟩, "sub-sections (3) and (4) of section 7"⟩,
   ⟨⟨"notification", "8/2024-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "8", "(1)"⟩, "sub-section (1) of section 8"⟩,
-  ⟨⟨"notification", "8/2024-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "21", "(xxvii)"⟩, "clause (xxvii) of section 21"⟩,
+  ⟨⟨"notification", "8/2024-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "21", "(xxvii)"⟩, "clause (xxvii) of section 21 of the Union territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
   ⟨⟨"notification", "8/2024-Union Territory Tax (Rate)", ""⟩, ⟨"cgst", "15", "(5)"⟩, "sub-section (5) of section 15"⟩,
   ⟨⟨"notification", "8/2024-Union Territory Tax (Rate)", ""⟩, ⟨"cgst", "148", ""⟩, "section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "9/2024-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(3)"⟩, "sub-section (3) of section 7 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
@@ -3504,16 +3453,14 @@ def empOk15 : List Ref := [
   ⟨⟨"notification", "6/2025-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(3)"⟩, "sub-sections (3) and (4) of section 7"⟩,
   ⟨⟨"notification", "6/2025-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(4)"⟩, "sub-sections (3) and (4) of section 7"⟩,
   ⟨⟨"notification", "6/2025-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "8", "(1)"⟩, "sub-section (1) of section 8"⟩,
-  ⟨⟨"notification", "6/2025-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "21", "(xxvii)"⟩, "clause (xxvii) of section 21"⟩,
+  ⟨⟨"notification", "6/2025-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "21", "(xxvii)"⟩, "clause (xxvii) of section 21 of the Union territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
   ⟨⟨"notification", "6/2025-Union Territory Tax (Rate)", ""⟩, ⟨"cgst", "15", "(5)"⟩, "sub-section (5) of section 15"⟩,
   ⟨⟨"notification", "6/2025-Union Territory Tax (Rate)", ""⟩, ⟨"cgst", "148", ""⟩, "section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "7/2025-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(3)"⟩, "sub-section (3) of section 7 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
   ⟨⟨"notification", "8/2025-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(5)"⟩, "sub-section (5) of section 7 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
   ⟨⟨"notification", "9/2025-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(1)"⟩, "sub-section (1) of section 7 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
   ⟨⟨"notification", "9/2025-Union Territory Tax (Rate)", ""⟩, ⟨"cgst", "15", "(5)"⟩, "sub-section (5) of section 15 of the Central Goods and Services Tax Act, 2017(12 of 2017)"⟩,
-  ⟨⟨"notification", "9/2025-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"notification", "10/2025-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "8", "(1)"⟩, "sub-section (1) of section 8 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
-  ⟨⟨"notification", "10/2025-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "3", ""⟩, "Section 3"⟩,
   ⟨⟨"notification", "11/2025-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "8", "(1)"⟩, "sub-section (1) of section 8 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
   ⟨⟨"notification", "14/2025-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(1)"⟩, "sub-section (1) of section 7 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
   ⟨⟨"notification", "14/2025-Union Territory Tax (Rate)", ""⟩, ⟨"cgst", "15", "(5)"⟩, "sub-section (5) of section 15 of the Central Goods and Services Tax Act, 2017"⟩,
@@ -3524,7 +3471,11 @@ def empOk15 : List Ref := [
   ⟨⟨"notification", "15/2025-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "8", "(3)"⟩, "sub-section (1) and (3) of section 8"⟩,
   ⟨⟨"notification", "15/2025-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "21", ""⟩, "section 21 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
   ⟨⟨"notification", "15/2025-Union Territory Tax (Rate)", ""⟩, ⟨"cgst", "15", "(5)"⟩, "sub-section (5) of section 15"⟩,
-  ⟨⟨"notification", "15/2025-Union Territory Tax (Rate)", ""⟩, ⟨"cgst", "16", "(1)"⟩, "sub-section (1) of section 16"⟩,
+  ⟨⟨"notification", "15/2025-Union Territory Tax (Rate)", ""⟩, ⟨"cgst", "16", "(1)"⟩, "sub-section (1) of section 16"⟩]
+
+theorem empOk14_exist : empOk14.all (Ref.resolves IndiaLaw.Gst.Refs.ix) = true := by decide +kernel
+
+def empOk15 : List Ref := [
   ⟨⟨"notification", "15/2025-Union Territory Tax (Rate)", ""⟩, ⟨"cgst", "148", ""⟩, "section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "16/2025-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(3)"⟩, "sub-sections (3) and (4) of section 7"⟩,
   ⟨⟨"notification", "16/2025-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(4)"⟩, "sub-sections (3) and (4) of section 7"⟩,
@@ -3553,7 +3504,7 @@ def empOk15 : List Ref := [
   ⟨⟨"notification", "7/2026-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(3)"⟩, "sub-sections (3) and (4) of section 7"⟩,
   ⟨⟨"notification", "7/2026-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(4)"⟩, "sub-sections (3) and (4) of section 7"⟩,
   ⟨⟨"notification", "7/2026-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "8", "(1)"⟩, "sub-section (1) of section 8"⟩,
-  ⟨⟨"notification", "7/2026-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "21", "(xxvii)"⟩, "clause (xxvii) of section 21"⟩,
+  ⟨⟨"notification", "7/2026-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "21", "(xxvii)"⟩, "clause (xxvii) of section 21 of the Union territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,
   ⟨⟨"notification", "7/2026-Union Territory Tax (Rate)", ""⟩, ⟨"cgst", "15", "(5)"⟩, "sub-section (5) of section 15"⟩,
   ⟨⟨"notification", "7/2026-Union Territory Tax (Rate)", ""⟩, ⟨"cgst", "148", ""⟩, "section 148 of the Central Goods and Services Tax Act, 2017 (12 of 2017)"⟩,
   ⟨⟨"notification", "8/2026-Union Territory Tax (Rate)", ""⟩, ⟨"utgst", "7", "(3)"⟩, "sub-section (3) of section 7 of the Union Territory Goods and Services Tax Act, 2017 (14 of 2017)"⟩,

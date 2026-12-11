@@ -350,7 +350,7 @@ async function chainOfAuthority(env: Env, args: any) {
   }
   const consti: any[] = [];
   if ([...acts].some((a) => /central-goods|union-territory-goods|cgst-rules/.test(a))) consti.push({ ...art("246A"), why: "power of Parliament to make laws on goods and services tax" });
-  if ([...acts].some((a) => /integrated-goods|igst-rules/.test(a))) consti.push(art("246A"), { ...art("269A"), why: "GST on supplies in inter-State trade, levied by the Government of India" });
+  if ([...acts].some((a) => /integrated-goods|igst-rules/.test(a))) { if (!consti.some((x) => x.article === "246A")) consti.push({ ...art("246A"), why: "power of Parliament to make laws on goods and services tax" }); consti.push({ ...art("269A"), why: "GST on supplies in inter-State trade, levied by the Government of India" }); }
   if ([...acts].some((a) => /compensation/.test(a))) consti.push({ instrument: "Constitution (One Hundred and First Amendment) Act, 2016, section 18", why: "law to compensate States for loss of revenue" });
   if (/recommendations?\s+of\s+the\s+(GST\s+)?Council/i.test((n.powers_clause || "") + " " + (n.text || "").slice(0, 3000))) consti.push({ ...art("279A"), why: "the notification is issued on the recommendations of the GST Council" });
   return { notification: n.id, date: n.date, subject: n.subject, chain: [{ level: "notification", id: n.id, date: n.date }, ...steps,
