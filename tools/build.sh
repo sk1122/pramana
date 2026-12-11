@@ -112,6 +112,8 @@ python3 tools/gen_seats_lean.py data/seats/rp-act-1950-schedules.tsv IndiaLaw/Ca
 [ -f build/Replay1950.json ] && python3 tools/gen_limits_lean.py build/constitution1949-merged.json build/Replay1950.json \
   build/history-back.json IndiaLaw/Cases/Limits1949.lean build/limits1949.json
 python3 tools/gen_lean.py
+python3 tools/parse_bnss_schedule.py >/dev/null && python3 tools/gen_bnss_schedule_lean.py   # after gen_lean, which clears IndiaLaw/Bnss
+grep -q '^import IndiaLaw.Bnss.Schedule1' IndiaLaw/Bnss.lean || { echo 'import IndiaLaw.Bnss.Schedule1'; cat IndiaLaw/Bnss.lean; } > IndiaLaw/Bnss.lean.tmp && mv IndiaLaw/Bnss.lean.tmp IndiaLaw/Bnss.lean
 python3 tools/gen_stale_lean.py
 python3 tools/gen_nosucc_lean.py   # after gen_stale_lean, which clears IndiaLaw/Stale
 python3 tools/gen_corpus_lean.py build/corpus-official:build/acts build/corpus-refs.json

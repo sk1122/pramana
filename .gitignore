@@ -11,3 +11,4 @@
 /docs/vs-leanvidhan.md
 __pycache__/
 *.pyc
+.wrangler/

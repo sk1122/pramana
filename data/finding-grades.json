@@ -1,0 +1,4256 @@
+{
+ "about": "Grades of the findings the site reports, by tools/grade_findings.py. Evidence names a theorem (file:name), read as text from the .lean files, or the script that found the row. Flags are kept apart: the site calls them not yet findings.",
+ "grades": {
+  "proved": "a Lean theorem states the fault itself, about the words of the law as held",
+  "proved of a model": "a theorem proves it of a hand-written model of a rule, not of the words",
+  "checked by program": "a Python check over the official text found it, with no theorem stating it",
+  "read": "found by reading, with no mechanical check"
+ },
+ "counts": {
+  "proved": 124,
+  "proved of a model": 26,
+  "checked by program": 49,
+  "read": 0
+ },
+ "flag_counts": {
+  "wrong level word: proved": 1,
+  "wrong level word: checked by program": 252,
+  "cites something that does not exist: checked by program": 3969,
+  "skipped or repeated designation: checked by program": 2758,
+  "names a repealed Act: checked by program": 1313,
+  "repeated word: checked by program": 215,
+  "missing space: checked by program": 25
+ },
+ "findings": {
+  "cess": {
+   "grade": "proved of a model",
+   "g": "m",
+   "claim": "Income-tax Act 2025: every income from ₹12,00,125 to ₹12,73,929 keeps less after tax and cess than ₹12 lakh",
+   "evidence": "IndiaLaw/Cases/Cess.lean:rounded_poorer, of the hand-written arithmetic `slab`, `afterRebate`, `payable`, `payR` (ss. 202(1), 156(2), 516; Finance Act 2026 s. 3(15)); the words are quoted but the rule is a model",
+   "where": "index.html, bills.html#bills"
+  },
+  "a334-extended": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Article 334's ten-year limit was extended seven times, now to 2030",
+   "evidence": "IndiaLaw/Constitution/Sunsets.lean:a334_1_linked (each Act replaces exactly the words the one before put there) and a334_1_today (the last words stand in today's print)",
+   "where": "index.html, constitution.html#limits"
+  },
+  "a334-lapse-1980": {
+   "grade": "proved of a model",
+   "g": "m",
+   "claim": "Reserved seats lapsed from 25 January to 14 April 1980",
+   "evidence": "IndiaLaw/Constitution/Sunsets.lean:a334_1_45_revived, over the hand-written `ends` (N years end on 25 January of 1950 + N) and `revivedAfterLapse`, with assent and commencement dates read from the Acts",
+   "where": "index.html, constitution.html#limits"
+  },
+  "bill-132": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "The 132nd Amendment Bill, applied to today's text, ends rules the Constitution states today",
+   "evidence": "IndiaLaw/Constitution/Bills.lean:b132_breaks_* (each test's words occur nowhere in the amended text)",
+   "where": "index.html, bills.html#bills",
+   "summary": true
+  },
+  "fine-2": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Delhi Primary Education Act 1960 s. 18: a fine of at most ₹2",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine0_stands, fine0_is_max",
+   "where": "index.html, laws.html#fines",
+   "summary": true
+  },
+  "bill-130-custody": {
+   "grade": "proved of a model",
+   "g": "m",
+   "claim": "130th Bill: custody on 29 days in every 30 never removes a Minister",
+   "evidence": "IndiaLaw/Cases/Custody.lean:never_removed, most_in_a_term, of a hand-written model of custody days; the Bill's words are proved in words_75, words_164, words_239AA",
+   "where": "bills.html#bills"
+  },
+  "bill-129-term": {
+   "grade": "proved of a model",
+   "g": "m",
+   "claim": "129th Bill: no House after an early dissolution lives five years",
+   "evidence": "IndiaLaw/Cases/UnexpiredTerm.lean:never_full, pairs, of a hand-written model of the term (the reading of the words is not settled by the proof)",
+   "where": "bills.html#bills"
+  },
+  "bill-132-half-seats": {
+   "grade": "proved of a model",
+   "g": "m",
+   "claim": "132nd Bill: fifty per cent more seats is not a whole number for odd counts",
+   "evidence": "IndiaLaw/Cases/HalfSeats.lean:no_exact_increase, lok_odd, assembly_odd, over seat counts entered from the Representation of the People Act, 1950 (data/seats/rp-act-1950-schedules.tsv); the Bill's words are not quoted in the module",
+   "where": "bills.html#bills"
+  },
+  "company-secretaries-20a-20b": {
+   "grade": "proved of a model",
+   "g": "m",
+   "claim": "Company Secretaries Act ss. 2(1)(j), 39(2)(p), (pa) cite ss. 20A, 20B, not in force",
+   "evidence": "IndiaLaw/Findings/CompanySecretaries.lean:cited_sections_not_in_force, citing_words_in_force, cited_sections_absent, over a hand-written schedule of S.O. 2184(E) and hand-written citations; not proved: that no later notification exists",
+   "where": "laws.html#checked"
+  },
+  "sixth-schedule-20ba": {
+   "grade": "proved of a model",
+   "g": "m",
+   "claim": "Sixth Schedule para. 20BA (Assam) cites para. 9(3), which exists only in Tripura and Mizoram",
+   "evidence": "IndiaLaw/Constitution/SixthScheduleStates.lean:dangling_resolve_nowhere, over the hand-entered table of which State each paragraph applies in (data/constitution/sixth-schedule-applications.tsv)",
+   "where": "laws.html#checked"
+  },
+  "omitted-articles-cited": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "The Constitution still cites articles printed as omitted",
+   "evidence": "IndiaLaw/Constitution/Omitted.lean:cite_omitted_articles (the citing article is in force, the cited one omitted, the reference does not resolve)",
+   "where": "constitution.html#refs",
+   "summary": true
+  },
+  "limits-1950-still-printed": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Time limits of 1950 that ran out are still printed",
+   "evidence": "IndiaLaw/Cases/Limits1949.lean:l*_today for each limit marked 'stands' (its words stand in today's text)",
+   "where": "constitution.html#limits",
+   "summary": true
+  },
+  "pending-never-in-force": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "Amendments recorded as made but never brought into force",
+   "evidence": "tools/load_constitution.py keeps the official print's footnotes; tools/gen_site.py selects those saying 'date (yet) to be notified'. IndiaLaw/Constitution/Pending.lean holds the notes as data, with no theorem",
+   "where": "constitution.html#pending",
+   "summary": true
+  },
+  "constitution-changes-replayed": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Every change to the replayed provisions since 1950, dated",
+   "evidence": "IndiaLaw/Replay1950.lean: each history replayed step by step ends in today's official text",
+   "where": "constitution.html#amend"
+  },
+  "president-powers-grew": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "The President's powers (\"the President may\") grew since 1950",
+   "evidence": "tools/powers.py counts holders before \"may\" on every day; today's counts are proved in IndiaLaw/Cases/Powers.lean, the growth from 1950 is not",
+   "where": "constitution.html#powers"
+  },
+  "pmb-none-passed": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "No Private Member's Bill to amend the Constitution became law",
+   "evidence": "tools/pmb_summary.py over sansad.in's records (thin before 1990)",
+   "where": "bills.html#pmb"
+  },
+  "pmb-break-rules": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Members' Bills that would end a rule the Constitution has today",
+   "evidence": "IndiaLaw/Bills/Members.lean:bm*_breaks_* (each rule's words occur nowhere in the amended text)",
+   "where": "bills.html#pmb",
+   "summary": true
+  },
+  "bills-new-words-missing": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "Enacted amendments whose new words are not in today's India Code text",
+   "evidence": "tools/bill_check.py; not each is proved in IndiaLaw/Bills/Checks.lean, and many are later amendments, not faults",
+   "where": "bills.html#allbills"
+  },
+  "old-codes-dead-citations": {
+   "grade": "proved of a model",
+   "g": "m",
+   "claim": "Citations of the repealed criminal codes; some point at provisions the new codes do not have",
+   "evidence": "IndiaLaw/Stale/Cites*.lean:dead and IndiaLaw/Stale.lean, given the hand-read concordance (data/concordance/checked.tsv); the citations are found by tools/stale_refs.py",
+   "where": "laws.html#codes",
+   "summary": true
+  },
+  "central-government-powers": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "The Central Government holds the most powers in central law",
+   "evidence": "tools/act_rules_all.py reads who acts; each rule's quote is proved to stand, but its holder is a reading by the script",
+   "where": "laws.html#power"
+  },
+  "old-names-central": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "Central Acts still use names of States and offices that are gone",
+   "evidence": "tools/act_checks.py over the official India Code text (old_names)",
+   "where": "laws.html#names",
+   "summary": true
+  },
+  "fines-never-raised": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "Fines set decades ago were mostly never raised",
+   "evidence": "tools/act_checks.py reads every fine; those of ₹100 or less are proved one by one in IndiaLaw/Acts/Fines.lean (below)",
+   "where": "laws.html#fines",
+   "summary": true
+  },
+  "states-old-codes": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "State Acts still name the replaced criminal codes",
+   "evidence": "tools/states_summary.py",
+   "where": "states.html#st-codes"
+  },
+  "states-old-names": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "State Acts use names that are gone",
+   "evidence": "tools/states_summary.py",
+   "where": "states.html#st-names"
+  },
+  "states-small-fines": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "State offences with a fine of ₹100 or less",
+   "evidence": "tools/states_summary.py",
+   "where": "states.html#st-names"
+  },
+  "script-flags": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "What the fixed checks flag, before anyone has checked",
+   "evidence": "tools/check.py, tools/refs.py",
+   "where": "laws.html#flags",
+   "summary": true
+  },
+  "two-provisions-point-at-nothing": {
+   "grade": "proved of a model",
+   "g": "m",
+   "claim": "Two provisions in force point at law that does not exist",
+   "evidence": "the lower of the two findings it counts: company-secretaries-20a-20b and sixth-schedule-20ba",
+   "where": "laws.html#checked",
+   "summary": true
+  },
+  "dead-0": {
+   "grade": "proved of a model",
+   "g": "m",
+   "claim": "Central Provinces Court of Wards Act, 1899 s.19 cites sections 161, 162, 163, 164 and 165 of the Indian Penal Code (XLV of 1860): no successor",
+   "evidence": "IndiaLaw/Stale/Cites2.lean:dead, given data/concordance/checked.tsv",
+   "where": "laws.html#codes"
+  },
+  "dead-1": {
+   "grade": "proved of a model",
+   "g": "m",
+   "claim": "Central Provinces Court of Wards Act, 1899 s.19 cites sections 161, 162, 163, 164 and 165 of the Indian Penal Code (XLV of 1860): no successor",
+   "evidence": "IndiaLaw/Stale/Cites2.lean:dead, given data/concordance/checked.tsv",
+   "where": "laws.html#codes"
+  },
+  "dead-2": {
+   "grade": "proved of a model",
+   "g": "m",
+   "claim": "Central Provinces Court of Wards Act, 1899 s.19 cites sections 161, 162, 163, 164 and 165 of the Indian Penal Code (XLV of 1860): no successor",
+   "evidence": "IndiaLaw/Stale/Cites2.lean:dead, given data/concordance/checked.tsv",
+   "where": "laws.html#codes"
+  },
+  "dead-3": {
+   "grade": "proved of a model",
+   "g": "m",
+   "claim": "Central Provinces Court of Wards Act, 1899 s.19 cites sections 161, 162, 163, 164 and 165 of the Indian Penal Code (XLV of 1860): no successor",
+   "evidence": "IndiaLaw/Stale/Cites2.lean:dead, given data/concordance/checked.tsv",
+   "where": "laws.html#codes"
+  },
+  "dead-4": {
+   "grade": "proved of a model",
+   "g": "m",
+   "claim": "Central Provinces Court of Wards Act, 1899 s.19 cites sections 161, 162, 163, 164 and 165 of the Indian Penal Code (XLV of 1860): no successor",
+   "evidence": "IndiaLaw/Stale/Cites2.lean:dead, given data/concordance/checked.tsv",
+   "where": "laws.html#codes"
+  },
+  "dead-5": {
+   "grade": "proved of a model",
+   "g": "m",
+   "claim": "Commission of Sati Prevention Act, 1987 s.22 cites section 309 of the Indian Penal Code: no successor",
+   "evidence": "IndiaLaw/Stale/Cites2.lean:dead, given data/concordance/checked.tsv",
+   "where": "laws.html#codes"
+  },
+  "dead-6": {
+   "grade": "proved of a model",
+   "g": "m",
+   "claim": "Immoral Traffic Prevention Act, 1956 s.22 cites sub-section (1) of section 16, of the Code of Criminal Procedure, 1973 (2 of 197: no successor",
+   "evidence": "IndiaLaw/Stale/Cites5.lean:dead, given data/concordance/checked.tsv",
+   "where": "laws.html#codes"
+  },
+  "dead-7": {
+   "grade": "proved of a model",
+   "g": "m",
+   "claim": "Indian Telegraph Act, 1885 s.31 cites sections 161, 162, 163, 164 and 165 of the Indian Penal Code (45 of 1860): no successor",
+   "evidence": "IndiaLaw/Stale/Cites5.lean:dead, given data/concordance/checked.tsv",
+   "where": "laws.html#codes"
+  },
+  "dead-8": {
+   "grade": "proved of a model",
+   "g": "m",
+   "claim": "Indian Telegraph Act, 1885 s.31 cites sections 161, 162, 163, 164 and 165 of the Indian Penal Code (45 of 1860): no successor",
+   "evidence": "IndiaLaw/Stale/Cites5.lean:dead, given data/concordance/checked.tsv",
+   "where": "laws.html#codes"
+  },
+  "dead-9": {
+   "grade": "proved of a model",
+   "g": "m",
+   "claim": "Indian Telegraph Act, 1885 s.31 cites sections 161, 162, 163, 164 and 165 of the Indian Penal Code (45 of 1860): no successor",
+   "evidence": "IndiaLaw/Stale/Cites5.lean:dead, given data/concordance/checked.tsv",
+   "where": "laws.html#codes"
+  },
+  "dead-10": {
+   "grade": "proved of a model",
+   "g": "m",
+   "claim": "Indian Telegraph Act, 1885 s.31 cites sections 161, 162, 163, 164 and 165 of the Indian Penal Code (45 of 1860): no successor",
+   "evidence": "IndiaLaw/Stale/Cites5.lean:dead, given data/concordance/checked.tsv",
+   "where": "laws.html#codes"
+  },
+  "dead-11": {
+   "grade": "proved of a model",
+   "g": "m",
+   "claim": "Indian Telegraph Act, 1885 s.31 cites sections 161, 162, 163, 164 and 165 of the Indian Penal Code (45 of 1860): no successor",
+   "evidence": "IndiaLaw/Stale/Cites5.lean:dead, given data/concordance/checked.tsv",
+   "where": "laws.html#codes"
+  },
+  "dead-12": {
+   "grade": "proved of a model",
+   "g": "m",
+   "claim": "Insecticides Act, 1968 s.31 cites sub-section (1) of section 16 of the Code of Criminal Procedure, 1973 (2 of 1974: no successor",
+   "evidence": "IndiaLaw/Stale/Cites6.lean:dead, given data/concordance/checked.tsv",
+   "where": "laws.html#codes"
+  },
+  "dead-13": {
+   "grade": "proved of a model",
+   "g": "m",
+   "claim": "Legal Metrology Act, 2009 s.51 cites section 153 of the Code of Criminal Procedure, 1973 (2 of 1974): no successor",
+   "evidence": "IndiaLaw/Stale/Cites6.lean:dead, given data/concordance/checked.tsv",
+   "where": "laws.html#codes"
+  },
+  "dead-14": {
+   "grade": "proved of a model",
+   "g": "m",
+   "claim": "Mental Healthcare Act, 2017 s.2 cites clause (k) of section 2 of the Code of Criminal Procedure, 1973 (2 of 1974): no successor",
+   "evidence": "IndiaLaw/Stale/Cites6.lean:dead, given data/concordance/checked.tsv",
+   "where": "laws.html#codes"
+  },
+  "dead-15": {
+   "grade": "proved of a model",
+   "g": "m",
+   "claim": "Mental Healthcare Act, 2017 s.115 cites section 309 of the Indian Penal Code (45 of 1860): no successor",
+   "evidence": "IndiaLaw/Stale/Cites6.lean:dead, given data/concordance/checked.tsv",
+   "where": "laws.html#codes"
+  },
+  "dead-16": {
+   "grade": "proved of a model",
+   "g": "m",
+   "claim": "National Investigation Agency Act, 2008 s.26 cites sections 121 to 130 (both inclusive); Sections 370 and 370A of Chapter XVI of th: no successor",
+   "evidence": "IndiaLaw/Stale/Cites7.lean:dead, given data/concordance/checked.tsv",
+   "where": "laws.html#codes"
+  },
+  "dead-17": {
+   "grade": "proved of a model",
+   "g": "m",
+   "claim": "Railways Act, 1989 s.188 cites section 161 of the Indian Penal Code (45 of 1860): no successor",
+   "evidence": "IndiaLaw/Stale/Cites9.lean:dead, given data/concordance/checked.tsv",
+   "where": "laws.html#codes"
+  },
+  "dead-18": {
+   "grade": "proved of a model",
+   "g": "m",
+   "claim": "Union Territories Separation of Judicial and Executive Functions Act, 1969 s.9 cites section 124A of the Indian Penal Code: no successor",
+   "evidence": "IndiaLaw/Stale/Cites10.lean:dead, given data/concordance/checked.tsv",
+   "where": "laws.html#codes"
+  },
+  "omitted-0": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "art. 312A(3)(b) cites art. 314, omitted",
+   "evidence": "IndiaLaw/Constitution/Omitted.lean:cite_omitted_articles",
+   "where": "constitution.html#refs"
+  },
+  "omitted-1": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "art. 312A(4) cites art. 314, omitted",
+   "evidence": "IndiaLaw/Constitution/Omitted.lean:cite_omitted_articles",
+   "where": "constitution.html#refs"
+  },
+  "omitted-2": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "art. 323B(2)(f) cites art. 329A, omitted",
+   "evidence": "IndiaLaw/Constitution/Omitted.lean:cite_omitted_articles",
+   "where": "constitution.html#refs"
+  },
+  "omitted-3": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "art. 370(1)(a) cites art. 238, omitted",
+   "evidence": "IndiaLaw/Constitution/Omitted.lean:cite_omitted_articles",
+   "where": "constitution.html#refs"
+  },
+  "omitted-4": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "art. 372(3)/expl4 cites art. 382, omitted",
+   "evidence": "IndiaLaw/Constitution/Omitted.lean:cite_omitted_articles",
+   "where": "constitution.html#refs"
+  },
+  "omitted-5": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "art. 392(3) cites art. 391, omitted",
+   "evidence": "IndiaLaw/Constitution/Omitted.lean:cite_omitted_articles",
+   "where": "constitution.html#refs"
+  },
+  "omitted-6": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "art. 394 cites art. 379, omitted",
+   "evidence": "IndiaLaw/Constitution/Omitted.lean:cite_omitted_articles",
+   "where": "constitution.html#refs"
+  },
+  "omitted-7": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "art. 394 cites art. 380, omitted",
+   "evidence": "IndiaLaw/Constitution/Omitted.lean:cite_omitted_articles",
+   "where": "constitution.html#refs"
+  },
+  "omitted-8": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "art. 394 cites art. 388, omitted",
+   "evidence": "IndiaLaw/Constitution/Omitted.lean:cite_omitted_articles",
+   "where": "constitution.html#refs"
+  },
+  "omitted-9": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "art. 394 cites art. 391, omitted",
+   "evidence": "IndiaLaw/Constitution/Omitted.lean:cite_omitted_articles",
+   "where": "constitution.html#refs"
+  },
+  "pending-0": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "art. 22: Forty-fourth Amendment 1978, never in force",
+   "evidence": "tools/load_constitution.py footnotes; no theorem",
+   "where": "constitution.html#pending"
+  },
+  "pending-1": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "art. 22: Forty-fourth Amendment 1978, never in force",
+   "evidence": "tools/load_constitution.py footnotes; no theorem",
+   "where": "constitution.html#pending"
+  },
+  "pending-2": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "art. 100: Forty-second Amendment 1976, never in force",
+   "evidence": "tools/load_constitution.py footnotes; no theorem",
+   "where": "constitution.html#pending"
+  },
+  "pending-3": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "art. 102: Forty-second Amendment 1976, never in force",
+   "evidence": "tools/load_constitution.py footnotes; no theorem",
+   "where": "constitution.html#pending"
+  },
+  "pending-4": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "art. 105: Forty-second Amendment 1976, never in force",
+   "evidence": "tools/load_constitution.py footnotes; no theorem",
+   "where": "constitution.html#pending"
+  },
+  "pending-5": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "art. 118: Forty-second Amendment 1976, never in force",
+   "evidence": "tools/load_constitution.py footnotes; no theorem",
+   "where": "constitution.html#pending"
+  },
+  "pending-6": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "art. 189: Forty-second Amendment 1976, never in force",
+   "evidence": "tools/load_constitution.py footnotes; no theorem",
+   "where": "constitution.html#pending"
+  },
+  "pending-7": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "art. 191: Forty-second Amendment 1976, never in force",
+   "evidence": "tools/load_constitution.py footnotes; no theorem",
+   "where": "constitution.html#pending"
+  },
+  "pending-8": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "art. 194: Forty-second Amendment 1976, never in force",
+   "evidence": "tools/load_constitution.py footnotes; no theorem",
+   "where": "constitution.html#pending"
+  },
+  "pending-9": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "art. 208: Forty-second Amendment 1976, never in force",
+   "evidence": "tools/load_constitution.py footnotes; no theorem",
+   "where": "constitution.html#pending"
+  },
+  "limit-2": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "art. 120: \"the expiration of a period of fifteen years from the commencement of this Constitution\" ran out 1965, still printed",
+   "evidence": "IndiaLaw/Cases/Limits1949.lean:l2_today",
+   "where": "constitution.html#limits"
+  },
+  "limit-3": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "art. 210: \"the expiration of a period of fifteen years from the commencement of this Constitution\" ran out 1965, still printed",
+   "evidence": "IndiaLaw/Cases/Limits1949.lean:l3_today",
+   "where": "constitution.html#limits"
+  },
+  "limit-4": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "art. 273: \"the expiration of ten years from the commencement of this Constitution\" ran out 1960, still printed",
+   "evidence": "IndiaLaw/Cases/Limits1949.lean:l4_today",
+   "where": "constitution.html#limits"
+  },
+  "limit-7": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "art. 280: \"two years from the commencement of this Constitution\" ran out 1952, still printed",
+   "evidence": "IndiaLaw/Cases/Limits1949.lean:l7_today",
+   "where": "constitution.html#limits"
+  },
+  "limit-11": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "art. 336: \"the first two years after the commencement of this Constitution\" ran out 1952, still printed",
+   "evidence": "IndiaLaw/Cases/Limits1949.lean:l11_today",
+   "where": "constitution.html#limits"
+  },
+  "limit-12": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "art. 336: \"the end of ten years from the commencement of this Constitution\" ran out 1960, still printed",
+   "evidence": "IndiaLaw/Cases/Limits1949.lean:l12_today",
+   "where": "constitution.html#limits"
+  },
+  "limit-13": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "art. 337: \"the end of ten years from the commencement of this Constitution\" ran out 1960, still printed",
+   "evidence": "IndiaLaw/Cases/Limits1949.lean:l13_today",
+   "where": "constitution.html#limits"
+  },
+  "limit-14": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "art. 339: \"the expiration of ten years from the commencement of this Constitution\" ran out 1960, still printed",
+   "evidence": "IndiaLaw/Cases/Limits1949.lean:l14_today",
+   "where": "constitution.html#limits"
+  },
+  "limit-15": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "art. 343: \"a period of fifteen years from the commencement of this Constitution\" ran out 1965, still printed",
+   "evidence": "IndiaLaw/Cases/Limits1949.lean:l15_today",
+   "where": "constitution.html#limits"
+  },
+  "limit-16": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "art. 344: \"the expiration of five years from the commencement of this Constitution\" ran out 1955, still printed",
+   "evidence": "IndiaLaw/Cases/Limits1949.lean:l16_today",
+   "where": "constitution.html#limits"
+  },
+  "limit-17": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "art. 344: \"the expiration of ten years from such commencement\" ran out 1960, still printed",
+   "evidence": "IndiaLaw/Cases/Limits1949.lean:l17_today",
+   "where": "constitution.html#limits"
+  },
+  "limit-18": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "art. 349: \"the period of fifteen years from the commencement of this Constitution\" ran out 1965, still printed",
+   "evidence": "IndiaLaw/Cases/Limits1949.lean:l18_today",
+   "where": "constitution.html#limits"
+  },
+  "limit-19": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "art. 369: \"a period of five years from the commencement of this Constitution\" ran out 1955, still printed",
+   "evidence": "IndiaLaw/Cases/Limits1949.lean:l19_today",
+   "where": "constitution.html#limits"
+  },
+  "limit-22": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "art. 373: \"the expiration of one year from the commencement of this Constitution\" ran out 1951, still printed",
+   "evidence": "IndiaLaw/Cases/Limits1949.lean:l22_today",
+   "where": "constitution.html#limits"
+  },
+  "bill-131-ls_states": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Bill 131: no longer true that At most 530 members of the Lok Sabha come from the States.",
+   "evidence": "IndiaLaw/Constitution/Bills.lean:b131_breaks_ls_states",
+   "where": "bills.html#bills"
+  },
+  "bill-131-ls_uts": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Bill 131: no longer true that At most 20 members of the Lok Sabha represent the Union territories.",
+   "evidence": "IndiaLaw/Constitution/Bills.lean:b131_breaks_ls_uts",
+   "where": "bills.html#bills"
+  },
+  "bill-131-ls_census_1971": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Bill 131: no longer true that Seats among States rest on the 1971 census.",
+   "evidence": "IndiaLaw/Constitution/Bills.lean:b131_breaks_ls_census_1971",
+   "where": "bills.html#bills"
+  },
+  "bill-131-ls_freeze_2026": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Bill 131: no longer true that The freeze on Lok Sabha seats ends with the first census after 2026.",
+   "evidence": "IndiaLaw/Constitution/Bills.lean:b131_breaks_ls_freeze_2026",
+   "where": "bills.html#bills"
+  },
+  "bill-131-ls_after_census": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Bill 131: no longer true that Seats are readjusted after each census.",
+   "evidence": "IndiaLaw/Constitution/Bills.lean:b131_breaks_ls_after_census",
+   "where": "bills.html#bills"
+  },
+  "bill-131-assembly_census_2001": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Bill 131: no longer true that Assembly constituencies rest on the 2001 census.",
+   "evidence": "IndiaLaw/Constitution/Bills.lean:b131_breaks_assembly_census_2001",
+   "where": "bills.html#bills"
+  },
+  "bill-131-assembly_freeze_2026": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Bill 131: no longer true that The freeze on Assembly seats ends with the first census after 2026.",
+   "evidence": "IndiaLaw/Constitution/Bills.lean:b131_breaks_assembly_freeze_2026",
+   "where": "bills.html#bills"
+  },
+  "bill-131-pres_value_1971": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Bill 131: no longer true that The value of a vote for President rests on the 1971 census.",
+   "evidence": "IndiaLaw/Constitution/Bills.lean:b131_breaks_pres_value_1971",
+   "where": "bills.html#bills"
+  },
+  "bill-131-pres_value_freeze": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Bill 131: no longer true that That rule lasts until the first census after 2026.",
+   "evidence": "IndiaLaw/Constitution/Bills.lean:b131_breaks_pres_value_freeze",
+   "where": "bills.html#bills"
+  },
+  "bill-131-women_wait_census": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Bill 131: no longer true that Seats for women start after a delimitation on the next census.",
+   "evidence": "IndiaLaw/Constitution/Bills.lean:b131_breaks_women_wait_census",
+   "where": "bills.html#bills"
+  },
+  "bill-132-ls_states": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Bill 132: no longer true that At most 530 members of the Lok Sabha come from the States.",
+   "evidence": "IndiaLaw/Constitution/Bills.lean:b132_breaks_ls_states",
+   "where": "bills.html#bills"
+  },
+  "bill-132-ls_uts": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Bill 132: no longer true that At most 20 members of the Lok Sabha represent the Union territories.",
+   "evidence": "IndiaLaw/Constitution/Bills.lean:b132_breaks_ls_uts",
+   "where": "bills.html#bills"
+  },
+  "bill-132-ls_freeze_2026": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Bill 132: no longer true that The freeze on Lok Sabha seats ends with the first census after 2026.",
+   "evidence": "IndiaLaw/Constitution/Bills.lean:b132_breaks_ls_freeze_2026",
+   "where": "bills.html#bills"
+  },
+  "bill-132-assembly_cap": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Bill 132: no longer true that An Assembly has between 60 and 500 members.",
+   "evidence": "IndiaLaw/Constitution/Bills.lean:b132_breaks_assembly_cap",
+   "where": "bills.html#bills"
+  },
+  "bill-132-assembly_census_2001": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Bill 132: no longer true that Assembly constituencies rest on the 2001 census.",
+   "evidence": "IndiaLaw/Constitution/Bills.lean:b132_breaks_assembly_census_2001",
+   "where": "bills.html#bills"
+  },
+  "bill-132-assembly_freeze_2026": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Bill 132: no longer true that The freeze on Assembly seats ends with the first census after 2026.",
+   "evidence": "IndiaLaw/Constitution/Bills.lean:b132_breaks_assembly_freeze_2026",
+   "where": "bills.html#bills"
+  },
+  "bill-132-pres_value_freeze": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Bill 132: no longer true that That rule lasts until the first census after 2026.",
+   "evidence": "IndiaLaw/Constitution/Bills.lean:b132_breaks_pres_value_freeze",
+   "where": "bills.html#bills"
+  },
+  "bill-132-women_wait_census": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Bill 132: no longer true that Seats for women start after a delimitation on the next census.",
+   "evidence": "IndiaLaw/Constitution/Bills.lean:b132_breaks_women_wait_census",
+   "where": "bills.html#bills"
+  },
+  "pmb-219": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "The Constitution (Amendment) Bill, 2015 (Amendment of article 124) would end sc_age",
+   "evidence": "IndiaLaw/Bills/Members.lean:bm296_breaks_sc_age",
+   "where": "bills.html#pmb"
+  },
+  "pmb-220": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "The Constitution (Amendment) Bill, 2015 (Amendment of articles 217 and 224) would end hc_age",
+   "evidence": "IndiaLaw/Bills/Members.lean:bm297_breaks_hc_age",
+   "where": "bills.html#pmb"
+  },
+  "pmb-14": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "The Constitution (Amendment) Bill, 2017(Amendment of articles 217 and 224) would end hc_age",
+   "evidence": "IndiaLaw/Bills/Members.lean:bm350_breaks_hc_age",
+   "where": "bills.html#pmb"
+  },
+  "pmb-257": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "The Constitution (Amendment) Bill, 2017 (Amendment of article 32, etc.) would end art32",
+   "evidence": "IndiaLaw/Bills/Members.lean:bm395_breaks_art32",
+   "where": "bills.html#pmb"
+  },
+  "pmb-209": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Constitution (Amendment) Bill, 2017 (Amendment of  article 124) would end sc_age",
+   "evidence": "IndiaLaw/Bills/Members.lean:bm405_breaks_sc_age",
+   "where": "bills.html#pmb"
+  },
+  "pmb-212": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Constitution (Amendment) Bill, 2017 (Amendment of  article 123, etc.) would end state_ordinance_six_weeks",
+   "evidence": "IndiaLaw/Bills/Members.lean:bm408_breaks_state_ordinance_six_weeks",
+   "where": "bills.html#pmb"
+  },
+  "pmb-120": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "The Constitution (Amendment) Bill, 2019 (Amendment of article 83, etc.) would end ls_term, assembly_term",
+   "evidence": "IndiaLaw/Bills/Members.lean:bm434_breaks_ls_term, bm434_breaks_assembly_term",
+   "where": "bills.html#pmb"
+  },
+  "pmb-77": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "The Constitution (Amendment) Bill, 2020 (Amendment of article 326) would end vote_at_eighteen",
+   "evidence": "IndiaLaw/Bills/Members.lean:bm481_breaks_vote_at_eighteen",
+   "where": "bills.html#pmb"
+  },
+  "pmb-89": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "The Constitution (Amendment) Bill, 2021 (Amendment of article 55, etc.) would end ls_states, ls_uts, ls_census_1971, ls_freeze_2026, rs_cap, rs_nominated, pres_value_1971, pres_value_freeze",
+   "evidence": "IndiaLaw/Bills/Members.lean:bm483_breaks_ls_states, bm483_breaks_ls_uts, bm483_breaks_ls_census_1971, bm483_breaks_ls_freeze_2026, bm483_breaks_rs_cap, bm483_breaks_rs_nominated, bm483_breaks_pres_value_1971, bm483_breaks_pres_value_freeze",
+   "where": "bills.html#pmb"
+  },
+  "pmb-20": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "The Constitution (Amendment) Bill, 2022  (Substitution of new article for article 85, etc.) ) would end sessions_six_months, state_sessions_six_months",
+   "evidence": "IndiaLaw/Bills/Members.lean:bm488_breaks_sessions_six_months, bm488_breaks_state_sessions_six_months",
+   "where": "bills.html#pmb"
+  },
+  "pmb-32": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "The Constitution (Amendment) Bill, 2021 (Amendment of article 124) would end sc_age",
+   "evidence": "IndiaLaw/Bills/Members.lean:bm491_breaks_sc_age",
+   "where": "bills.html#pmb"
+  },
+  "pmb-XXXVI": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "The Constitution (Amendment) Bill, 2010 (to amend articles 75, 80 and 164 etc.) would end minister_six_months, state_minister_six_months",
+   "evidence": "tools/pmb_const.py",
+   "where": "bills.html#pmb"
+  },
+  "pmb-XXVI": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "The Constitution (Amendment) Bill, 2022 (amendment of articles 4, 55, 81etc.). would end pres_value_freeze",
+   "evidence": "IndiaLaw/Bills/Members.lean:bm1065_breaks_pres_value_freeze",
+   "where": "bills.html#pmb"
+  },
+  "pmb-XV": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "The Constitution (Amendment) Bill, 2026 (amendment of articles 15, 16, 124, 217, 224 and Seventh Schedule and substitution of article 130) would end hc_age",
+   "evidence": "IndiaLaw/Bills/Members.lean:bm1122_breaks_hc_age",
+   "where": "bills.html#pmb"
+  },
+  "billrow-0": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "The Prevention of Money-Laundering (Amendment) Bill, 2009: \"ninety days\" not in Prevention of Money-laundering Act, 2002 s. 5",
+   "evidence": "tools/bill_check.py",
+   "where": "bills.html#allbills"
+  },
+  "billrow-1": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "The Prevention of Money-Laundering (Amendment) Bill, 2009: \"one or more Adjudicating Authorities\" not in Prevention of Money-laundering Act, 2002 s. 6",
+   "evidence": "tools/bill_check.py",
+   "where": "bills.html#allbills"
+  },
+  "billrow-2": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "The Prevention of Money-Laundering (Amendment) Bill, 2009: \"sixty-two\" not in Prevention of Money-laundering Act, 2002 s. 6",
+   "evidence": "tools/bill_check.py",
+   "where": "bills.html#allbills"
+  },
+  "billrow-3": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "The Prevention of Money-Laundering (Amendment) Bill, 2009: \"one or more of the other 38. Members\" not in Prevention of Money-laundering Act, 2002 s. 38",
+   "evidence": "tools/bill_check.py",
+   "where": "bills.html#allbills"
+  },
+  "fine-Ajmer Tenancy and Land Records Act, 1950|203|50": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Ajmer Tenancy and Land Records Act, 1950 s. 203: fine of at most ₹50",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine10_stands, fine10_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Ancient Monuments Preservation Act, 1904|15|20": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Ancient Monuments Preservation Act, 1904 s. 15: fine of at most ₹20",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine3_stands, fine3_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Architects Act, 1972|38|100": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Architects Act, 1972 s. 38: fine of at most ₹100",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine42_stands, fine42_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Bharatiya Nagarik Suraksha Sanhita, 2023|417|100": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Bharatiya Nagarik Suraksha Sanhita, 2023 s. 417: fine of at most ₹100",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine43_stands, fine43_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Calcutta Metro Railway Operation and Maintenance Temporary Provisions Act, 1985|12|50": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Calcutta Metro Railway Operation and Maintenance Temporary Provisions Act, 1985 s. 12: fine of at most ₹50",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine11_stands, fine11_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Co Operative Societies Act, 1912|47|50": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Co Operative Societies Act, 1912 s. 47: fine of at most ₹50",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine12_stands, fine12_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Companies Act, 2013|378ZS|100": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "Companies Act, 2013 s. 378ZS: fine of at most ₹100",
+   "evidence": "tools/act_checks.py",
+   "where": "laws.html#fines"
+  },
+  "fine-Delhi and Ajmer Merwara Land Development Act, 1948|9|50": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Delhi and Ajmer Merwara Land Development Act, 1948 s. 9: fine of at most ₹50",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine13_stands, fine13_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Delhi Motor Vehicles Taxation Act, 1962|19|100": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Delhi Motor Vehicles Taxation Act, 1962 s. 19: fine of at most ₹100",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine45_stands, fine45_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Delhi Municipal Corporation Act, 1957|31|100": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Delhi Municipal Corporation Act, 1957 s. 31: fine of at most ₹100",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine46_stands, fine46_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Delhi Municipal Corporation Act, 1957|479|100": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "Delhi Municipal Corporation Act, 1957 s. 479: fine of at most ₹100",
+   "evidence": "tools/act_checks.py",
+   "where": "laws.html#fines"
+  },
+  "fine-Delhi Police Act, 1978|97|100": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Delhi Police Act, 1978 s. 97: fine of at most ₹100",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine48_stands, fine48_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Delhi Police Act, 1978|100|100": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Delhi Police Act, 1978 s. 100: fine of at most ₹100",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine49_stands, fine49_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Delhi Police Act, 1978|104|50": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Delhi Police Act, 1978 s. 104: fine of at most ₹50",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine14_stands, fine14_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Delhi Police Act, 1978|107|100": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Delhi Police Act, 1978 s. 107: fine of at most ₹100",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine50_stands, fine50_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Delhi Police Act, 1978|110|50": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Delhi Police Act, 1978 s. 110: fine of at most ₹50",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine15_stands, fine15_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Delhi Police Act, 1978|113|100": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Delhi Police Act, 1978 s. 113: fine of at most ₹100",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine51_stands, fine51_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Delhi Police Act, 1978|119|50": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Delhi Police Act, 1978 s. 119: fine of at most ₹50",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine17_stands, fine17_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Delhi Police Act, 1978|121|50": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Delhi Police Act, 1978 s. 121: fine of at most ₹50",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine18_stands, fine18_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Delhi Primary Education Act, 1960|18|2": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Delhi Primary Education Act, 1960 s. 18: fine of at most ₹2",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine0_stands, fine0_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Delhi Primary Education Act, 1960|18|25": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Delhi Primary Education Act, 1960 s. 18: fine of at most ₹25",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine7_stands, fine7_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Delhi Primary Education Act, 1960|19|25": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Delhi Primary Education Act, 1960 s. 19: fine of at most ₹25",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine8_stands, fine8_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Delhi Rent Act, 1995|74|5": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "Delhi Rent Act, 1995 s. 74: fine of at most ₹5",
+   "evidence": "tools/act_checks.py",
+   "where": "laws.html#fines"
+  },
+  "fine-Delhi Rent Control Act, 1958|48|100": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Delhi Rent Control Act, 1958 s. 48: fine of at most ₹100",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine53_stands, fine53_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Guardians and Wards Act, 1890|45|100": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Guardians and Wards Act, 1890 s. 45: fine of at most ₹100",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine54_stands, fine54_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Hindu Marriage Act, 1955|8|25": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Hindu Marriage Act, 1955 s. 8: fine of at most ₹25",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine9_stands, fine9_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Indian Christian Marriage Act, 1872|74|100": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Indian Christian Marriage Act, 1872 s. 74: fine of at most ₹100",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine55_stands, fine55_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Indian Stamp Act, 1899|63|100": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Indian Stamp Act, 1899 s. 63: fine of at most ₹100",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine56_stands, fine56_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Indian Stamp Act, 1899|65|100": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Indian Stamp Act, 1899 s. 65: fine of at most ₹100",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine57_stands, fine57_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Indian Telegraph Act, 1885|21|50": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Indian Telegraph Act, 1885 s. 21: fine of at most ₹50",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine19_stands, fine19_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Indian Telegraph Act, 1885|28|100": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Indian Telegraph Act, 1885 s. 28: fine of at most ₹100",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine58_stands, fine58_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Indian Telegraph Act, 1885|29A|50": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Indian Telegraph Act, 1885 s. 29A: fine of at most ₹50",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine20_stands, fine20_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Indian Tolls Army and Air Force Act, 1901|5|50": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "Indian Tolls Army and Air Force Act, 1901 s. 5: fine of at most ₹50",
+   "evidence": "tools/act_checks.py",
+   "where": "laws.html#fines"
+  },
+  "fine-Indian Wireless Telegraphy Act, 1933|6|100": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "Indian Wireless Telegraphy Act, 1933 s. 6: fine of at most ₹100",
+   "evidence": "tools/act_checks.py",
+   "where": "laws.html#fines"
+  },
+  "fine-Indian Wireless Telegraphy Act, 1933|10|100": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Indian Wireless Telegraphy Act, 1933 s. 10: fine of at most ₹100",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine60_stands, fine60_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Jallianwala Bagh National Memorial Act, 1951|9|100": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Jallianwala Bagh National Memorial Act, 1951 s. 9: fine of at most ₹100",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine61_stands, fine61_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Lok Sahayak Sena Act, 1956|8|50": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Lok Sahayak Sena Act, 1956 s. 8: fine of at most ₹50",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine22_stands, fine22_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Madras District Police Act, 1859|8|50": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Madras District Police Act, 1859 s. 8: fine of at most ₹50",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine23_stands, fine23_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Madras District Police Act, 1859|8|100": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Madras District Police Act, 1859 s. 8: fine of at most ₹100",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine62_stands, fine62_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Manipur Hill Areas District Councils Act, 1971|49|50": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Manipur Hill Areas District Councils Act, 1971 s. 49: fine of at most ₹50",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine26_stands, fine26_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Manipur Hill Areas District Councils Act, 1971|53|100": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Manipur Hill Areas District Councils Act, 1971 s. 53: fine of at most ₹100",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine63_stands, fine63_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Manipur Land Revenue and Land Reforms Act, 1960|86|20": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Manipur Land Revenue and Land Reforms Act, 1960 s. 86: fine of at most ₹20",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine4_stands, fine4_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Manipur Municipalities Act, 1994|145|50": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Manipur Municipalities Act, 1994 s. 145: fine of at most ₹50",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine27_stands, fine27_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Manipur Sales of Motor Spirit and Lubricants Taxation Act, 1962|23|50": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Manipur Sales of Motor Spirit and Lubricants Taxation Act, 1962 s. 23: fine of at most ₹50",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine28_stands, fine28_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Manipur Village Authorities in Hill Areas Act, 1956|17|20": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "Manipur Village Authorities in Hill Areas Act, 1956 s. 17: fine of at most ₹20",
+   "evidence": "tools/act_checks.py",
+   "where": "laws.html#fines"
+  },
+  "fine-Manipur Village Authorities in Hill Areas Act, 1956|17|100": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "Manipur Village Authorities in Hill Areas Act, 1956 s. 17: fine of at most ₹100",
+   "evidence": "tools/act_checks.py",
+   "where": "laws.html#fines"
+  },
+  "fine-Manipur Village Authorities in Hill Areas Act, 1956|51|25": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "Manipur Village Authorities in Hill Areas Act, 1956 s. 51: fine of at most ₹25",
+   "evidence": "tools/act_checks.py",
+   "where": "laws.html#fines"
+  },
+  "fine-Manoeuvres Field Firing and Artillery Practice Act, 1938|7|10": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Manoeuvres Field Firing and Artillery Practice Act, 1938 s. 7: fine of at most ₹10",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine1_stands, fine1_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Manoeuvres Field Firing and Artillery Practice Act, 1938|12|10": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Manoeuvres Field Firing and Artillery Practice Act, 1938 s. 12: fine of at most ₹10",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine2_stands, fine2_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-National Cadet Corps Act, 1948|11|50": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "National Cadet Corps Act, 1948 s. 11: fine of at most ₹50",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine29_stands, fine29_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-New Delhi Municipal Council Act, 1994|386|100": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "New Delhi Municipal Council Act, 1994 s. 386: fine of at most ₹100",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine64_stands, fine64_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Northern India Canal and Drainage Act, 1873|70|50": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Northern India Canal and Drainage Act, 1873 s. 70: fine of at most ₹50",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine30_stands, fine30_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Northern Indian Ferries Act, 1878|21|50": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Northern Indian Ferries Act, 1878 s. 21: fine of at most ₹50",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine31_stands, fine31_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Northern Indian Ferries Act, 1878|22|100": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Northern Indian Ferries Act, 1878 s. 22: fine of at most ₹100",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine65_stands, fine65_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Northern Indian Ferries Act, 1878|25|50": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Northern Indian Ferries Act, 1878 s. 25: fine of at most ₹50",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine32_stands, fine32_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Oudh Laws Act, 1876|42|50": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Oudh Laws Act, 1876 s. 42: fine of at most ₹50",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine33_stands, fine33_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Panjab District Boards Act, 1883|57|50": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Panjab District Boards Act, 1883 s. 57: fine of at most ₹50",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine34_stands, fine34_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Parsi Marriage and Divorce Act, 1936|12|100": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Parsi Marriage and Divorce Act, 1936 s. 12: fine of at most ₹100",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine66_stands, fine66_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Parsi Marriage and Divorce Act, 1936|13|100": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Parsi Marriage and Divorce Act, 1936 s. 13: fine of at most ₹100",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine67_stands, fine67_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Parsi Marriage and Divorce Act, 1936|14|100": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Parsi Marriage and Divorce Act, 1936 s. 14: fine of at most ₹100",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine68_stands, fine68_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Police Act, 1861|19|50": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Police Act, 1861 s. 19: fine of at most ₹50",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine35_stands, fine35_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Police Act, 1861|34|50": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Police Act, 1861 s. 34: fine of at most ₹50",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine36_stands, fine36_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Prevention of Cruelty to Animals Act, 1960|29|100": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "Prevention of Cruelty to Animals Act, 1960 s. 29: fine of at most ₹100",
+   "evidence": "tools/act_checks.py",
+   "where": "laws.html#fines"
+  },
+  "fine-Prevention of Cruelty to Animals Act, 1960|38|100": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "Prevention of Cruelty to Animals Act, 1960 s. 38: fine of at most ₹100",
+   "evidence": "tools/act_checks.py",
+   "where": "laws.html#fines"
+  },
+  "fine-Public Gambling Act, 1867|7|100": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "Public Gambling Act, 1867 s. 7: fine of at most ₹100",
+   "evidence": "tools/act_checks.py",
+   "where": "laws.html#fines"
+  },
+  "fine-Public Gambling Act, 1867|13|50": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Public Gambling Act, 1867 s. 13: fine of at most ₹50",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine37_stands, fine37_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Punjab Land Revenue Act, 1887|108|50": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Punjab Land Revenue Act, 1887 s. 108: fine of at most ₹50",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine38_stands, fine38_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Punjab Land Revenue Act, 1887|149|50": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Punjab Land Revenue Act, 1887 s. 149: fine of at most ₹50",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine39_stands, fine39_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Railways Act, 1989|168|50": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Railways Act, 1989 s. 168: fine of at most ₹50",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine40_stands, fine40_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Registration of Births and Deaths Act, 1969|23|50": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Registration of Births and Deaths Act, 1969 s. 23: fine of at most ₹50",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine41_stands, fine41_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Seaward Artillery Practice Act, 1949|7|20": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Seaward Artillery Practice Act, 1949 s. 7: fine of at most ₹20",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine5_stands, fine5_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Societies Registration Act, 1860|4|100": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "Societies Registration Act, 1860 s. 4: fine of at most ₹100",
+   "evidence": "tools/act_checks.py",
+   "where": "laws.html#fines"
+  },
+  "fine-Stage Carriages Act, 1861|6|100": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "Stage Carriages Act, 1861 s. 6: fine of at most ₹100",
+   "evidence": "tools/act_checks.py",
+   "where": "laws.html#fines"
+  },
+  "fine-Stage Carriages Act, 1861|7|100": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Stage Carriages Act, 1861 s. 7: fine of at most ₹100",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine71_stands, fine71_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Stage Carriages Act, 1861|8|100": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Stage Carriages Act, 1861 s. 8: fine of at most ₹100",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine72_stands, fine72_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Stage Carriages Act, 1861|9|100": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Stage Carriages Act, 1861 s. 9: fine of at most ₹100",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine73_stands, fine73_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Stage Carriages Act, 1861|12|100": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Stage Carriages Act, 1861 s. 12: fine of at most ₹100",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine75_stands, fine75_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Stage Carriages Act, 1861|20A|100": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Stage Carriages Act, 1861 s. 20A: fine of at most ₹100",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine76_stands, fine76_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Territorial Army Act, 1948|10|100": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Territorial Army Act, 1948 s. 10: fine of at most ₹100",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine77_stands, fine77_is_max",
+   "where": "laws.html#fines"
+  },
+  "fine-Tripura Land Revenue and Land Reforms Act, 1960|86|20": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "Tripura Land Revenue and Land Reforms Act, 1960 s. 86: fine of at most ₹20",
+   "evidence": "tools/act_checks.py",
+   "where": "laws.html#fines"
+  },
+  "fine-Tripura Land Revenue and Land Reforms Act, 1960|183|100": {
+   "grade": "proved",
+   "g": "p",
+   "claim": "Tripura Land Revenue and Land Reforms Act, 1960 s. 183: fine of at most ₹100",
+   "evidence": "IndiaLaw/Acts/Fines.lean:fine78_stands, fine78_is_max",
+   "where": "laws.html#fines"
+  },
+  "oldname-0": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "\"State of Jammu and Kashmir\" still used 347 times in 119 Acts",
+   "evidence": "tools/act_checks.py (old_names)",
+   "where": "laws.html#names"
+  },
+  "oldname-1": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "\"Orissa\" still used 318 times in 59 Acts",
+   "evidence": "tools/act_checks.py (old_names)",
+   "where": "laws.html#names"
+  },
+  "oldname-2": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "\"Pondicherry\" still used 236 times in 84 Acts",
+   "evidence": "tools/act_checks.py (old_names)",
+   "where": "laws.html#names"
+  },
+  "oldname-3": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "\"Part A/B/C States\" still used 165 times in 68 Acts",
+   "evidence": "tools/act_checks.py (old_names)",
+   "where": "laws.html#names"
+  },
+  "oldname-4": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "\"State of Bombay\" still used 158 times in 9 Acts",
+   "evidence": "tools/act_checks.py (old_names)",
+   "where": "laws.html#names"
+  },
+  "oldname-5": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "\"Uttaranchal\" still used 132 times in 9 Acts",
+   "evidence": "tools/act_checks.py (old_names)",
+   "where": "laws.html#names"
+  },
+  "oldname-6": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "\"Governor-General\" still used 121 times in 28 Acts",
+   "evidence": "tools/act_checks.py (old_names)",
+   "where": "laws.html#names"
+  },
+  "oldname-7": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "\"State of Madras\" still used 119 times in 11 Acts",
+   "evidence": "tools/act_checks.py (old_names)",
+   "where": "laws.html#names"
+  },
+  "oldname-8": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "\"State of Mysore\" still used 47 times in 5 Acts",
+   "evidence": "tools/act_checks.py (old_names)",
+   "where": "laws.html#names"
+  },
+  "oldname-9": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "\"British India\" still used 37 times in 20 Acts",
+   "evidence": "tools/act_checks.py (old_names)",
+   "where": "laws.html#names"
+  },
+  "oldname-10": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "\"the Crown\" still used 31 times in 16 Acts",
+   "evidence": "tools/act_checks.py (old_names)",
+   "where": "laws.html#names"
+  },
+  "oldname-11": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "\"Laccadive, Minicoy and Amindivi Islands\" still used 18 times in 11 Acts",
+   "evidence": "tools/act_checks.py (old_names)",
+   "where": "laws.html#names"
+  },
+  "oldname-12": {
+   "grade": "checked by program",
+   "g": "c",
+   "claim": "\"Rajpramukh\" still used 6 times in 3 Acts",
+   "evidence": "tools/act_checks.py (old_names)",
+   "where": "laws.html#names"
+  }
+ },
+ "labels": {
+  "cess": "cess",
+  "sunsets": "a334-extended",
+  "lapse1980": "a334-lapse-1980",
+  "bill132": "bill-132",
+  "fine2": "fine-2",
+  "custody": "bill-130-custody",
+  "unexpired": "bill-129-term",
+  "halfseats": "bill-132-half-seats",
+  "compsec": "company-secretaries-20a-20b",
+  "sixth20ba": "sixth-schedule-20ba",
+  "omitted": "omitted-articles-cited",
+  "limits": "limits-1950-still-printed",
+  "pending": "pending-never-in-force",
+  "replayed": "constitution-changes-replayed",
+  "presidentpowers": "president-powers-grew",
+  "pmbnone": "pmb-none-passed",
+  "pmbbreaks": "pmb-break-rules",
+  "billnewwords": "bills-new-words-missing",
+  "codes": "old-codes-dead-citations",
+  "actpowers": "central-government-powers",
+  "oldnames": "old-names-central",
+  "finesmall": "fines-never-raised",
+  "states-codes": "states-old-codes",
+  "states-names": "states-old-names",
+  "states-fines": "states-small-fines",
+  "flags": "script-flags",
+  "checkedpair": "two-provisions-point-at-nothing"
+ },
+ "rows": {
+  "dead": [
+   [
+    "m",
+    "IndiaLaw/Stale/Cites2.lean:dead (given the concordance)"
+   ],
+   [
+    "m",
+    "IndiaLaw/Stale/Cites2.lean:dead (given the concordance)"
+   ],
+   [
+    "m",
+    "IndiaLaw/Stale/Cites2.lean:dead (given the concordance)"
+   ],
+   [
+    "m",
+    "IndiaLaw/Stale/Cites2.lean:dead (given the concordance)"
+   ],
+   [
+    "m",
+    "IndiaLaw/Stale/Cites2.lean:dead (given the concordance)"
+   ],
+   [
+    "m",
+    "IndiaLaw/Stale/Cites2.lean:dead (given the concordance)"
+   ],
+   [
+    "m",
+    "IndiaLaw/Stale/Cites5.lean:dead (given the concordance)"
+   ],
+   [
+    "m",
+    "IndiaLaw/Stale/Cites5.lean:dead (given the concordance)"
+   ],
+   [
+    "m",
+    "IndiaLaw/Stale/Cites5.lean:dead (given the concordance)"
+   ],
+   [
+    "m",
+    "IndiaLaw/Stale/Cites5.lean:dead (given the concordance)"
+   ],
+   [
+    "m",
+    "IndiaLaw/Stale/Cites5.lean:dead (given the concordance)"
+   ],
+   [
+    "m",
+    "IndiaLaw/Stale/Cites5.lean:dead (given the concordance)"
+   ],
+   [
+    "m",
+    "IndiaLaw/Stale/Cites6.lean:dead (given the concordance)"
+   ],
+   [
+    "m",
+    "IndiaLaw/Stale/Cites6.lean:dead (given the concordance)"
+   ],
+   [
+    "m",
+    "IndiaLaw/Stale/Cites6.lean:dead (given the concordance)"
+   ],
+   [
+    "m",
+    "IndiaLaw/Stale/Cites6.lean:dead (given the concordance)"
+   ],
+   [
+    "m",
+    "IndiaLaw/Stale/Cites7.lean:dead (given the concordance)"
+   ],
+   [
+    "m",
+    "IndiaLaw/Stale/Cites9.lean:dead (given the concordance)"
+   ],
+   [
+    "m",
+    "IndiaLaw/Stale/Cites10.lean:dead (given the concordance)"
+   ]
+  ],
+  "omitted": [
+   [
+    "p",
+    "IndiaLaw/Constitution/Omitted.lean:cite_omitted_articles"
+   ],
+   [
+    "p",
+    "IndiaLaw/Constitution/Omitted.lean:cite_omitted_articles"
+   ],
+   [
+    "p",
+    "IndiaLaw/Constitution/Omitted.lean:cite_omitted_articles"
+   ],
+   [
+    "p",
+    "IndiaLaw/Constitution/Omitted.lean:cite_omitted_articles"
+   ],
+   [
+    "p",
+    "IndiaLaw/Constitution/Omitted.lean:cite_omitted_articles"
+   ],
+   [
+    "p",
+    "IndiaLaw/Constitution/Omitted.lean:cite_omitted_articles"
+   ],
+   [
+    "p",
+    "IndiaLaw/Constitution/Omitted.lean:cite_omitted_articles"
+   ],
+   [
+    "p",
+    "IndiaLaw/Constitution/Omitted.lean:cite_omitted_articles"
+   ],
+   [
+    "p",
+    "IndiaLaw/Constitution/Omitted.lean:cite_omitted_articles"
+   ],
+   [
+    "p",
+    "IndiaLaw/Constitution/Omitted.lean:cite_omitted_articles"
+   ]
+  ],
+  "wrong": [
+   [
+    "p",
+    "IndiaLaw/Faults.lean:wrong_level_0, wrong_level_1, wrong_level_2"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ],
+   [
+    "c",
+    "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+   ]
+  ],
+  "pending": [
+   [
+    "c",
+    "tools/load_constitution.py (footnotes); Pending.lean is data"
+   ],
+   [
+    "c",
+    "tools/load_constitution.py (footnotes); Pending.lean is data"
+   ],
+   [
+    "c",
+    "tools/load_constitution.py (footnotes); Pending.lean is data"
+   ],
+   [
+    "c",
+    "tools/load_constitution.py (footnotes); Pending.lean is data"
+   ],
+   [
+    "c",
+    "tools/load_constitution.py (footnotes); Pending.lean is data"
+   ],
+   [
+    "c",
+    "tools/load_constitution.py (footnotes); Pending.lean is data"
+   ],
+   [
+    "c",
+    "tools/load_constitution.py (footnotes); Pending.lean is data"
+   ],
+   [
+    "c",
+    "tools/load_constitution.py (footnotes); Pending.lean is data"
+   ],
+   [
+    "c",
+    "tools/load_constitution.py (footnotes); Pending.lean is data"
+   ],
+   [
+    "c",
+    "tools/load_constitution.py (footnotes); Pending.lean is data"
+   ]
+  ],
+  "limits": [
+   null,
+   null,
+   [
+    "p",
+    "IndiaLaw/Cases/Limits1949.lean:l2_today"
+   ],
+   [
+    "p",
+    "IndiaLaw/Cases/Limits1949.lean:l3_today"
+   ],
+   [
+    "p",
+    "IndiaLaw/Cases/Limits1949.lean:l4_today"
+   ],
+   null,
+   null,
+   [
+    "p",
+    "IndiaLaw/Cases/Limits1949.lean:l7_today"
+   ],
+   null,
+   null,
+   null,
+   [
+    "p",
+    "IndiaLaw/Cases/Limits1949.lean:l11_today"
+   ],
+   [
+    "p",
+    "IndiaLaw/Cases/Limits1949.lean:l12_today"
+   ],
+   [
+    "p",
+    "IndiaLaw/Cases/Limits1949.lean:l13_today"
+   ],
+   [
+    "p",
+    "IndiaLaw/Cases/Limits1949.lean:l14_today"
+   ],
+   [
+    "p",
+    "IndiaLaw/Cases/Limits1949.lean:l15_today"
+   ],
+   [
+    "p",
+    "IndiaLaw/Cases/Limits1949.lean:l16_today"
+   ],
+   [
+    "p",
+    "IndiaLaw/Cases/Limits1949.lean:l17_today"
+   ],
+   [
+    "p",
+    "IndiaLaw/Cases/Limits1949.lean:l18_today"
+   ],
+   [
+    "p",
+    "IndiaLaw/Cases/Limits1949.lean:l19_today"
+   ],
+   null,
+   null,
+   [
+    "p",
+    "IndiaLaw/Cases/Limits1949.lean:l22_today"
+   ],
+   null
+  ],
+  "bills": {
+   "131|ls_states": [
+    "p",
+    "IndiaLaw/Constitution/Bills.lean:b131_breaks_ls_states"
+   ],
+   "131|ls_uts": [
+    "p",
+    "IndiaLaw/Constitution/Bills.lean:b131_breaks_ls_uts"
+   ],
+   "131|ls_census_1971": [
+    "p",
+    "IndiaLaw/Constitution/Bills.lean:b131_breaks_ls_census_1971"
+   ],
+   "131|ls_freeze_2026": [
+    "p",
+    "IndiaLaw/Constitution/Bills.lean:b131_breaks_ls_freeze_2026"
+   ],
+   "131|ls_after_census": [
+    "p",
+    "IndiaLaw/Constitution/Bills.lean:b131_breaks_ls_after_census"
+   ],
+   "131|assembly_census_2001": [
+    "p",
+    "IndiaLaw/Constitution/Bills.lean:b131_breaks_assembly_census_2001"
+   ],
+   "131|assembly_freeze_2026": [
+    "p",
+    "IndiaLaw/Constitution/Bills.lean:b131_breaks_assembly_freeze_2026"
+   ],
+   "131|pres_value_1971": [
+    "p",
+    "IndiaLaw/Constitution/Bills.lean:b131_breaks_pres_value_1971"
+   ],
+   "131|pres_value_freeze": [
+    "p",
+    "IndiaLaw/Constitution/Bills.lean:b131_breaks_pres_value_freeze"
+   ],
+   "131|women_wait_census": [
+    "p",
+    "IndiaLaw/Constitution/Bills.lean:b131_breaks_women_wait_census"
+   ],
+   "132|ls_states": [
+    "p",
+    "IndiaLaw/Constitution/Bills.lean:b132_breaks_ls_states"
+   ],
+   "132|ls_uts": [
+    "p",
+    "IndiaLaw/Constitution/Bills.lean:b132_breaks_ls_uts"
+   ],
+   "132|ls_freeze_2026": [
+    "p",
+    "IndiaLaw/Constitution/Bills.lean:b132_breaks_ls_freeze_2026"
+   ],
+   "132|assembly_cap": [
+    "p",
+    "IndiaLaw/Constitution/Bills.lean:b132_breaks_assembly_cap"
+   ],
+   "132|assembly_census_2001": [
+    "p",
+    "IndiaLaw/Constitution/Bills.lean:b132_breaks_assembly_census_2001"
+   ],
+   "132|assembly_freeze_2026": [
+    "p",
+    "IndiaLaw/Constitution/Bills.lean:b132_breaks_assembly_freeze_2026"
+   ],
+   "132|pres_value_freeze": [
+    "p",
+    "IndiaLaw/Constitution/Bills.lean:b132_breaks_pres_value_freeze"
+   ],
+   "132|women_wait_census": [
+    "p",
+    "IndiaLaw/Constitution/Bills.lean:b132_breaks_women_wait_census"
+   ]
+  },
+  "pmbc": [
+   [
+    "p",
+    "IndiaLaw/Bills/Members.lean:bm296_breaks_sc_age"
+   ],
+   [
+    "p",
+    "IndiaLaw/Bills/Members.lean:bm297_breaks_hc_age"
+   ],
+   [
+    "p",
+    "IndiaLaw/Bills/Members.lean:bm350_breaks_hc_age"
+   ],
+   [
+    "p",
+    "IndiaLaw/Bills/Members.lean:bm395_breaks_art32"
+   ],
+   [
+    "p",
+    "IndiaLaw/Bills/Members.lean:bm405_breaks_sc_age"
+   ],
+   [
+    "p",
+    "IndiaLaw/Bills/Members.lean:bm408_breaks_state_ordinance_six_weeks"
+   ],
+   [
+    "p",
+    "IndiaLaw/Bills/Members.lean:bm434_breaks_ls_term, bm434_breaks_assembly_term"
+   ],
+   [
+    "p",
+    "IndiaLaw/Bills/Members.lean:bm481_breaks_vote_at_eighteen"
+   ],
+   [
+    "p",
+    "IndiaLaw/Bills/Members.lean:bm483_breaks_ls_states, bm483_breaks_ls_uts, bm483_breaks_ls_census_1971, bm483_breaks_ls_freeze_2026, bm483_breaks_rs_cap, bm483_breaks_rs_nominated, bm483_breaks_pres_value_1971, bm483_breaks_pres_value_freeze"
+   ],
+   [
+    "p",
+    "IndiaLaw/Bills/Members.lean:bm488_breaks_sessions_six_months, bm488_breaks_state_sessions_six_months"
+   ],
+   [
+    "p",
+    "IndiaLaw/Bills/Members.lean:bm491_breaks_sc_age"
+   ],
+   [
+    "c",
+    "tools/pmb_const.py"
+   ],
+   [
+    "p",
+    "IndiaLaw/Bills/Members.lean:bm1065_breaks_pres_value_freeze"
+   ],
+   [
+    "p",
+    "IndiaLaw/Bills/Members.lean:bm1122_breaks_hc_age"
+   ]
+  ],
+  "billrows": [
+   [
+    "c",
+    "tools/bill_check.py"
+   ],
+   [
+    "c",
+    "tools/bill_check.py"
+   ],
+   [
+    "c",
+    "tools/bill_check.py"
+   ],
+   [
+    "c",
+    "tools/bill_check.py"
+   ]
+  ],
+  "fines": {
+   "Ajmer Tenancy and Land Records Act, 1950|203|50": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine10_stands, fine10_is_max"
+   ],
+   "Ancient Monuments Preservation Act, 1904|15|20": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine3_stands, fine3_is_max"
+   ],
+   "Architects Act, 1972|38|100": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine42_stands, fine42_is_max"
+   ],
+   "Bharatiya Nagarik Suraksha Sanhita, 2023|417|100": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine43_stands, fine43_is_max"
+   ],
+   "Calcutta Metro Railway Operation and Maintenance Temporary Provisions Act, 1985|12|50": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine11_stands, fine11_is_max"
+   ],
+   "Co Operative Societies Act, 1912|47|50": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine12_stands, fine12_is_max"
+   ],
+   "Companies Act, 2013|378ZS|100": [
+    "c",
+    "tools/act_checks.py (no theorem found)"
+   ],
+   "Delhi and Ajmer Merwara Land Development Act, 1948|9|50": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine13_stands, fine13_is_max"
+   ],
+   "Delhi Motor Vehicles Taxation Act, 1962|19|100": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine45_stands, fine45_is_max"
+   ],
+   "Delhi Municipal Corporation Act, 1957|31|100": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine46_stands, fine46_is_max"
+   ],
+   "Delhi Municipal Corporation Act, 1957|479|100": [
+    "c",
+    "tools/act_checks.py (no theorem found)"
+   ],
+   "Delhi Police Act, 1978|97|100": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine48_stands, fine48_is_max"
+   ],
+   "Delhi Police Act, 1978|100|100": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine49_stands, fine49_is_max"
+   ],
+   "Delhi Police Act, 1978|104|50": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine14_stands, fine14_is_max"
+   ],
+   "Delhi Police Act, 1978|107|100": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine50_stands, fine50_is_max"
+   ],
+   "Delhi Police Act, 1978|110|50": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine15_stands, fine15_is_max"
+   ],
+   "Delhi Police Act, 1978|113|100": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine51_stands, fine51_is_max"
+   ],
+   "Delhi Police Act, 1978|119|50": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine17_stands, fine17_is_max"
+   ],
+   "Delhi Police Act, 1978|121|50": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine18_stands, fine18_is_max"
+   ],
+   "Delhi Primary Education Act, 1960|18|2": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine0_stands, fine0_is_max"
+   ],
+   "Delhi Primary Education Act, 1960|18|25": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine7_stands, fine7_is_max"
+   ],
+   "Delhi Primary Education Act, 1960|19|25": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine8_stands, fine8_is_max"
+   ],
+   "Delhi Rent Act, 1995|74|5": [
+    "c",
+    "tools/act_checks.py (no theorem found)"
+   ],
+   "Delhi Rent Control Act, 1958|48|100": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine53_stands, fine53_is_max"
+   ],
+   "Guardians and Wards Act, 1890|45|100": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine54_stands, fine54_is_max"
+   ],
+   "Hindu Marriage Act, 1955|8|25": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine9_stands, fine9_is_max"
+   ],
+   "Indian Christian Marriage Act, 1872|74|100": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine55_stands, fine55_is_max"
+   ],
+   "Indian Stamp Act, 1899|63|100": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine56_stands, fine56_is_max"
+   ],
+   "Indian Stamp Act, 1899|65|100": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine57_stands, fine57_is_max"
+   ],
+   "Indian Telegraph Act, 1885|21|50": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine19_stands, fine19_is_max"
+   ],
+   "Indian Telegraph Act, 1885|28|100": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine58_stands, fine58_is_max"
+   ],
+   "Indian Telegraph Act, 1885|29A|50": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine20_stands, fine20_is_max"
+   ],
+   "Indian Tolls Army and Air Force Act, 1901|5|50": [
+    "c",
+    "tools/act_checks.py (no theorem found)"
+   ],
+   "Indian Wireless Telegraphy Act, 1933|6|100": [
+    "c",
+    "tools/act_checks.py (no theorem found)"
+   ],
+   "Indian Wireless Telegraphy Act, 1933|10|100": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine60_stands, fine60_is_max"
+   ],
+   "Jallianwala Bagh National Memorial Act, 1951|9|100": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine61_stands, fine61_is_max"
+   ],
+   "Lok Sahayak Sena Act, 1956|8|50": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine22_stands, fine22_is_max"
+   ],
+   "Madras District Police Act, 1859|8|50": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine23_stands, fine23_is_max"
+   ],
+   "Madras District Police Act, 1859|8|100": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine62_stands, fine62_is_max"
+   ],
+   "Manipur Hill Areas District Councils Act, 1971|49|50": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine26_stands, fine26_is_max"
+   ],
+   "Manipur Hill Areas District Councils Act, 1971|53|100": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine63_stands, fine63_is_max"
+   ],
+   "Manipur Land Revenue and Land Reforms Act, 1960|86|20": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine4_stands, fine4_is_max"
+   ],
+   "Manipur Municipalities Act, 1994|145|50": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine27_stands, fine27_is_max"
+   ],
+   "Manipur Sales of Motor Spirit and Lubricants Taxation Act, 1962|23|50": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine28_stands, fine28_is_max"
+   ],
+   "Manipur Village Authorities in Hill Areas Act, 1956|17|20": [
+    "c",
+    "tools/act_checks.py (no theorem found)"
+   ],
+   "Manipur Village Authorities in Hill Areas Act, 1956|17|100": [
+    "c",
+    "tools/act_checks.py (no theorem found)"
+   ],
+   "Manipur Village Authorities in Hill Areas Act, 1956|51|25": [
+    "c",
+    "tools/act_checks.py (no theorem found)"
+   ],
+   "Manoeuvres Field Firing and Artillery Practice Act, 1938|7|10": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine1_stands, fine1_is_max"
+   ],
+   "Manoeuvres Field Firing and Artillery Practice Act, 1938|12|10": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine2_stands, fine2_is_max"
+   ],
+   "National Cadet Corps Act, 1948|11|50": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine29_stands, fine29_is_max"
+   ],
+   "New Delhi Municipal Council Act, 1994|386|100": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine64_stands, fine64_is_max"
+   ],
+   "Northern India Canal and Drainage Act, 1873|70|50": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine30_stands, fine30_is_max"
+   ],
+   "Northern Indian Ferries Act, 1878|21|50": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine31_stands, fine31_is_max"
+   ],
+   "Northern Indian Ferries Act, 1878|22|100": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine65_stands, fine65_is_max"
+   ],
+   "Northern Indian Ferries Act, 1878|25|50": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine32_stands, fine32_is_max"
+   ],
+   "Oudh Laws Act, 1876|42|50": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine33_stands, fine33_is_max"
+   ],
+   "Panjab District Boards Act, 1883|57|50": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine34_stands, fine34_is_max"
+   ],
+   "Parsi Marriage and Divorce Act, 1936|12|100": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine66_stands, fine66_is_max"
+   ],
+   "Parsi Marriage and Divorce Act, 1936|13|100": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine67_stands, fine67_is_max"
+   ],
+   "Parsi Marriage and Divorce Act, 1936|14|100": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine68_stands, fine68_is_max"
+   ],
+   "Police Act, 1861|19|50": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine35_stands, fine35_is_max"
+   ],
+   "Police Act, 1861|34|50": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine36_stands, fine36_is_max"
+   ],
+   "Prevention of Cruelty to Animals Act, 1960|29|100": [
+    "c",
+    "tools/act_checks.py (no theorem found)"
+   ],
+   "Prevention of Cruelty to Animals Act, 1960|38|100": [
+    "c",
+    "tools/act_checks.py (no theorem found)"
+   ],
+   "Public Gambling Act, 1867|7|100": [
+    "c",
+    "tools/act_checks.py (no theorem found)"
+   ],
+   "Public Gambling Act, 1867|13|50": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine37_stands, fine37_is_max"
+   ],
+   "Punjab Land Revenue Act, 1887|108|50": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine38_stands, fine38_is_max"
+   ],
+   "Punjab Land Revenue Act, 1887|149|50": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine39_stands, fine39_is_max"
+   ],
+   "Railways Act, 1989|168|50": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine40_stands, fine40_is_max"
+   ],
+   "Registration of Births and Deaths Act, 1969|23|50": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine41_stands, fine41_is_max"
+   ],
+   "Seaward Artillery Practice Act, 1949|7|20": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine5_stands, fine5_is_max"
+   ],
+   "Societies Registration Act, 1860|4|100": [
+    "c",
+    "tools/act_checks.py (no theorem found)"
+   ],
+   "Stage Carriages Act, 1861|6|100": [
+    "c",
+    "tools/act_checks.py (no theorem found)"
+   ],
+   "Stage Carriages Act, 1861|7|100": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine71_stands, fine71_is_max"
+   ],
+   "Stage Carriages Act, 1861|8|100": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine72_stands, fine72_is_max"
+   ],
+   "Stage Carriages Act, 1861|9|100": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine73_stands, fine73_is_max"
+   ],
+   "Stage Carriages Act, 1861|12|100": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine75_stands, fine75_is_max"
+   ],
+   "Stage Carriages Act, 1861|20A|100": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine76_stands, fine76_is_max"
+   ],
+   "Territorial Army Act, 1948|10|100": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine77_stands, fine77_is_max"
+   ],
+   "Tripura Land Revenue and Land Reforms Act, 1960|86|20": [
+    "c",
+    "tools/act_checks.py (no theorem found)"
+   ],
+   "Tripura Land Revenue and Land Reforms Act, 1960|183|100": [
+    "p",
+    "IndiaLaw/Acts/Fines.lean:fine78_stands, fine78_is_max"
+   ]
+  },
+  "old": [
+   [
+    "c",
+    "tools/act_checks.py"
+   ],
+   [
+    "c",
+    "tools/act_checks.py"
+   ],
+   [
+    "c",
+    "tools/act_checks.py"
+   ],
+   [
+    "c",
+    "tools/act_checks.py"
+   ],
+   [
+    "c",
+    "tools/act_checks.py"
+   ],
+   [
+    "c",
+    "tools/act_checks.py"
+   ],
+   [
+    "c",
+    "tools/act_checks.py"
+   ],
+   [
+    "c",
+    "tools/act_checks.py"
+   ],
+   [
+    "c",
+    "tools/act_checks.py"
+   ],
+   [
+    "c",
+    "tools/act_checks.py"
+   ],
+   [
+    "c",
+    "tools/act_checks.py"
+   ],
+   [
+    "c",
+    "tools/act_checks.py"
+   ],
+   [
+    "c",
+    "tools/act_checks.py"
+   ]
+  ]
+ },
+ "flagkind": {
+  "cites something that does not exist": [
+   "c",
+   "tools/check.py, tools/refs.py"
+  ],
+  "skipped or repeated designation": [
+   "c",
+   "tools/check.py"
+  ],
+  "names a repealed Act": [
+   "c",
+   "tools/check.py"
+  ],
+  "repeated word": [
+   "c",
+   "tools/check.py"
+  ],
+  "missing space": [
+   "c",
+   "tools/check.py"
+  ]
+ },
+ "wrongk": {
+  "Bharatiya Nagarik Suraksha Sanhita, 2023|286(f)": [
+   "p",
+   "IndiaLaw/Faults.lean:wrong_level_0, wrong_level_1, wrong_level_2"
+  ],
+  "Academy of Scientific and Innovative Research Act, 2011|16(3)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Admiralty Jurisdiction and Settlement of Maritime Claims Act, 2017|7(6)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Air Prevention and Control of Pollution Act, 1981|47(3)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Air Prevention and Control of Pollution Act, 1981|54(3)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Airports Authority of India Act, 1994|39(1)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Airports Authority of India Act, 1994|39(3)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Airports Authority of India Act, 1994|42(3)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Airports Economic Regulatory Authority of India Act, 2008|49(1)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Airports Economic Regulatory Authority of India Act, 2008|49(3)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Ajmer Tenancy and Land Records Act, 1950|37(2)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Aligarh Muslim University Act, 1920|29(2)(i)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Arbitration and Conciliation Act, 1996|31(8)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Architects Act, 1972|3(4)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Architects Act, 1972|3(5)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Arms Act, 1959|10(2)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Army Act, 1950|4(3)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Army Act, 1950|6(1)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Army Act, 1950|7(1)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Army Act, 1950|7(2)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Army and Air Force Disposal of Private Property Act, 1950|3(7)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Assam Reorganisation Meghalaya Act, 1969|77(1)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Assam Reorganisation Meghalaya Act, 1969|77(1)(b)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Banking Companies Acquisition and Transfer of Undertakings Act, 1970|3(6)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Banking Companies Acquisition and Transfer of Undertakings Act, 1970|9(3A)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Banking Companies Acquisition and Transfer of Undertakings Act, 1980|3(6)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Banking Companies Acquisition and Transfer of Undertakings Act, 1980|9(3A)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Banking Regulation Act, 1949|43A(2)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Banking Regulation Act, 1949|43A(3)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Bengal Agra and Assam Civil Courts Act, 1887|23(3)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Bengal Agra and Assam Civil Courts Act, 1887|23(3)(i)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Bharatiya Vayuyan Adhiniyam, 2024|18(2)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Bharatiya Vayuyan Adhiniyam, 2024|18(3)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Bihar Value Added Tax Act, 2005|25(2)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Bihar Value Added Tax Act, 2005|56(3)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Central Excise Act, 1944|9(1)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Central Excise Act, 1944|37(2A)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Central Goods and Services Tax Act, 2017|17(3)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Central Goods and Services Tax Act, 2017|17(3)(i)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Central Goods and Services Tax Act, 2017|54(2)(e)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Central Goods and Services Tax Act, 2017|110(12)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Central Goods and Services Tax Act, 2017|122(3)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Central Goods and Services Tax Act, 2017|132(3)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Central Provinces Court of Wards Act, 1899|34(2)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Central Vigilance Commission Act, 2003|3(3)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Citizenship Act, 1955|5(1A)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Citizenship Act, 1955|5(5)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Citizenship Act, 1955|6A(3)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Citizenship Act, 1955|18(4)(f)(ii)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Coal Mines Provident Fund and Miscellaneous Provisions Act, 1948|3G(3)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Coast Guard Act, 1978|115(2)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Code of Civil Procedure, 1908|42(4)(b)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Code of Civil Procedure, 1908|60(2)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Code on Social Security, 2020|14(6)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Code on Social Security, 2020|56(4)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Code on Social Security, 2020|125(1)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Code on Social Security, 2020|133(b)(iii)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Code on Social Security, 2020|141(2)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Code on Wages, 2019|67(3)(c)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Commission for Air Quality Management in National Capital Region and Adjoining Areas Act, 2021|12(2)(b)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Commission for Air Quality Management in National Capital Region and Adjoining Areas Act, 2021|12(2)(c)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Commission for Air Quality Management in National Capital Region and Adjoining Areas Act, 2021|12(2)(d)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Companies Act, 2013|1(3)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Companies Act, 2013|139(2)(a)(i)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Companies Act, 2013|164(2)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Companies Act, 2013|470(2)(d)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Companies Profits Surtax Act, 1964|9A(2)(a)(iii)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Companies Profits Surtax Act, 1964|26(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Companies Profits Surtax Act, 1964|26(c)(iii)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Control of National Highways Land and Traffic Act, 2002|26(8)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Copyright Act, 1957|32(4)(cc)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Cost Accountants Act, 1959|4(3)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Credit Information Companies Regulation Act, 2005|6(2)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Customs Act, 1962|138": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Damodar Valley Corporation Act, 1948|4(1A)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Damodar Valley Corporation Act, 1948|4(1B)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Delhi Municipal Corporation Act, 1957|9(2)(b)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Delhi Municipal Corporation Act, 1957|511B(3)(b)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Delhi Municipal Corporation Act, 1957|511B(4)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Delhi Municipal Corporation Act, 1957|512(3)(b)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Delhi Municipal Corporation Act, 1957|512(3)(c)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Delhi Municipal Corporation Act, 1957|512(4)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Delhi Police Act, 1978|110(b)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Delhi Rent Act, 1995|78(3)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Delhi Rent Control Act, 1958|14(5)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Delhi Rent Control Act, 1958|14(6)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Deposit Insurance and Credit Guarantee Corporation Act, 1961|6(4)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Deposit Insurance and Credit Guarantee Corporation Act, 1961|16(1)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Designs Act, 2000|42(2)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Digital Personal Data Protection Act, 2023|44(1)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Dock Workers Regulation of Employment Act, 1948|6B(1)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Drugs and Cosmetics Act, 1940|22(2A)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Essential Commodities Act, 1955|3(6)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Essential Commodities Act, 1955|3(6)(d)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Essential Commodities Act, 1955|3(1)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Food Corporations Act, 1964|12A(4B)(a)(i)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Foreign Marriage Act, 1969|18(1)(i)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Geneva Conventions Act, 1960|10(2)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Gift Tax Act, 1958|5(1)(va)(xv)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Gift Tax Act, 1958|22(1A)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Gift Tax Act, 1958|33A(4A)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Government of Union Territories Act, 1963|43D(1)(i)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Indian Antarctic Act, 2022|55(2)(b)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Indian Forest Act, 1927|26(5)(ii)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Indian Forest Act, 1927|26(5)(i)(iii)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Indian Forest Act, 1927|26(5)(i)(iv)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Indian Forest Act, 1927|33(2)(i)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Indian Forest Act, 1927|35(2)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Indian Forest Act, 1927|72(2)(c)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Indian Institutes of Information Technology Act, 2014|7(2)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Indian Institutes of Information Technology Public Private Partnership Act, 2017|14(4)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Indian Institutes of Information Technology Public Private Partnership Act, 2017|18(2)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Indian Museum Act, 1910|8(1)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Indian Stamp Act, 1899|33(3)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Indian Stamp Act, 1899|40(3)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Indo Tibetan Border Police Force Act, 1992|56(3)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Indo Tibetan Border Police Force Act, 1992|56(4)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Inland Waterways Authority of India Act, 1985|33(1)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Inland Waterways Authority of India Act, 1985|33(3)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Insecticides Act, 1968|4(4)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Insolvency and Bankruptcy Code, 2016|150(3)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Insolvency and Bankruptcy Code, 2016|255(b)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Insolvency and Bankruptcy Code, 2016|255(3)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Integrated Goods and Services Tax Act, 2017|12(3)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Land Ports Authority of India Act, 2010|3(4)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Land Ports Authority of India Act, 2010|32(1)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Land Ports Authority of India Act, 2010|32(3)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Major Port Authorities Act, 2021|48(1)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Manipur Hill Areas District Councils Act, 1971|47(1)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Mediation Act, 2023|32(2)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Mediation Act, 2023|65(d)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Mediation Act, 2023|65(a)(ii)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Medical Termination of Pregnancy Act, 1971|3(2)(a)(i)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Merchant Shipping Act, 2025|281(3)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Mines and Minerals Development and Regulation Act, 1957|3(ac)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Narcotic Drugs and Psychotropic Substances Act, 1985|2(a)(xxix)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "National Bank for Agriculture and Rural Development Act, 1981|6(2)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "National Commission for Allied and Healthcare Professions Act, 2021|6(1)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "National Commission for Homoeopathy Act, 2020|51(3)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "National Commission for Indian System of Medicine Act, 2020|51(3)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "National Council for Teacher Education Act, 1993|20(5)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "National Dental Commission Act, 2023|52(3)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "National Forensic Sciences University Act, 2020|28(3)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "National Highways Authority of India Act, 1988|32(1)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "National Highways Authority of India Act, 1988|32(3)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "National Housing Bank Act, 1987|6(2)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "National Medical Commission Act, 2019|55(3)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "National Nursing and Midwifery Commission Act, 2023|50(3)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "National Security Guard Act, 1986|51(3)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Navy Act, 1957|168(3)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Navy Act, 1957|168(4)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "New Delhi Municipal Council Act, 1994|147(2)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "New Delhi Municipal Council Act, 1994|398(1)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "North Eastern Areas Reorganisation Act, 1971|25(2)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "North Eastern Areas Reorganisation Act, 1971|34(3)(a)(ii)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Orphanages and Other Charitable Homes Supervision and Control Act, 1960|5(4)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Patents Act, 1970|11(2)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Patents Act, 1970|140(1)(i)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Petroleum and Natural Gas Regulatory Board Act, 2006|15(3)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Pondicherry Extension of Laws Act, 1968|7(iii)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Press Council Act, 1978|5(4)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Prevention of Illicit Traffic in Narcotic Drugs and Psychotropic Substances Act, 1988|8(2)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Prevention of Money Laundering Act, 2002|8(3)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Punjab Reorganisation Act, 1966|5(3)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Registration Act, 1908|17(3)(i)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Registration Act, 1908|17(3)(g)(ii)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Registration Act, 1908|17(3)(g)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Registration Act, 1908|28": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Registration Act, 1908|32A(ii)(ii)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Registration Act, 1908|32A(6)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Registration Act, 1908|32A(6)(ii)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Registration Act, 1908|52(2)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Registration Act, 1908|52(2)(ii)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Registration Act, 1908|69(2)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Registration Act, 1908|69(2)(hhhh)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Registration Act, 1908|89(4)(y)(viii)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Registration Act, 1908|91(1)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Reserve Bank of India Act, 1934|45H(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Reserve Bank of India Act, 1934|45L(3)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Reserve Bank of India Act, 1934|45Y(3)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Salary Allowances and Pension of Members of Parliament Act, 1954|4(4)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Income-Tax Act, 2025|62(2)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Income-Tax Act, 2025|110(2)(ii)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Income-Tax Act, 2025|116(3)(b)(ii)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Income-Tax Act, 2025|116(3)(b)(iii)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Income-Tax Act, 2025|122(6)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Income-Tax Act, 2025|124(6)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Income-Tax Act, 2025|147(3)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Income-Tax Act, 2025|159(7)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Income-Tax Act, 2025|206(5)(i)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Income-Tax Act, 2025|206(5)(p)(i)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Income-Tax Act, 2025|206(5)(p)(iii)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Income-Tax Act, 2025|248(2)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Income-Tax Act, 2025|269(2)(ii)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Income-Tax Act, 2025|351(3)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Income-Tax Act, 2025|392(1)(b)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Income-Tax Act, 2025|515(4)(a)(iii)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Sustainable Harnessing and Advancementof Nuclear Energy for Transforming India Act, 2025|70(1)(a)(i)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Sashastra Seema Bal Act, 2007|56(3)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Sashastra Seema Bal Act, 2007|56(4)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Securities and Exchange Board of India Act, 1992|11(4)(e)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Special Economic Zones Act, 2005|58(1)(c)(i)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "State Bank of India Act, 1955|21(3)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "State Financial Corporations Act, 1951|25(3)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "State of Himachal Pradesh Act, 1970|24(3)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Sustainable Harnessing and Advancement of Nuclear for Transforming India Act, 2025|70(1)(a)(i)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Tea Act, 1953|16D(4)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Textiles Committee Act, 1963|17A(1)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Textiles Committee Act, 1963|18(1)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Textiles Committee Act, 1963|18(2)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Trade Marks Act, 1999|157(3)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Tribhuvan Sahkari University Act, 2025|53(b)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Tripura Land Revenue and Land Reforms Act, 1960|145(2)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Unified Waqf Management Empowerment Efficiency and Development Act, 1995|32(3)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Union Territories Separation of Judicial and Executive Functions Act, 1969|9(1A)(i)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "University Grants Commission Act, 1956|26(2)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Warehousing Corporations Act, 1962|7(3)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Water Prevention and Control of Pollution Act, 1974|13(1)(a)(i)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Water Prevention and Control of Pollution Act, 1974|61(3)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Wealth Tax Act, 1957|18B(1)(ii)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Wealth Tax Act, 1957|22C(1C)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Wealth Tax Act, 1957|23(1A)(a)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Wealth Tax Act, 1957|34A(4A)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Wealth Tax Act, 1957|35K(1)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Wealth Tax Act, 1957|37(1)(c)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Wealth Tax Act, 1957|37A(2)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Wealth Tax Act, 1957|37A(3A)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Wealth Tax Act, 1957|37B(2)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Wealth Tax Act, 1957|37C(3)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ],
+  "Wealth Tax Act, 1957|44(2)(i)": [
+   "c",
+   "tools/refs.py reads the level; loose_resolve in IndiaLaw/Corpus/R/<Act>.lean proves only that the provision meant exists, not that the words as written name nothing"
+  ]
+ }
+}

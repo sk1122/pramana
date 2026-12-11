@@ -1,3 +1,4 @@
+const GL=g=>g?`<span class="gr gr-${g[0]}" title="${g[1].replace(/"/g,'&quot;')}">${{p:'proved',m:'proved of a model',c:'checked by program',r:'read'}[g[0]]}</span>`:'';
 
 const $=id=>document.getElementById(id)||Object.assign(document.createElement('div'),{value:'',checked:false}),fmt=n=>n.toLocaleString('en-IN');
 const tip=$('tip');

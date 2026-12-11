@@ -8,5 +8,5 @@
   [g('old words missing'),'pending-Bill quotes the Act does not contain'],[g("new words not in today's India Code text"),'enacted changes whose words are not in today\'s text: changed again by a later Act, or not consolidated (not checked by a person)']]
   .map(([n,t])=>`<div><b>${fmt(n)}</b><span>${t}</span></div>`).join('');
  if(!b.rows.length)$('billt').innerHTML+=`<tr><td colspan="4" class="soft">No pending Bill, among those whose text we have read so far, quotes words that are not in the Act it amends.</td></tr>`;
- $('billt').innerHTML+=b.rows.slice(0,200).map(r=>`<tr><td>${r.b}<div class="soft" style="font-size:13px">${r.h}, No. ${r.no} · ${r.st||''}</div></td><td>${r.a}, s. ${r.s}</td>
-  <td class="q">“${r.old}”</td><td class="red">not in the Act's text: to be read by a person</td></tr>`).join('')})();
+ $('billt').innerHTML+=b.rows.slice(0,200).map((r,i)=>`<tr><td>${r.b}<div class="soft" style="font-size:13px">${r.h}, No. ${r.no} · ${r.st||''}</div></td><td>${r.a}, s. ${r.s}</td>
+  <td class="q">“${r.old}”</td><td class="red">not in the Act's text: to be read by a person ${GL(D.grades.billrows[i])}</td></tr>`).join('')})();

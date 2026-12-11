@@ -82,9 +82,19 @@ heading reads.
 - **Art. 370(3) proviso.** The print reads "the recommendation of the clause (2) of Legislative Assembly of the
   State". C.O. 272 (the print's Appendix II, coi.txt line 15786) says the expression shall read "Legislative Assembly
   of the State".
-- **Art. 217.** The 99th Amendment, s. 6 substitution does not match the print's article 217. The 99th Amendment was
-  struck down in Supreme Court Advocates-on-Record Assn. v. Union of India (2015), and the print keeps the earlier
-  words.
+- **Art. 217(1).** The print matches neither the 99th Amendment as enacted nor the text before it (official PDF
+  page 130, print p. 99). It reads "…under his hand and seal [on the recommendation of the National Judicial
+  Appointments Commission referred to in article 124A], and the Governor of the State, and, in the case of
+  appointment of a Judge other than the Chief Justice, the Chief Justice of the High Court, shall hold office…".
+  - The 99th Amendment, s. 6 (Gazette) substitutes the whole portion "beginning with the words 'after consultation',
+    and ending with the words 'the High Court'". The print's own note 4 quotes that whole portion as the words
+    replaced.
+  - The print replaces only "after consultation with the Chief Justice of India" and keeps the rest of the
+    replaced words after its bracket.
+  - The 99th Amendment was struck down in Supreme Court Advocates-on-Record Assn. v. Union of India (16-10-2015).
+    The print still carries its words here and in articles 124, 124A–124C, 127, 128, 222, 224, 224A and 231, each
+    with a note that it was struck down. Those articles replay to the print as it stands; 217 cannot, because the
+    print matches neither text.
 
 ## B2. The Acts' own instructions do not fit in date order (replayed, with the step moved)
 
@@ -105,23 +115,17 @@ heading reads.
   Act's words are Indian Kanoon's copy, not yet checked against the Gazette.
 ## C. The history runs through Acts whose amending words we do not hold
 
-- **Art. 240.** The changes come from Acts whose amending sections were repealed by the Repealing and Amending Act,
-  2001, so their words are not in `build/corpus-official`:
-  - the State of Mizoram Act, 1986, s. 39;
-  - the State of Arunachal Pradesh Act, 1986, s. 42;
-  - the Goa, Daman and Diu Reorganisation Act, 1987, s. 63.
-
-  Clauses (f) and (g) also have no note in the print.
-
-- **Sixth Schedule, paragraphs 20, 20A, 20B and 20C.**
-  - Paragraph 20's table of tribal areas has been changed by executive instruments under paragraph 1(3), which we do
-    not hold: Government of Meghalaya Notification No. DCA 31/72/11, Government of Assam Notification No.
-    TAD/R/115/74/47 and the Mizoram District Councils (Miscellaneous Provisions) Order, 1972.
-  - 20A, 20B and 20C come from the Government of Union Territories (Amendment) Act, 1971 (83 of 1971), s. 13, whose
-    amending words are not in our sources.
-  - The print itself gives that Act two dates for the substitution of paragraph 20A: "w.e.f. 29-4-1972" (note 1 at
-    paragraph 20) and "w.e.f. 16-2-1972" (note 8 at 20A and note 1 at 20B). This needs the Act's commencement
-    notification to settle.
+- **Sixth Schedule, paragraph 20.** Every change can be read except one.
+  - The words the print's notes give cover the 49th Amendment, s. 4 (Gazette), the State of Mizoram Act, 1986,
+    s. 39(f)(iv) (Indian Kanoon's copy as enacted) and the Assam notification of 14-10-1976 (for "The Mikir Hills
+    District"). The Meghalaya notification of 14-6-1973 is read against the North-Eastern Areas (Reorganisation)
+    Act, 1971's table ("The United Khasi-Jaintia Hills District", "The Jowai District").
+  - The gap: the Mizoram District Councils (Miscellaneous Provisions) Order, 1972 inserted Part III's entries 1 to
+    3. The Sixth Schedule to the Constitution (Amendment) Act, 1988, s. 2 later substituted "serial numbers 2 and 3
+    and the entries relating thereto". Neither the Order nor the 1988 Act is in our sources, and the print does not
+    quote the entries the 1988 Act replaced. So the words of entries 2 and 3 from 1972 to 1988 are not known here.
+  - Today's text also needs the table's centred headings (TABLE, PART I, PART II, PART IIA), which the extraction
+    drops.
   - Paragraph 18 was omitted by the North-Eastern Areas (Reorganisation) Act, 1971; only stars remain in the print.
 
 ## D. Not yet read by hand (remaining work, not a finding)
@@ -144,7 +148,8 @@ heading reads.
     - The First Schedule's note gives the State of Arunachal Pradesh Act, 1986, s. 4 two dates: 20-2-1987 for the
       State entry and 15-4-1987 for the Union territory entry. The replay uses 20-2-1987, the Act's appointed day
       (S.O. 74(E) of 11-2-1987).
-    - The merger of Dadra and Nagar Haveli with Daman and Diu is dated as in the print's note, 19-12-2019.
+    - The merger of Dadra and Nagar Haveli with Daman and Diu is dated 26-1-2020, as the print's note at
+      article 240 gives it. The First Schedule's note says 19-12-2019.
     - These are notes, not text, so neither is a finding.
   - **Act citations.** India Code's copies print "(24 of 1968)" and similar after the short titles inside the
     substituted entries; the print does not. The replay follows the print.
@@ -153,7 +158,7 @@ heading reads.
 
 ## Replayed by hand in this pass
 
-164 provisions:
+168 provisions:
 - articles 1 … 371D, including articles inserted later;
 - 15 Seventh Schedule entries;
 - 6 Ninth Schedule entries;
@@ -180,6 +185,20 @@ heading reads.
   - The 16th Amendment, s. 5 inserted "uphold the sovereignty and integrity of India" in forms I, IV, V and VIII,
     and inserted forms IIIA, IIIB, VIIA and VIIB.
   - Form IV is refused (section B).
+- Article 240, from 1950 through 25 steps.
+  - The 7th Amendment substituted it whole, with the heading changing from the 1950 side note.
+  - Then the 10th, 12th, 14th, 27th and 37th Amendments, the Laccadive name Act of 1973, the State of Mizoram Act,
+    1986, s. 39, the State of Arunachal Pradesh Act, 1986, s. 42, the Goa, Daman and Diu Reorganisation Act, 1987,
+    s. 63, the Pondicherry name Act of 2006, and the Dadra and Nagar Haveli and Daman and Diu merger Act of 2019.
+  - The Mizoram and Arunachal Pradesh sections were repealed in 2001; their words are Indian Kanoon's copies as
+    enacted. The Arunachal Pradesh copy quotes "Pondicherry or Arunachal Pradesh" without the comma before it.
+  - Goa's s. 63 is not in our sources. Its change to the provisos ("Goa, Daman and Diu or Pondicherry" to
+    "Pondicherry") and to entry (d) is the only difference between the text before it and the print's text after,
+    and the entry says so.
+  - The print has no note for any of the provisos' changes from 1972 to 1987.
+- Sixth Schedule paragraphs 20A, 20B and 20C: each inserted on 16-2-1972 by the Government of Union Territories
+  (Amendment) Act, 1971, s. 13, in the print's words, since the Act's words are not in our sources. The print gives
+  this substitution two dates: 16-2-1972 at 20A, 20B, 20C and Part III, and 29-4-1972 in note 1 at paragraph 20.
 - Fourth Schedule: the table as one provision (`S4_TABLE`).
   - It starts from the 7th Amendment's table of 1-11-1956 (18 entries, Total 220) and goes through 22 Acts to
     today's 31 entries and Total 233.

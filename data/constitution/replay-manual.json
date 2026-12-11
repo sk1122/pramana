@@ -4529,10 +4529,10 @@
    {
     "act": 0,
     "sec": 5,
-    "date": 20191219,
+    "date": 20200126,
     "old": "The territory which immediately before the eleventh day of August, 1961 was comprised in Free Dadra and Nagar Haveli.",
     "new": "and Daman and Diu The territory which immediately before the eleventh day of August, 1961 was comprised in Free Dadra and Nagar Haveli and the territories specified in section 4 of the Goa, Daman and Diu Reorganisation Act, 1987.",
-    "src": "Dadra and Nagar Haveli and Daman and Diu (Merger of Union territories) Act, 2019, s. 5: entries 4 and 5 replaced by entry 4, w.e.f. 19-12-2019 as the print's note gives it (India Code's text)"
+    "src": "Dadra and Nagar Haveli and Daman and Diu (Merger of Union territories) Act, 2019, s. 5: entries 4 and 5 replaced by entry 4, w.e.f. 26-1-2020 as the print's note at article 240 gives it; the First Schedule's own note says 19-12-2019 (India Code's text)"
    }
   ]
  },
@@ -4895,6 +4895,259 @@
    "sec": 6,
    "date": 20191031,
    "src": "Jammu and Kashmir Reorganisation Act, 2019, s. 6, w.e.f. 31-10-2019: State entry 15 deleted, 16 to 29 renumbered 15 to 28; Union territory entries 8 and 9 inserted (India Code's text); print notes"
+  },
+  "steps": []
+ },
+ "240": {
+  "steps": [
+   {
+    "act": 7,
+    "sec": 17,
+    "date": 19561101,
+    "old": "Creation or continuance of local Legislatures or Council of Advisers or Ministers.—(1) Parliament may by law create or continue for any State specified in Part C of the First Schedule and administered through a Chief Commissioner or Lieutenant-Governor—(a) a body, whether nominated, elected or partly nominated and partly elected, to function as a Legislature for the State; or (b) a Council of Advisers or Ministers, or both with such constitution, powers and functions, in each case, as may be specified in the law. (2) Any such law as is referred to in clause (1) shall not be deemed to be an amendment of this Constitution for the purposes of article 368 notwithstanding that it contains any provision which amends or has the effect of amending the Constitution.",
+    "new": "Power of President to make regulations for certain Union territories.—(1) The President may make regulations for the peace, progress and good government of the Union territory of—(a) the Andaman and Nicobar Islands; (b) the Laccadive, Minicoy and Amindivi Islands. (2) Any regulation so made may repeal or amend any Act made by Parliament or any existing law, which is for the time being applicable to the Union territory and, when promulgated by the President, shall have the same force and effect as an Act of Parliament which applies to that territory.",
+    "src": "Constitution (Seventh Amendment) Act, 1956, s. 17(b): for articles 239 and 240, articles substituted (Gazette text, sources/amendments); print note 2. The 1950 words are the transcription's, aligned to today's print where the words agree; the 1950 heading is the side note of the signed original (Wikisource transcription), as heading_1950.py reads it. The comma after \"any existing law\" is the print's"
+   },
+   {
+    "act": 10,
+    "sec": 3,
+    "date": 19610811,
+    "old": "Amindivi Islands. (2)",
+    "new": "Amindivi Islands; (c) Dadra and Nagar Haveli. (2)",
+    "src": "Constitution (Tenth Amendment) Act, 1961, s. 3: after entry (b), \"(c) Dadra and Nagar Haveli.\" (Gazette text, sources/amendments); print note 4. Where the Act inserts an entry after the last, the full stop or colon that ended the clause list becomes a semicolon, as the print reads."
+   },
+   {
+    "act": 12,
+    "sec": 3,
+    "date": 19611220,
+    "old": "(c) Dadra and Nagar Haveli. (2)",
+    "new": "(c) Dadra and Nagar Haveli; (d) Goa, Daman and Diu. (2)",
+    "src": "Constitution (Twelfth Amendment) Act, 1962, s. 3, deemed in force 20-12-1961: after entry (c), \"(d) Goa, Daman and Diu.\" (Gazette text, sources/amendments). Where the Act inserts an entry after the last, the full stop or colon that ended the clause list becomes a semicolon, as the print reads."
+   },
+   {
+    "act": 14,
+    "sec": 5,
+    "date": 19620816,
+    "old": "(d) Goa, Daman and Diu. (2)",
+    "new": "(d) Goa, Daman and Diu; (e) Pondicherry: (2)",
+    "src": "Constitution (Fourteenth Amendment) Act, 1962, s. 5(a), with effect from 16-8-1962 by s. 7: after entry (d), \"(e) Pondicherry:\" (Gazette text, sources/amendments); print note 6. Where the Act inserts an entry after the last, the full stop or colon that ended the clause list becomes a semicolon, as the print reads."
+   },
+   {
+    "act": 14,
+    "sec": 5,
+    "date": 19621228,
+    "old": "(e) Pondicherry: (2)",
+    "new": "(e) Pondicherry: Provided that when any body is created under article 239A to function as a Legislature for the Union territory of Goa, Daman and Diu or Pondicherry, the President shall not make any regulation for the peace, progress and good government of that Union territory with effect from the date appointed for the first meeting of the Legislature. (2)",
+    "src": "Constitution (Fourteenth Amendment) Act, 1962, s. 5(b), in force on enactment, 28-12-1962: the proviso inserted at the end of clause (1) (Gazette text, sources/amendments); print note 10"
+   },
+   {
+    "act": 27,
+    "sec": 4,
+    "date": 19720215,
+    "old": "(e) Pondicherry: Provided",
+    "new": "(e) Pondicherry; (f) Mizoram; (g) Arunachal Pradesh: Provided",
+    "src": "Constitution (Twenty-seventh Amendment) Act, 1971, s. 4(a)(i), w.e.f. 15-2-1972: after entry (e), \"(f) Mizoram; (g) Arunachal Pradesh:\" (Gazette text, sources/amendments); no note in the print for these entries. Where the Act inserts an entry after the last, the full stop or colon that ended the clause list becomes a semicolon, as the print reads."
+   },
+   {
+    "act": 27,
+    "sec": 4,
+    "date": 19720215,
+    "old": "Goa, Daman and Diu or Pondicherry, the President shall not",
+    "new": "Goa, Daman and Diu, Pondicherry or Mizoram, the President shall not",
+    "src": "Constitution (Twenty-seventh Amendment) Act, 1971, s. 4(a)(ii): in the proviso, \"Union territory of Goa, Daman and Diu, Pondicherry or Mizoram\" (Gazette text, sources/amendments)"
+   },
+   {
+    "act": 27,
+    "sec": 4,
+    "date": 19720215,
+    "old": "first meeting of the Legislature. (2)",
+    "new": "first meeting of the Legislature: Provided further that whenever the body functioning as a Legislature for the Union territory of Goa, Daman and Diu, Pondicherry or Mizoram is dissolved, or the functioning of that body as such Legislature remains suspended on account of any action taken under any such law as is referred to in clause (1) of article 239A, the President may, during the period of such dissolution or suspension, make regulations for the peace, progress and good government of that Union territory. (2)",
+    "src": "Constitution (Twenty-seventh Amendment) Act, 1971, s. 4(a)(iii): the further proviso inserted after the proviso (Gazette text, sources/amendments); print note 1 at the further proviso. The first proviso's full stop becomes a colon, as the print reads"
+   },
+   {
+    "act": 27,
+    "sec": 4,
+    "date": 19720215,
+    "old": "any existing law,",
+    "new": "any other law,",
+    "src": "Constitution (Twenty-seventh Amendment) Act, 1971, s. 4(b): for \"any existing law\", \"any other law\" (Gazette text, sources/amendments); print note 3"
+   },
+   {
+    "act": 0,
+    "sec": 4,
+    "date": 19731101,
+    "old": "(b) the Laccadive, Minicoy and Amindivi Islands;",
+    "new": "(b) Lakshadweep;",
+    "src": "Laccadive, Minicoy and Amindivi Islands (Alteration of Name) Act, 1973 (34 of 1973), s. 4: for entry (b), w.e.f. 1-11-1973 (print note 3)"
+   },
+   {
+    "act": 37,
+    "sec": 3,
+    "date": 19750503,
+    "old": "Pondicherry or Mizoram, the President shall not",
+    "new": "Pondicherry, Mizoram or Arunachal Pradesh, the President shall not",
+    "src": "Constitution (Thirty-seventh Amendment) Act, 1975, s. 3, in force on enactment, 3-5-1975: in both provisos, for \"Pondicherry or Mizoram\", \"Pondicherry, Mizoram or Arunachal Pradesh\" (Gazette text, sources/amendments); the print has no note"
+   },
+   {
+    "act": 37,
+    "sec": 3,
+    "date": 19750503,
+    "old": "Pondicherry or Mizoram is dissolved",
+    "new": "Pondicherry, Mizoram or Arunachal Pradesh is dissolved",
+    "src": "Constitution (Thirty-seventh Amendment) Act, 1975, s. 3: the same words in the further proviso (Gazette text, sources/amendments)"
+   },
+   {
+    "act": 0,
+    "sec": 39,
+    "date": 19870220,
+    "old": "(f) Mizoram;",
+    "new": "(f) * * *",
+    "src": "State of Mizoram Act, 1986 (34 of 1986), s. 39(c), w.e.f. 20-2-1987 (S.O. 72(E) of 11-2-1987), as enacted (Indian Kanoon's copy; the section was repealed by the Repealing and Amending Act, 2001): entry (f) omitted; print note 8"
+   },
+   {
+    "act": 0,
+    "sec": 39,
+    "date": 19870220,
+    "old": "Pondicherry, Mizoram or Arunachal Pradesh, the President",
+    "new": "Pondicherry or Arunachal Pradesh, the President",
+    "src": "State of Mizoram Act, 1986 (34 of 1986), s. 39(c), w.e.f. 20-2-1987 (S.O. 72(E) of 11-2-1987), as enacted (Indian Kanoon's copy; the section was repealed by the Repealing and Amending Act, 2001): in the provisos, the word \"Mizoram\" omitted (with its comma); the print has no note"
+   },
+   {
+    "act": 0,
+    "sec": 39,
+    "date": 19870220,
+    "old": "Pondicherry, Mizoram or Arunachal Pradesh is dissolved",
+    "new": "Pondicherry or Arunachal Pradesh is dissolved",
+    "src": "State of Mizoram Act, 1986 (34 of 1986), s. 39(c), w.e.f. 20-2-1987 (S.O. 72(E) of 11-2-1987), as enacted (Indian Kanoon's copy; the section was repealed by the Repealing and Amending Act, 2001): the same, in the further proviso"
+   },
+   {
+    "act": 0,
+    "sec": 42,
+    "date": 19870220,
+    "old": "(g) Arunachal Pradesh: Provided",
+    "new": "(g) * * * Provided",
+    "src": "State of Arunachal Pradesh Act, 1986 (69 of 1986), s. 42(c), w.e.f. 20-2-1987 (S.O. 74(E) of 11-2-1987), as enacted (Indian Kanoon's copy; repealed in 2001): entry (g) omitted; print note 9"
+   },
+   {
+    "act": 0,
+    "sec": 42,
+    "date": 19870220,
+    "old": "Goa, Daman and Diu, Pondicherry or Arunachal Pradesh, the President",
+    "new": "Goa, Daman and Diu or Pondicherry, the President",
+    "src": "State of Arunachal Pradesh Act, 1986 (69 of 1986), s. 42(c), w.e.f. 20-2-1987 (S.O. 74(E) of 11-2-1987), as enacted (Indian Kanoon's copy; repealed in 2001): in the provisos, for \"Pondicherry or Arunachal Pradesh\", \"or Pondicherry\" (the copy quotes the words without the comma before them, which the substitution must take to leave \"Goa, Daman and Diu or Pondicherry\"); the print has no note"
+   },
+   {
+    "act": 0,
+    "sec": 42,
+    "date": 19870220,
+    "old": "Goa, Daman and Diu, Pondicherry or Arunachal Pradesh is dissolved",
+    "new": "Goa, Daman and Diu or Pondicherry is dissolved",
+    "src": "State of Arunachal Pradesh Act, 1986 (69 of 1986), s. 42(c), w.e.f. 20-2-1987 (S.O. 74(E) of 11-2-1987), as enacted (Indian Kanoon's copy; repealed in 2001): the same, in the further proviso"
+   },
+   {
+    "act": 0,
+    "sec": 63,
+    "date": 19870530,
+    "old": "(d) Goa, Daman and Diu;",
+    "new": "(d) Daman and Diu;",
+    "src": "Goa, Daman and Diu Reorganisation Act, 1987 (18 of 1987), s. 63, w.e.f. 30-5-1987. The section was repealed in 2001 and its words are not in our sources, and the print has no note for these words: the change is the one difference between the text before (Arunachal Pradesh Act, 1986) and the print's text after; Goa became a State, and the Union territory of Daman and Diu had no Legislature"
+   },
+   {
+    "act": 0,
+    "sec": 63,
+    "date": 19870530,
+    "old": "Goa, Daman and Diu or Pondicherry, the President",
+    "new": "Pondicherry, the President",
+    "src": "Goa, Daman and Diu Reorganisation Act, 1987 (18 of 1987), s. 63, w.e.f. 30-5-1987. The section was repealed in 2001 and its words are not in our sources, and the print has no note for these words: the change is the one difference between the text before (Arunachal Pradesh Act, 1986) and the print's text after; Goa became a State, and the Union territory of Daman and Diu had no Legislature"
+   },
+   {
+    "act": 0,
+    "sec": 63,
+    "date": 19870530,
+    "old": "Goa, Daman and Diu or Pondicherry is dissolved",
+    "new": "Pondicherry is dissolved",
+    "src": "Goa, Daman and Diu Reorganisation Act, 1987 (18 of 1987), s. 63, w.e.f. 30-5-1987. The section was repealed in 2001 and its words are not in our sources, and the print has no note for these words: the change is the one difference between the text before (Arunachal Pradesh Act, 1986) and the print's text after; Goa became a State, and the Union territory of Daman and Diu had no Legislature"
+   },
+   {
+    "act": 0,
+    "sec": 4,
+    "date": 20061001,
+    "old": "(e) Pondicherry;",
+    "new": "(e) Puducherry;",
+    "src": "Pondicherry (Alteration of Name) Act, 2006 (44 of 2006), s. 4, w.e.f. 1-10-2006 (India Code's text); print note 7"
+   },
+   {
+    "act": 0,
+    "sec": 4,
+    "date": 20061001,
+    "old": "of Pondicherry, the President",
+    "new": "of Puducherry, the President",
+    "src": "Pondicherry (Alteration of Name) Act, 2006, s. 4; print note 7"
+   },
+   {
+    "act": 0,
+    "sec": 4,
+    "date": 20061001,
+    "old": "of Pondicherry is dissolved",
+    "new": "of Puducherry is dissolved",
+    "src": "Pondicherry (Alteration of Name) Act, 2006, s. 4; print note 2 at the further proviso"
+   },
+   {
+    "act": 0,
+    "sec": 4,
+    "date": 20200126,
+    "old": "(c) Dadra and Nagar Haveli; (d) Daman and Diu;",
+    "new": "(c) Dadra and Nagar Haveli and Daman and Diu; (d) ***;",
+    "src": "Dadra and Nagar Haveli and Daman and Diu (Merger of Union territories) Act, 2019 (44 of 2019), s. 4(i) substitutes entry (c) and s. 4(ii) omits entry (d), w.e.f. 26-1-2020 (print notes 4 and 5)"
+   }
+  ],
+  "base_fix": [
+   {
+    "was": "240. Power of President to make regulations for certain Union territories.—",
+    "is": "240. Creation or continuance of local Legislatures or Council of Advisers or Ministers.—",
+    "evidence": "the 1950 side note of the signed original (Wikisource transcription; tools/heading_1950.py)"
+   },
+   {
+    "was": "(a) a body whether nominated",
+    "is": "(a) a body, whether nominated",
+    "evidence": "the transcription's comma, which aligning to today's words dropped"
+   },
+   {
+    "was": "(2) any such law as is",
+    "is": "(2) Any such law as is",
+    "evidence": "the transcription's capital, which aligning to today's words swapped"
+   },
+   {
+    "was": "contains Any provision",
+    "is": "contains any provision",
+    "evidence": "the transcription's lower case, which aligning to today's words swapped"
+   }
+  ]
+ },
+ "S6_20A": {
+  "create": {
+   "act": 0,
+   "sec": 13,
+   "date": 19720216,
+   "src": "Government of Union Territories (Amendment) Act, 1971 (83 of 1971), s. 13: for paragraph 20A (the North-Eastern Areas (Reorganisation) Act, 1971's), paragraphs 20A, 20B and 20C substituted. The Act's words are not in our sources: these are the print's, which marks no change since. Dated 16-2-1972, as the print's notes at 20A, 20B, 20C and at Part III of paragraph 20's table give it; its note at paragraph 20 says 29-4-1972 (see docs/cannot-replay.md). The paragraphs still speak of the Union territory of Mizoram: they are spent transitional provisions, and the State of Mizoram Act, 1986, s. 39(f) does not touch them"
+  },
+  "steps": []
+ },
+ "S6_20B": {
+  "create": {
+   "act": 0,
+   "sec": 13,
+   "date": 19720216,
+   "src": "Government of Union Territories (Amendment) Act, 1971 (83 of 1971), s. 13: for paragraph 20A (the North-Eastern Areas (Reorganisation) Act, 1971's), paragraphs 20A, 20B and 20C substituted. The Act's words are not in our sources: these are the print's, which marks no change since. Dated 16-2-1972, as the print's notes at 20A, 20B, 20C and at Part III of paragraph 20's table give it; its note at paragraph 20 says 29-4-1972 (see docs/cannot-replay.md). The paragraphs still speak of the Union territory of Mizoram: they are spent transitional provisions, and the State of Mizoram Act, 1986, s. 39(f) does not touch them"
+  },
+  "steps": []
+ },
+ "S6_20C": {
+  "create": {
+   "act": 0,
+   "sec": 13,
+   "date": 19720216,
+   "src": "Government of Union Territories (Amendment) Act, 1971 (83 of 1971), s. 13: for paragraph 20A (the North-Eastern Areas (Reorganisation) Act, 1971's), paragraphs 20A, 20B and 20C substituted. The Act's words are not in our sources: these are the print's, which marks no change since. Dated 16-2-1972, as the print's notes at 20A, 20B, 20C and at Part III of paragraph 20's table give it; its note at paragraph 20 says 29-4-1972 (see docs/cannot-replay.md). The paragraphs still speak of the Union territory of Mizoram: they are spent transitional provisions, and the State of Mizoram Act, 1986, s. 39(f) does not touch them"
   },
   "steps": []
  }

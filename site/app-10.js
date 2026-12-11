@@ -7,6 +7,6 @@ function look(){const q=$('q').value.toLowerCase().trim();const L=(q?D.lookup.fi
   (x.st?`<p>${x.st} citations of the repealed criminal codes.</p>`:'')+
   (Object.keys(x.o).length?`<p>Old names: ${Object.entries(x.o).map(([k,v])=>`<span class="pill">${k} ×${v}</span>`).join('')}</p>`:'')+
   (x.fi.length?`<p>Fines: ${x.fi.map(f=>`<span class="pill">s.${f[1]} ₹${fmt(f[0])}${f[2]?' per day':''}</span>`).join('')}</p>`:'')+
-  (x.f.length?`<table><tr><th>Check</th><th>Where</th><th>Words</th><th></th></tr>${x.f.map(f=>`<tr><td>${f[0]}</td><td>s.${f[1]}</td><td class="q">${f[2]}</td><td>${f[3]=='proved'?'<span class="pill p">proved</span>':'<span class="pill">flag</span>'}</td></tr>`).join('')}</table>`:'')||'<p>Nothing found.</p>';
+  (x.f.length?`<table><tr><th>Check</th><th>Where</th><th>Words</th><th></th></tr>${x.f.map(f=>`<tr><td>${f[0]}</td><td>s.${f[1]}</td><td class="q">${f[2]}</td><td>${GL(f[0]=='wrong level word'?D.grades.wrongk[x.t+'|'+f[1]]:D.grades.flagkind[f[0]])}</td></tr>`).join('')}</table>`:'')||'<p>Nothing found.</p>';
   d.style.display='block'})}
 $('q').oninput=look;look();

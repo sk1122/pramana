@@ -8,4 +8,4 @@ $('stn').textContent=fmt(D.stale.n);$('sta').textContent=D.stale.acts;
   hov(S('circle',{cx:X(k),cy:248-bins[k]*3.3,r:1.5,fill:cols[d.c]},s),`<b>${d.a.replace(/-/g,' ').replace(/^the /,'').replace(/^./,c=>c.toUpperCase())}</b>, s.${d.s}<br>${d.r}`)});
  const names={ipc:'Indian Penal Code',crpc:'CrPC, 1973',iea:'Evidence Act',crpc1898:'CrPC, 1898'};let lx=40;
  for(const k in names){S('circle',{cx:lx,cy:14,r:5,fill:cols[k]},s);S('text',{x:lx+10,y:18,'font-size':13,fill:css('--ink')},s,names[k]);lx+=150}})();
-$('deadt').innerHTML+=D.stale.dead.map(d=>`<tr><td>${d.t}, s.${d.sec}</td><td class="q">${d.words}</td><td>${d.reason}</td></tr>`).join('');
+$('deadt').innerHTML+=D.stale.dead.map((d,i)=>`<tr><td>${d.t}, s.${d.sec} ${GL(D.grades.dead[i])}</td><td class="q">${d.words}</td><td>${d.reason}</td></tr>`).join('');

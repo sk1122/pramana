@@ -7,7 +7,7 @@ script splits it: the data goes to site/data.js and the script to site/app.js (l
 each page carries only its own sections. A few summary charts are added from the same data; nothing here computes a
 new finding. Each section keeps its line saying how sure it is.
 """
-import collections, html, json, math, os, re, sys
+import collections, html, json, math, os, re, subprocess, sys
 
 full_p, hb_p, out = sys.argv[1:4]
 src = open(full_p).read()
@@ -16,6 +16,27 @@ D = json.loads(src[i + 8:src.index("\n", i)].rstrip(";"))
 HB = json.load(open(hb_p))["articles"] if os.path.exists(hb_p) else {}
 CON_P = os.path.join(os.path.dirname(hb_p), "constitution.json")
 E = lambda x: html.escape(str(x))
+
+# --- how sure each finding is: graded from evidence by tools/grade_findings.py into data/finding-grades.json ---------
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+GR_P = os.path.join(ROOT, "data", "finding-grades.json")
+subprocess.run([sys.executable, os.path.join(ROOT, "tools", "grade_findings.py"), os.path.abspath(full_p), GR_P], check=True, cwd=ROOT)
+GR = json.load(open(GR_P))
+
+
+def glab_def(g):
+    return f'<span class="gr gr-{g}">{ {"p": "proved", "m": "proved of a model", "c": "checked by program", "r": "read"}[g]}</span>'
+
+
+def glab(key):
+    """The small label for a finding: its grade, with the theorem or script behind it on hover."""
+    f = GR["findings"][GR["labels"].get(key, key)]
+    return f'<span class="gr gr-{f["g"]}" title="{E(f["evidence"])}">{E(f["grade"])}</span>'
+
+
+# the rows the page's script draws carry their grade too: [grade code, evidence], in the order of the rows in D
+D["grades"] = {k: GR["rows"][k] for k in ("dead", "omitted", "wrong", "pending", "limits", "bills", "pmbc", "billrows", "fines")}
+D["grades"]["flagkind"], D["grades"]["wrongk"] = GR["flagkind"], GR["wrongk"]
 
 
 def fmt(n):
@@ -33,6 +54,25 @@ SECT = {m.group(1): m.group(0) for m in re.finditer(r'<section class="f" id="([\
 script = src[src.index("<script>", src.index("<footer")) + 8:src.rindex("</script>")]
 script = script.replace(script[script.index("const D="):script.index("\n", script.index("const D=")) + 1], "")
 # a section's element may be on another page: $ then gives a detached element, so every drawing runs harmlessly
+script = ("const GL=g=>g?`<span class=\"gr gr-${g[0]}\" title=\"${g[1].replace(/\"/g,'&quot;')}\">${{p:'proved',m:'proved of a model',c:'checked by program',r:'read'}[g[0]]}</span>`:'';\n" + script)
+for _old, _new in [
+        ("D.stale.dead.map(d=>`<tr><td>${d.t}, s.${d.sec}</td>", "D.stale.dead.map((d,i)=>`<tr><td>${d.t}, s.${d.sec} ${GL(D.grades.dead[i])}</td>"),
+        ("(wAll?D.wrong:D.wrong.slice(0,8)).map(w=>", "(wAll?D.wrong:D.wrong.slice(0,8)).map((w,i)=>"),
+        (r"<td>${w.r.replace(/^as worded it names [\w-]+ /,'names ')}</td>", r"<td>${w.r.replace(/^as worded it names [\w-]+ /,'names ')} ${GL(D.grades.wrong[i])}</td>"),
+        ('D.omitted_refs.map(r=>`<tr><td>${r.src}${r.path}</td><td class="q">${r.raw}</td><td class="red">article ${r.to}, deleted</td>',
+         'D.omitted_refs.map((r,i)=>`<tr><td>${r.src}${r.path}</td><td class="q">${r.raw}</td><td class="red">article ${r.to}, deleted ${GL(D.grades.omitted[i])}</td>'),
+        ("hov(r,`<b>${p.act} Amendment, ${p.year}</b><br>${p.note}`)", "hov(r,`<b>${p.act} Amendment, ${p.year}</b> ${GL(D.grades.pending[i])}<br>${p.note}`)"),
+        ("L.map(r=>`<tr><td>${r.art}</td>", "L.map((r,i)=>`<tr><td>${r.art}</td>"),
+        ("<td>${T[r.today]}</td></tr>`)", "<td>${T[r.today]} ${GL(D.grades.limits[i])}</td></tr>`)"),
+        ("${b.broken.map(x=>`<tr><td>${x.says}</td>", "${b.broken.map(x=>`<tr><td>${x.says} ${GL(D.grades.bills[b.n+'|'+x.id])}</td>"),
+        ("C.breaks.map(b=>`<tr><td>${b.bill}<br>", "C.breaks.map((b,i)=>`<tr><td>${b.bill} ${GL(D.grades.pmbc[i])}<br>"),
+        ("b.rows.slice(0,200).map(r=>", "b.rows.slice(0,200).map((r,i)=>"),
+        ("<td class=\"red\">not in the Act's text: to be read by a person</td>", "<td class=\"red\">not in the Act's text: to be read by a person ${GL(D.grades.billrows[i])}</td>"),
+        ("<td>${f.s}</td></tr>`).join('')", "<td>${f.s} ${GL(D.grades.fines[f.t+'|'+f.s+'|'+f.r])}</td></tr>`).join('')"),
+        ("${f[3]=='proved'?'<span class=\"pill p\">proved</span>':'<span class=\"pill\">flag</span>'}",
+         "${GL(f[0]=='wrong level word'?D.grades.wrongk[x.t+'|'+f[1]]:D.grades.flagkind[f[0]])}")]:
+    assert script.count(_old) == 1, _old
+    script = script.replace(_old, _new)
 script = script.replace("const $=id=>document.getElementById(id)", "const $=id=>document.getElementById(id)||Object.assign(document.createElement('div'),{value:'',checked:false})", 1)
 FOOT = re.search(r"<footer>.*?</footer>", src, re.S).group(0)
 PIECES0 = [x for x in re.split(r"\n(?=// )", script) if x.strip()]
@@ -139,6 +179,9 @@ details.how .proof{margin-top:6px}
 .proof{border-left-color:var(--rule)}.proof code{color:var(--blue)}
 .badge{border-radius:4px}.b-proved{background:var(--blue);color:var(--paper)}.b-mixed{border-color:var(--blue);color:var(--blue)}.b-read{border-color:var(--gold);color:var(--gold)}
 .card{border-radius:6px}
+.gr{display:inline-block;font:600 11px/1.6 -apple-system,system-ui,sans-serif;letter-spacing:.02em;padding:0 6px;border:1px solid;border-radius:3px;margin-left:6px;vertical-align:middle;white-space:nowrap;text-transform:none}
+.gr-p{background:var(--blue);border-color:var(--blue);color:var(--paper)}.gr-m{border-color:var(--blue);color:var(--blue)}
+.gr-c{border-color:var(--teal);color:var(--teal)}.gr-r{border-color:var(--gold);color:var(--gold)}
 details.case{border-top:1px solid var(--rule);margin:0;padding:14px 0;max-width:860px}
 details.case summary{cursor:pointer;font:600 16px -apple-system,system-ui,sans-serif;list-style:none}
 details.case summary::-webkit-details-marker{display:none}
@@ -313,10 +356,34 @@ def table(head, rows):
             + "".join("<tr>" + "".join(f"<td>{c}</td>" for c in r) + "</tr>" for r in rows) + "</table>")
 
 
-def block(sid, kicker, h, lede, inner, mean, sure, proved=False):
+def block(sid, kicker, h, lede, inner, mean, sure, proved=False, grade=None):
     b = '<span class="badge b-proved">Proved in Lean</span>' if proved else '<span class="badge b-read">Read by our scripts, not proved</span>'
+    b += glab(grade) if grade else ""
     return (f'<section class="f" id="{sid}"><div class="kicker">{E(kicker)}{b}</div><h2>{E(h)}</h2><p class="lede">{lede}</p>{inner}'
             f'<p class="mean"><b>What this means:</b> {mean}</p><p class="proof">{sure}</p></section>')
+
+
+SECT_GRADE = {"bills": "bill132", "limits": "lapse1980", "pending": "pending", "codes": "codes", "checked": "checkedpair", "refs": "omitted",
+              "names": "oldnames", "fines": "finesmall", "power": "actpowers", "pmb": "pmbnone", "flags": "flags"}
+SUB_GRADE = [("bills", '<h3 class="sub">Half a seat', "halfseats"), ("bills", '<h3 class="sub">Twenty-nine days in every thirty', "custody"),
+             ("bills", '<h3 class="sub">No House gets five years again', "unexpired"), ("bills", '<h3 class="sub">The raise that leaves you poorer', "cess"),
+             ("checked", "<h4>Company Secretaries Act, 1980", "compsec"), ("checked", "<h4>Constitution, Sixth Schedule, paragraph 20BA", "sixth20ba")]
+
+
+def graded(sid, h):
+    """Put the grade label at the end of the section's kicker (not in its h2, which the search index reads)."""
+    if sid in SECT_GRADE:
+        k = h.index('<div class="kicker">')
+        e = h.index("</div>", k)
+        h = h[:e] + glab(SECT_GRADE[sid]) + h[e:]
+    for s_, head, key in SUB_GRADE:
+        if s_ == sid:
+            assert head in h, head
+            h = h.replace(head, head + glab(key), 1)
+    return h
+
+
+SECT = {k: graded(k, v) for k, v in SECT.items()}
 
 
 def sections(ids):
@@ -414,7 +481,7 @@ amend_block = block(
                   + bars([(amendment(a) + when(a), n, "") for a, n in by_act.most_common(10) if a], color="teal") if by_act else ""),
     "a handful of Amendments did most of the work: the Seventh (1956) redrew the States, the Forty-second (1977) rewrote much of the text "
     "during the Emergency, and the Ninth Schedule grew in large batches.",
-    "Proved in <code>IndiaLaw.Replay1950</code>: each history is replayed step by step and ends in today's official text.", proved=True)
+    "Proved in <code>IndiaLaw.Replay1950</code>: each history is replayed step by step and ends in today's official text.", proved=True, grade="replayed")
 
 # --- Bills: the Members' Bills, in charts --------------------------------------------------------------------------
 P, C = D.get("pmb") or {}, D.get("pmbc") or {}
@@ -447,7 +514,7 @@ if P:
         "pmb", "Private Members' Bills", f"{fmt(P['constitution'])} Members' Bills tried to amend the Constitution. None became law.",
         f"Any MP may bring a Bill. Of {fmt(P['total'])} Private Members' Bills since 1952, {len(P['law'])} became Acts, the last in {last}.",
         inner, f"these Bills rarely pass, but they show what MPs want changed, and many more are brought now: {grow}.",
-        "Counts from sansad.in's records; each rule a Bill would end is proved in <code>Bills.Members</code> by applying the Bill to today's text.")
+        "Counts from sansad.in's records; each rule a Bill would end is proved in <code>Bills.Members</code> by applying the Bill to today's text.", grade="pmbnone")
 
 # --- States ------------------------------------------------------------------------------------------------------
 S = D.get("states") or {"total": {}, "by": []}
@@ -464,7 +531,7 @@ if by:
         bars(sorted(((n, pc(v["old_code_acts"], v["acts"]), f"({fmt(v['old_code_acts'])} of {fmt(v['acts'])})") for n, v in by), key=lambda r: -r[1]),
              fmtv=lambda v: f"{v:g}%", maxv=100),
         "most of these citations probably still work, but a reader must find the matching section of the new code, and where there is none the citation points at nothing.",
-        "Citations found by reading each Act's text from India Code.")
+        "Citations found by reading each Act's text from India Code.", grade="states-codes")
     state_body += block(
         "st-names", "Old names and small fines", "Names that are gone, and fines of ₹100 or less",
         "States and offices are renamed; fines are fixed in rupees. Neither changes in an Act until the Act is amended.",
@@ -473,7 +540,7 @@ if by:
         + '</div><div><h3 class="sub">Fines of ₹100 or less</h3>' + bars(sorted(((n, v["small_fines"], "") for n, v in by), key=lambda r: -r[1]), color="blue")
         + "</div></div>",
         "the law still works, but it is harder to read, and a ₹100 fine set long ago no longer deters.",
-        "Names and amounts read from each Act's text.")
+        "Names and amounts read from each Act's text.", grade="states-names")
     state_body += block(
         "states", "Every State and Union territory read so far", "The whole table",
         "Acts come from India Code, the Government's official collection. The download is still running; more States will appear.",
@@ -608,15 +675,17 @@ HEAD.append(("var(--gold)", "₹2", "Fines Parliament set and never raised.",
              "These are the most a court may fine, word for word from Acts India Code prints today.",
              fine_svg(), "IndiaLaw.Acts.Fines", "laws.html#fines", "the words stand in the section; Lean reads the amount"))
 
+HEADKEY = {"IndiaLaw.Cases.Cess.rounded_poorer": "cess", "IndiaLaw.Constitution.Sunsets": "sunsets",
+           "IndiaLaw.Constitution.Sunsets.a334_1_45_revived": "lapse1980", "IndiaLaw.Constitution.Bills": "bill132", "IndiaLaw.Acts.Fines": "fine2"}
 headline = '<div class="heads">' + "".join(
-    f'<a class="head" href="{u}" style="--c:{c}"><div class="hk"><span class="badge b-proved">Proved in Lean</span><code>{E(thm)}</code></div>'
+    f'<a class="head" href="{u}" style="--c:{c}"><div class="hk">{glab(HEADKEY[thm])}<code>{E(thm)}</code></div>'
     f'<div class="hn">{E(n)}</div><h3>{E(h)}</h3><p>{E(t)}</p>{v}<div class="hs">{E(sure)}</div></a>'
     for c, n, h, t, v, thm, u, sure in HEAD) + "</div>"
-also = [
-    ("laws.html#codes", f"The old criminal codes are cited {fmt(st.get('n', 0))} times in central Acts; {len({(d['t'], d['sec']) for d in st.get('dead', [])})} citations point at nothing the new codes have"),
-    ("bills.html#pmb", f"{fmt(P.get('constitution', 0))} Members' Bills tried to amend the Constitution; none became law"),
-    ("constitution.html#pending", "Parts of Amendments passed decades ago were never brought into force"),
-    ("states.html", f"{fmt(t.get('old_code_acts', 0))} of {fmt(t.get('acts', 0))} State Acts read so far still name the old codes"),
+also = [  # (link, words, grade key)
+    ("laws.html#codes", f"The old criminal codes are cited {fmt(st.get('n', 0))} times in central Acts; {len({(d['t'], d['sec']) for d in st.get('dead', [])})} citations point at nothing the new codes have", "codes"),
+    ("bills.html#pmb", f"{fmt(P.get('constitution', 0))} Members' Bills tried to amend the Constitution; none became law", "pmbnone"),
+    ("constitution.html#pending", "Parts of Amendments passed decades ago were never brought into force", "pending"),
+    ("states.html", f"{fmt(t.get('old_code_acts', 0))} of {fmt(t.get('acts', 0))} State Acts read so far still name the old codes", "states-codes"),
 ]
 YS = [[y, year_n.get(y, 0)] for y in range(1950, 2027)]
 story = ('<div class="story"><div class="slab"><b id="sy">1950</b><span id="sc">0 changes</span>'
@@ -634,17 +703,17 @@ STORY_JS = "const YS=" + json.dumps(YS) + r""";
  document.getElementById('sp').onclick=play;new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){play();o.disconnect()}}).observe(sv)})();"""
 home = ('<section class="f"><div class="kicker">What Lean proves</div><h2>Five things the law says that most people would not believe</h2>' + headline + "</section>"
         + '<div class="nums" id="nums"></div>' + story + tile_html
-        + '<section class="f"><div class="kicker">Also found, by reading the text</div><h2>Read by our scripts; not yet theorems</h2><ol class="finds">'
-        + "".join(f'<li><span><a href="{u}">{E(h)}</a></span></li>' for u, h in also) + "</ol></section>")
+        + '<section class="f"><div class="kicker">Also found</div><h2>More findings, each marked with how it was found</h2><ol class="finds">'
+        + "".join(f'<li><span><a href="{u}">{E(h)}</a>{glab(g)}</span></li>' for u, h, g in also) + "</ol></section>")
 
 # --- each page opens with its findings as cards; the sections behind them fold away until asked for ------------------
 BASIS = {"proved": ("b-proved", "Proved in Lean"), "part": ("b-mixed", "Part proved in Lean"), "read": ("b-read", "Read from the official text"), "test": ("b-mixed", "A test of the checker")}
 
 
 def cards(title, items):
-    out = "".join(f'<a class="head" href="#{u}"><div class="hk"><span class="badge {BASIS[b][0]}">{BASIS[b][1]}</span></div>'
+    out = "".join(f'<a class="head" href="#{u}"><div class="hk">' + (glab(g[0]) if g else f'<span class="badge {BASIS[b][0]}">{BASIS[b][1]}</span>') + '</div>'
                   f'<div class="hn">{n}</div><h3>{E(h)}</h3><p>{t}</p>{v}<div class="hs">See the data</div></a>'
-                  for n, h, t, v, b, u in items)
+                  for n, h, t, v, b, u, *g in items)
     title = title.replace("{n}", words(len(items)))
     return (f'<section class="f ins"><div class="kicker">What we found</div><h2>{E(title)}</h2><div class="heads">{out}</div></section>'
             '<div class="fullhead"><h2>All the data</h2><p>Each section below holds the charts, tables and tools behind these findings. Open any of them.</p></div>')
@@ -667,17 +736,17 @@ pw = [(k, ser[k]["may"][0][1], ser[k]["may"][-1][1]) for k in ("President", "Par
 con_ins = cards("The Constitution, in {n} findings", [
     (f"{fmt(nchg)}", "changes since 1950, each one replayed",
      f"Lean starts from the text of 26 January 1950 and applies every Amendment in turn, reaching today's official text for {fmt(nprov)} provisions. "
-     "Two years stand out: 1956, when the States were redrawn, and 1977, the Emergency.", year_svg(), "proved", "amend"),
+     "Two years stand out: 1956, when the States were redrawn, and 1977, the Emergency.", year_svg(), "proved", "amend", "replayed"),
     (f"{pw[0][1]} → {pw[0][2]}" if pw else "", f"The President's powers grew from {pw[0][1]} to {pw[0][2]}" if pw else "",
      "Counting the places where the text says the President “may” act, in 1950 and today. Parliament and the State Legislatures grew too.",
-     pair_bars(pw), "part", "powers"),
+     pair_bars(pw), "part", "powers", "presidentpowers"),
     (f"{len(stands)}", "deadlines that ran out in the 1950s and 60s are still in the text",
      f"The 1950 text set {len(D.get('limits', []))} time limits. Most expired long ago, yet {len(stands)} of the clauses still stand, word for word.",
-     "", "proved", "limits"),
+     "", "proved", "limits", "limits"),
     (f"{len({x['to'] for x in om})}", "articles the Constitution still cites, though they are gone",
-     "Articles " + ", ".join(sorted({x['src'] for x in om})) + " still refer to articles that were omitted.", "", "proved", "refs"),
+     "Articles " + ", ".join(sorted({x['src'] for x in om})) + " still refer to articles that were omitted.", "", "proved", "refs", "omitted"),
     (f"{len(pend)}", "changes passed in 1976 and 1978, never brought into force",
-     f"Parts of the 42nd and 44th Amendments touching {len({x['art'] for x in pend})} articles were never brought into force.", "", "read", "pending"),
+     f"Parts of the 42nd and 44th Amendments touching {len({x['art'] for x in pend})} articles were never brought into force.", "", "read", "pending", "pending"),
 ])
 
 # Bills
@@ -688,20 +757,20 @@ if "132" in bl:
     bill_items.append((f"{len(bl['132']['broken'])} of {NT}", "rules of today's Constitution the passed seat Bill would end",
                        "The 132nd Amendment Bill, passed by both Houses on 1 and 3 December 2026, applied word for word to the official text. "
                        + (f"The 131st, rejected in April, would have ended {len(bl['131']['broken'])}." if "131" in bl else ""),
-                       dots_svg(len(bl["132"]["broken"]), NT), "proved", "bills"))
+                       dots_svg(len(bl["132"]["broken"]), NT), "proved", "bills", "bill132"))
 if P:
     bill_items.append((fmt(P["constitution"]), "Members' Bills tried to amend the Constitution. None passed.",
                        f"Of {fmt(P['total'])} Private Members' Bills since 1952, {len(P['law'])} became Acts, the last in {last}.",
                        bars([(k.capitalize() if k != "not given" else "Not recorded", v, "") for k, v in P["constitution_by_status"][:4]], color="blue"),
-                       "read", "pmb"))
+                       "read", "pmb", "pmbnone"))
 if C:
     bill_items.append((str(C["counts"].get("breaks an invariant", 0)), "Members' Bills would end a rule the Constitution has today",
                        f"We applied {fmt(C['counts'].get('applies', 0))} of them to today's text. Article {C['most_asked'][0][0]} is the one MPs most try to change.",
-                       "", "proved", "pmb"))
+                       "", "proved", "pmb", "pmbbreaks"))
 if bc:
     bill_items.append((fmt(bc.get("new words not in today's India Code text", 0)), "amendments whose new words are not in today's official text",
                        f"For {fmt(bc.get('new words stand', 0))} changes made by amending Bills, the new words stand in India Code. For these, they do not.",
-                       "", "read", "allbills"))
+                       "", "read", "allbills", "billnewwords"))
 bill_ins = cards("Bills, in {n} findings", bill_items)
 
 # Central laws
@@ -714,17 +783,17 @@ laws_ins = cards("Central law, in {n} findings", [
     (fmt(st.get("n", 0)), "citations of the criminal codes replaced in 2024",
      f"In {fmt(st.get('acts', 0))} central Acts. The General Clauses Act carries most of them over to the new codes; "
      f"{len({(d['t'], d['sec']) for d in st.get('dead', [])})} provisions point at something the new codes do not have.",
-     bars([(lab.get(k, k), v, "") for k, v in cc.most_common()], color="blue"), "part", "codes"),
+     bars([(lab.get(k, k), v, "") for k, v in cc.most_common()], color="blue"), "part", "codes", "codes"),
     ("2", "provisions in force point at law that does not exist",
      "The Company Secretaries Act cites sections never brought into force, and the Sixth Schedule cites a sub-paragraph Assam never had.",
-     "", "proved", "checked"),
+     "", "proved", "checked", "checkedpair"),
     ("₹2", "the smallest fine in central law",
-     f"{len(small)} offences carry a fine of ₹100 or less, set by Parliament decades ago and never raised.", fine_svg(), "part", "fines"),
+     f"{len(small)} offences carry a fine of ₹100 or less, set by Parliament decades ago and never raised.", fine_svg(), "part", "fines", "finesmall"),
     (fmt(ap[0][1]) if ap else "", "powers held by the Central Government",
-     f"More than any other holder. Next come a “person” ({fmt(ap[1][1])}) and the courts ({fmt(ap[2][1])})." if len(ap) > 2 else "", bars([(k[:1].upper() + k[1:], v, "") for k, v in ap], color="blue"), "part", "power"),
+     f"More than any other holder. Next come a “person” ({fmt(ap[1][1])}) and the courts ({fmt(ap[2][1])})." if len(ap) > 2 else "", bars([(k[:1].upper() + k[1:], v, "") for k, v in ap], color="blue"), "part", "power", "actpowers"),
     (fmt(old0.get("n", 0)), f"places that still say “{E(old0.get('was', ''))}”",
      f"In {fmt(old0.get('acts', 0))} Acts, though it became {E(old0.get('now', ''))} in {old0.get('since', '')}. "
-     f"Across central law, {fmt(D.get('old_total', 0))} uses of names that are gone.", "", "read", "names"),
+     f"Across central law, {fmt(D.get('old_total', 0))} uses of names that are gone.", "", "read", "names", "oldnames"),
 ])
 
 # States
@@ -732,19 +801,34 @@ stop = sorted(((n, pc(v["old_code_acts"], v["acts"]), "") for n, v in by if v["a
 states_ins = cards("State law, in {n} findings", [
     (fmt(t.get("old_code_acts", 0)), f"of {fmt(t.get('acts', 0))} State Acts still name the old criminal codes",
      "Whether those citations still work depends on each State's own General Clauses Act, which we have not yet checked. The States with most:",
-     bars(stop, fmtv=lambda v: f"{v:g}%", maxv=100), "read", "st-codes"),
-    (fmt(t.get("old_names", 0)), "uses of names of States and offices that are gone", "Across the State Acts read so far.", "", "read", "st-names"),
-    (fmt(t.get("small_fines", 0)), "State offences with a fine of ₹100 or less", f"In {len(by)} States and Union territories read so far.", "", "read", "st-names"),
+     bars(stop, fmtv=lambda v: f"{v:g}%", maxv=100), "read", "st-codes", "states-codes"),
+    (fmt(t.get("old_names", 0)), "uses of names of States and offices that are gone", "Across the State Acts read so far.", "", "read", "st-names", "states-names"),
+    (fmt(t.get("small_fines", 0)), "State offences with a fine of ₹100 or less", f"In {len(by)} States and Union territories read so far.", "", "read", "st-names", "states-fines"),
 ]) if by else ""
 
 # How sure
 method_ins = cards("How sure, in {n} numbers", [
     (fmt(D.get("theorems", 0)), "theorems, each checked by the Lean kernel",
-     "Every finding marked “Proved in Lean” on this site rests on them.", "", "proved", "trust"),
+     "Every finding labelled “proved” or “proved of a model” on this site rests on them.", "", "proved", "trust"),
     (f"{fmt(D.get('mutants', 0))} / {D.get('survivors', 0)}", "times we damaged the text on purpose, and times the checker missed it",
      "We altered the copy of the law that Lean reads, again and again, to see whether the proofs would notice. Every time, a proof failed.", "", "test", "trust"),
     (fmt(D.get("refs_ok", 0)), "cross-references proved to point at a provision that exists", f"Across {fmt(D.get('acts', 0))} central Acts.", "", "proved", "trust"),
 ])
+
+GC, FC = GR["counts"], collections.Counter()
+for k_, n_ in GR["flag_counts"].items():
+    FC[k_.rsplit(": ", 1)[1]] += n_
+grades_sec = (
+    '<section class="f" id="grades"><div class="kicker">Four grades</div><h2>How each finding was found</h2>'
+    '<p class="lede">Every finding on this site carries one of four labels. ' + glab_def("p") + ': a Lean theorem states the fault itself, about the '
+    'words of the law as we hold them. ' + glab_def("m") + ': a theorem proves it of a model of a rule that we wrote by hand, not of the words. '
+    + glab_def("c") + ': a Python check over the official text found it, and no theorem states it. ' + glab_def("r") + ': found by reading, '
+    'with no mechanical check. Hover over a label to see the theorem or script behind it.</p>'
+    + bars([(n_, GC.get(n_, 0), "") for n_ in ("proved", "proved of a model", "checked by program", "read")], color="blue")
+    + f'<p class="proof">{fmt(sum(GC.values()))} findings, graded by <code>tools/grade_findings.py</code> into <code>data/finding-grades.json</code>, '
+      f'which names the theorem or script for each. The {fmt(sum(FC.values()))} flags of the fixed checks are not findings and are counted apart: '
+    + ", ".join(f"{fmt(v)} {k}" for k, v in FC.most_common()) + ".</p></section>")
+PAGEOF["grades"] = "method.html"
 
 # --- site-wide search: every section heading on every page, every Act, every replayed provision ---------------------
 def search_index(pages):
@@ -787,7 +871,7 @@ W("laws.html", shell("laws.html", "Central laws", "केंद्रीय क�
 W("states.html", shell("states.html", "States", "राज्य", "The laws of India's States",
                        "Each State and Union territory makes its own laws. We read them with the same checks as Parliament's.", states_ins + state_body))
 W("method.html", shell("method.html", "How sure", "पद्धति", "How sure we are, and how it works",
-                       "What Lean proves, what our scripts only read, and how we test the checker itself.", method_ins + sections(["trust"])))
+                       "What Lean proves, what our scripts only read, and how we test the checker itself.", method_ins + grades_sec + sections(["trust"])))
 for f_, ks in PAGE_KEYS.items():
     W("data-" + f_.replace(".html", ".js"), "const D=" + json.dumps({k: (D[k] if sub is None else {x: D[k][x] for x in sub if x in D[k]}) for k, sub in ks.items()},
                                                                    ensure_ascii=False, separators=(",", ":")) + ";\n")

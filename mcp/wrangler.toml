@@ -1,0 +1,18 @@
+name = "pramana-mcp"
+main = "src/index.ts"
+compatibility_date = "2025-11-01"
+
+# The data is read only through the ASSETS binding: the worker runs first for every path, so no file is served directly.
+[assets]
+directory = "./data"
+binding = "ASSETS"
+run_worker_first = true
+
+# Create with: wrangler kv namespace create KEYS / USAGE, then put the ids here.
+[[kv_namespaces]]
+binding = "KEYS"
+id = "6ec5d9ed496b4ad382d23896e415e60a"
+
+[[kv_namespaces]]
+binding = "USAGE"
+id = "45605418a7934787bc2864cba60afd7d"
