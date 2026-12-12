@@ -8,6 +8,7 @@ Every record carries where it came from and how far it is checked, so the server
   gazette-enacted  parsed from the Gazette print as enacted; later amendments not yet applied
   cbic           parsed from CBIC's tax information portal (taxinformation.cbic.gov.in); references checked
   copy           parsed from lexifina/india-law's copy of India Code; not yet compared with India Code's own PDF
+  state          a State or UT Act, sections as found in the State's published text; not checked by proof
   read           an old-to-new successor read by hand (data/concordance/checked.tsv)
   text-match     an old-to-new successor proposed by comparing texts; not read by hand
 
@@ -324,6 +325,78 @@ W("concordance.json", conc)
 # --- BNSS First Schedule: how each BNS offence is classified
 s1 = json.load(open(B / "bnss-schedule1.json"))
 W("schedule1.json", {"source": s1.get("source"), "basis": "gazette", "part1": s1["part1"], "part2": s1["part2"]})
+
+
+# --- State and Union territory Acts (build/states/<state>/json): sections as found in the State's published text.
+STATE_BASIS_NOTE = "state"
+for st in sorted(d.name for d in (B / "states").iterdir() if (d / "json").is_dir()) if (B / "states").exists() else []:
+    stname = " ".join(w if w in ("and", "of") else w.capitalize() for w in st.split("-"))
+    for f in sorted((B / "states" / st / "json").glob("*.json")):
+        a = json.load(open(f))
+        if not a.get("sections"):
+            continue
+        aid = f"state-{st}--{a['id']}"
+        nm = re.sub(r"\s+", " ", a["act"]).strip()
+        if " " not in nm and "-" in nm:  # a file name, e.g. The-Court-Fees-Bihar-Amendment-Act-2008
+            nm = re.sub(r"\s(\d{4})$", r", \1", nm.replace("-", " "))
+            nm = re.sub(r"\bAmendment Act\b", "(Amendment) Act", nm)
+        def _w(w):
+            core = re.sub(r"[^A-Za-z]", "", w)
+            if core.isupper() and 1 < len(core) <= 4 and core not in ("ACT", "AND", "THE", "FOR", "OF", "IN", "ON", "TO"):
+                return w
+            return re.sub(r"[A-Za-z]+", lambda m: m.group(0).capitalize(), w)
+        nm = " ".join(_w(w) for w in nm.split())
+        nm = re.sub(r"(?<!^)\b(And|Of|The|For|In|On|To)\b", lambda m: m.group(1).lower(), nm)
+        nm = re.sub(r"\b(\d{4})\.?,\s*\1$", r"\1", nm).rstrip(".")
+        nm = re.sub(r"^The ", "The ", nm)
+        secs = [{"num": str(x["num"]), "heading": (x.get("heading") or "").rstrip("."), "text": plain(x.get("text") or ""),
+                 "omitted": False, "subs": []} for x in a["sections"]]
+        W(f"act/{aid}.json", {"id": aid, "name": nm, "act_no": a.get("act_no", ""), "basis": "state", "state": stname,
+                              "source": "the State's published text, via India Code", "sections": secs})
+        index.append({"id": aid, "name": nm, "year": year_of(nm), "basis": "state", "in_force": True, "sections": len(secs),
+                      "aliases": [], "state": stname})
+
+# --- cross-references inside and between Acts (build/corpus-refs.json, each checked against the Act it points to)
+_names = {}
+for a in index:
+    if a["basis"] in ("state", "repealed-act"):
+        continue
+    for nmx in [a["name"]] + a.get("aliases", []):
+        _names[re.sub(r"[^a-z0-9]+", " ", nmx.lower().replace("the ", " ")).strip()] = a["id"]
+def _ext(nmx):
+    return _names.get(re.sub(r"[^a-z0-9]+", " ", (nmx or "").lower().replace("the ", " ")).strip())
+REFS = {}
+if (B / "corpus-refs.json").exists():
+    for r in json.load(open(B / "corpus-refs.json")):
+        if r["kind"] in ("self", "chapter"):
+            continue
+        to_act = r["dst_act"] or (_ext(r["external"]) if r["kind"] == "external" else None)
+        o = {"from_path": r["src_path"], "raw": r["raw"][:200], "kind": r["kind"], "to_act": to_act, "to_section": str(r["dst"]) if r["dst"] is not None else None,
+             "to_path": r["dst_path"] or "", "ok": r["ok"]}
+        if r["kind"] == "external" and not to_act:
+            o["to_act_name"] = r["external"]
+        REFS.setdefault(r["src_act"], {"out": {}, "in": {}})["out"].setdefault(str(r["src"]), []).append(o)
+        if to_act and r["dst"] is not None:
+            REFS.setdefault(to_act, {"out": {}, "in": {}})["in"].setdefault(str(r["dst"]), []).append(
+                {"from_act": r["src_act"], "from_section": str(r["src"]), "from_path": r["src_path"], "to_path": r["dst_path"] or "", "raw": r["raw"][:200]})
+    for k, v in REFS.items():
+        W(f"refs/{k}.json", v)
+
+# --- Bills: amending Bills checked instruction by instruction against the Act they amend, and pending Constitution Bills
+bills = {"amending": {}, "constitution": [], "about": "Amending Bills since 1952 whose text was read against today's India Code text "
+         "(tools/bill_check.py), and Constitution Amendment Bills applied word for word to the Constitution. Not every Bill is here."}
+if (B / "bill-checks.json").exists():
+    bc = json.load(open(B / "bill-checks.json"))
+    bills["listed"] = bc.get("listed")
+    for b in bc["bills"]:
+        if b.get("act_id"):
+            bills["amending"].setdefault(b["act_id"], []).append({k: b.get(k) for k in ("bill", "year", "house", "number", "status", "enacted", "act_no")} |
+                {"instructions": [{x: i.get(x) for x in ("sec", "op", "old", "new", "result")} for i in b.get("instructions", [])]})
+_bj = ROOT / "site" / "data-bills.js"
+if _bj.exists():
+    _d = json.loads(_bj.read_text().split("=", 1)[1].rstrip().rstrip(";"))
+    bills["constitution"] = [{k: b.get(k) for k in ("n", "title", "status", "arts", "broken")} for b in _d.get("bills", [])]
+W("bills.json", bills)
 
 # --- full-text index, sharded by the first two letters of a word so the server loads only what a query needs.
 # Postings point into headings.json (one entry per section), so every section with text is listed there.

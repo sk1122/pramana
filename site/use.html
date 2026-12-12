@@ -167,9 +167,87 @@ section.fold{padding-bottom:4px}section.fold:before{margin-bottom:18px}section.f
 button.open{background:none;border:1px solid var(--saffron);color:var(--saffron);border-radius:6px;padding:4px 12px;font-size:14px;cursor:pointer;margin:4px 0 12px}
 @media (max-width:860px){.tiles{grid-template-columns:1fr 1fr}.arch{opacity:.35}}
 @media (max-width:560px){header.top{position:static}header.top nav a{padding:5px 8px}.arch{display:none}.phero{min-height:0}.tiles{grid-template-columns:1fr}.phero h1{font-size:31px}.bars .r{grid-template-columns:1fr 80px}.bars .t{grid-column:1/3;order:3}}
+
+button.askbtn{align-self:center;background:var(--ink);color:var(--paper);border:0;border-radius:6px;padding:6px 12px;font-size:13px;font-weight:600;cursor:pointer;margin-left:14px;white-space:nowrap}
+button.askbtn:active{transform:scale(.98)}
+@media (max-width:1240px) and (min-width:901px){header.top .wrap{gap:18px!important}header.top .nm small{display:none}.sbox input{width:150px!important}button.askbtn{margin-left:0}}
+@media (max-width:900px){button.askbtn{order:1;margin-left:auto}button.askbtn+button.theme{margin-left:8px!important}}
+:root{--chatw:min(520px,100vw)}
+@media (min-width:1560px){:root{--chatw:clamp(420px,34vw,540px)}html.chat-open body{padding-right:var(--chatw)}body{transition:padding-right .32s cubic-bezier(.16,1,.3,1)}html.chat-open header.top .wrap{gap:18px!important}html.chat-open header.top .nm small{display:none}html.chat-open .sbox input{width:150px!important}}
+.chatbk{position:fixed;inset:0;background:rgb(20 24 42 / .32);opacity:0;pointer-events:none;transition:opacity .25s;z-index:39}
+@media (max-width:1559px){html.chat-open .chatbk{opacity:1;pointer-events:auto}}
+.chatp{position:fixed;top:0;right:0;height:100dvh;width:var(--chatw);background:var(--paper);border-left:1px solid var(--rule);
+ display:grid;grid-template-rows:auto 1fr auto;z-index:40;transform:translateX(102%);transition:transform .32s cubic-bezier(.16,1,.3,1);visibility:hidden}
+html.chat-open .chatp{transform:none;visibility:visible}
+@media (max-width:1559px){.chatp{box-shadow:-24px 0 60px rgb(20 24 42 / .18)}}
+@media (prefers-reduced-motion:reduce){.chatp,body,.chatbk{transition:none}}
+.chatp .ch{display:flex;align-items:center;gap:6px;padding:12px 14px 12px 20px;border-bottom:1px solid var(--rule)}
+.chatp .ch .t{margin-right:auto;line-height:1.2}
+.chatp .ch .t b{display:block;font:600 17px "Iowan Old Style",Palatino,Georgia,serif;color:var(--ink)}
+.chatp .ch .t small{font-size:12px;color:var(--soft)}
+.chatp .qb{background:none;border:0;color:var(--soft);border-radius:6px;padding:6px 9px;font:inherit;font-size:13px;cursor:pointer}
+.chatp .qb:hover{background:var(--card);color:var(--ink)}
+.chatp .qb.x{font-size:20px;line-height:1;padding:4px 9px}
+.chatp .cl{overflow-y:auto;padding:20px 20px 8px;display:flex;flex-direction:column;gap:18px;overscroll-behavior:contain;scroll-behavior:smooth}
+.chatp .m{font-size:15px;line-height:1.62;color:var(--ink);overflow-wrap:anywhere}
+.chatp .m.u{align-self:flex-end;max-width:85%;background:var(--card);border:1px solid var(--rule);border-radius:12px 12px 4px 12px;padding:9px 13px;white-space:pre-wrap}
+.chatp .m.a{padding:0 2px}
+.chatp .m.a p{margin:0 0 10px}.chatp .m.a p:last-child{margin-bottom:0}
+.chatp .m.a h4{font:600 13px/1.3 system-ui,sans-serif;letter-spacing:.02em;color:var(--soft);margin:14px 0 6px}
+.chatp .m.a h4:first-child{margin-top:0}
+.chatp .m.a ul,.chatp .m.a ol{margin:2px 0 10px;padding-left:20px}.chatp .m.a li{margin:3px 0}
+.chatp .m.a b{font-weight:600}.chatp .m.a code{font-size:13px;background:var(--card);border:1px solid var(--rule);border-radius:4px;padding:0 4px}
+.chatp .m.a .disc{font-size:12.5px;color:var(--soft);margin-top:10px}
+.chatp .act{font-size:13px;color:var(--soft);margin-bottom:8px}
+.chatp .act .live{display:flex;align-items:center;gap:8px}
+.chatp .act .live i{width:7px;height:7px;border-radius:50%;background:var(--saffron);animation:chpulse 1s ease-in-out infinite}
+@keyframes chpulse{50%{opacity:.25}}
+.chatp details.src summary{cursor:pointer;color:var(--soft);font-size:12.5px;list-style:none}
+.chatp details.src summary::-webkit-details-marker{display:none}
+.chatp details.src summary::before{content:"\25B8\00a0 "}.chatp details.src[open] summary::before{content:"\25BE\00a0 "}
+.chatp details.src ul{margin:6px 0 0;padding-left:18px;font-size:12.5px;color:var(--soft)}
+.chatp .tools-row{display:flex;gap:4px;margin-top:8px;opacity:.85}
+.chatp .tools-row button{background:none;border:0;color:var(--soft);font:inherit;font-size:12.5px;padding:3px 6px;border-radius:5px;cursor:pointer}
+.chatp .tools-row button:hover{background:var(--card);color:var(--ink)}
+.chatp .wait{display:grid;gap:7px}.chatp .wait span{height:10px;border-radius:4px;background:linear-gradient(90deg,var(--rule),var(--paper),var(--rule));background-size:200% 100%;animation:chshim 1.3s linear infinite}
+.chatp .wait span:nth-child(2){width:86%}.chatp .wait span:nth-child(3){width:58%}
+@keyframes chshim{to{background-position:-200% 0}}
+@media (prefers-reduced-motion:reduce){.chatp .wait span,.chatp .act .live i{animation:none}}
+.chatp .err{color:var(--red);font-size:14px}
+.chatp .cut{font-size:12px;color:var(--soft);text-align:center;display:flex;align-items:center;gap:10px}
+.chatp .cut::before,.chatp .cut::after{content:"";flex:1;border-top:1px dashed var(--rule)}
+.chatp .empty h3{font:600 20px "Iowan Old Style",Palatino,Georgia,serif;color:var(--ink);margin:6px 0 6px}
+.chatp .empty p{color:var(--soft);font-size:14.5px;line-height:1.55;margin:0 0 18px}
+.chatp .empty .grp{margin-bottom:14px}
+.chatp .empty .grp div{font-size:12.5px;color:var(--soft);margin-bottom:6px}
+.chatp .ex{display:grid;gap:6px}
+.chatp .ex button{background:var(--card);border:1px solid var(--rule);color:var(--ink);border-radius:8px;padding:9px 12px;font:inherit;font-size:14px;cursor:pointer;text-align:left;transition:border-color .15s}
+.chatp .ex button:hover{border-color:var(--saffron)}
+.chatp form{padding:10px 16px 14px;display:grid;gap:6px}
+.chatp .box{display:grid;grid-template-columns:1fr auto;align-items:end;gap:6px;background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:6px 6px 6px 12px;transition:border-color .15s}
+.chatp .box:focus-within{border-color:var(--saffron)}
+.chatp textarea{border:0;outline:0;background:transparent;color:var(--ink);resize:none;font:inherit;font-size:15px;line-height:1.45;padding:7px 0;max-height:180px;min-height:22px}
+.chatp .send{background:var(--ink);color:var(--paper);border:0;border-radius:8px;height:36px;padding:0 14px;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.chatp .send.stop{background:transparent;color:var(--ink);border:1px solid var(--rule)}
+.chatp .send:active{transform:scale(.97)}
+.chatp .note{font-size:11.5px;color:var(--soft);text-align:center}
+.chatp label.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (max-width:760px){.heads{grid-template-columns:minmax(0,1fr)!important}.head{min-width:0}.head *{overflow-wrap:anywhere}}
+.ask{margin:8px 0 34px}.ask h2{margin:0 0 6px}.ask .sub{color:var(--soft);margin:0 0 14px;max-width:62ch}
+.ask label{display:block;font-size:14px;color:var(--ink);font-weight:600;margin-bottom:6px}
+.ask .row{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:end}
+.ask textarea{width:100%;box-sizing:border-box;min-height:52px;resize:vertical;background:var(--card);color:var(--ink);border:1px solid var(--rule);border-radius:8px;padding:12px 14px;font:inherit;font-size:15px;line-height:1.45}
+.ask textarea:focus{outline:2px solid var(--saffron);outline-offset:1px;border-color:transparent}
+.ask button.go{background:var(--ink);color:var(--paper);border:0;border-radius:8px;padding:0 20px;height:52px;font:inherit;font-size:15px;font-weight:600;cursor:pointer;white-space:nowrap}
+.ask button.go:active{transform:scale(.98)}
+.ask .help{font-size:13px;color:var(--soft);margin-top:6px}
+.ask .ex{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.ask .ex button{background:transparent;border:1px solid var(--rule);color:var(--ink);border-radius:8px;padding:6px 11px;font:inherit;font-size:13.5px;cursor:pointer;text-align:left}
+.ask .ex button:hover{border-color:var(--saffron)}
+@media (max-width:640px){.ask .row{grid-template-columns:1fr}.ask button.go{width:100%}}
 </style><script>(t=>t&&document.documentElement.setAttribute('data-theme',t))(localStorage.getItem('theme'))</script></head><body>
 <div class="tip" id="tip"></div>
-<header class="top"><div class="wrap"><a href="index.html" style="text-decoration:none"><b><svg width="22" height="26" viewBox="0 0 22 26" aria-hidden="true" fill="none" stroke="#c2574b" stroke-width="1.8"><path d="M2 25V11C2 6 6.5 2.5 11 1 15.5 2.5 20 6 20 11v14"/><path d="M6 25V13c0-3 2.4-5.4 5-6.6 2.6 1.2 5 3.6 5 6.6v12" opacity=".55"/></svg><span class="nm">Pramana<small>India's law, formally proved</small></span></b></a><nav><a href="index.html">Home</a><a href="constitution.html">Constitution</a><a href="bills.html">Bills</a><a href="laws.html">Central laws</a><a href="states.html">States</a><a href="method.html">How sure</a><a href="use.html" class=on>Use it</a></nav><div class="sbox"><input id="sq" type="search" placeholder="Search Acts, articles" aria-label="Search the site"><div class="sres" id="sres"></div></div><button class="theme" id="themebtn" title="Switch between light and dark" aria-label="Switch between light and dark">Dark</button></div></header>
+<header class="top"><div class="wrap"><a href="index.html" style="text-decoration:none"><b><svg width="22" height="26" viewBox="0 0 22 26" aria-hidden="true" fill="none" stroke="#c2574b" stroke-width="1.8"><path d="M2 25V11C2 6 6.5 2.5 11 1 15.5 2.5 20 6 20 11v14"/><path d="M6 25V13c0-3 2.4-5.4 5-6.6 2.6 1.2 5 3.6 5 6.6v12" opacity=".55"/></svg><span class="nm">Pramana<small>India's law, formally proved</small></span></b></a><nav><a href="index.html">Home</a><a href="constitution.html">Constitution</a><a href="bills.html">Bills</a><a href="laws.html">Central laws</a><a href="states.html">States</a><a href="method.html">How sure</a><a href="use.html" class=on>Use it</a></nav><div class="sbox"><input id="sq" type="search" placeholder="Search Acts, articles" aria-label="Search the site"><div class="sres" id="sres"></div></div><button class="askbtn" id="askbtn" type="button">Ask the law</button><button class="theme" id="themebtn" title="Switch between light and dark" aria-label="Switch between light and dark">Dark</button></div></header>
 <div class="wrap">
 <div class="phero"><svg class="arch" viewBox="-10 -10 190 260" aria-hidden="true" fill="none" stroke="var(--saffron)" stroke-width="1.4"><path d="M0 240 L0 120.0 A10.0 10.0 0 0 0 3.8 88.0 A10.0 10.0 0 0 0 15.0 57.9 A10.0 10.0 0 0 0 33.0 31.2 A10.0 10.0 0 0 0 56.8 9.4 A10.0 10.0 0 0 0 85.0 -6.1 A10.0 10.0 0 0 0 113.2 9.4 A10.0 10.0 0 0 0 137.0 31.2 A10.0 10.0 0 0 0 155.0 57.9 A10.0 10.0 0 0 0 166.2 88.0 A10.0 10.0 0 0 0 170.0 120.0 L170 240" opacity=".75"/><g transform="translate(20 0)"><path d="M0 240 L0 135.0 A7.6 7.6 0 0 0 2.9 110.6 A7.6 7.6 0 0 0 11.5 87.5 A7.6 7.6 0 0 0 25.3 67.1 A7.6 7.6 0 0 0 43.4 50.5 A7.6 7.6 0 0 0 65.0 38.6 A7.6 7.6 0 0 0 86.6 50.5 A7.6 7.6 0 0 0 104.7 67.1 A7.6 7.6 0 0 0 118.5 87.5 A7.6 7.6 0 0 0 127.1 110.6 A7.6 7.6 0 0 0 130.0 135.0 L130 240" opacity=".4"/></g><g fill="var(--saffron)" stroke="none" opacity=".8"><circle cx="85.0" cy="-25.1" r="3"/><circle cx="85.0" cy="-15.1" r="3"/><circle cx="80.0" cy="-20.1" r="3"/><circle cx="90.0" cy="-20.1" r="3"/></g><line x1="-6" x2="176" y1="240" y2="240" stroke="var(--rule)"/></svg><h1>Ask the law from your own AI assistant</h1><p>Fourteen tools for lawyers, tax practitioners and builders, answering from the checked text with its source.</p></div>
 <style>
@@ -271,4 +349,5 @@ document.querySelectorAll('.kicker').forEach(k=>k.childNodes.forEach(n=>{if(n.no
   if(sec&&!sec.classList.contains('open')){sec.querySelector('button.open').click();setTimeout(()=>el.scrollIntoView(),0)}};
  addEventListener('hashchange',go);go()})();
 </script>
+<script src="chat.js"></script>
 </body></html>

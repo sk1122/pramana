@@ -2,7 +2,9 @@
 // Data lives in ./data (made by tools/gen_mcp_data.py) and is read through the ASSETS binding; nothing is public
 // except through this worker. Every answer says where its text came from and how far it is checked.
 
-export interface Env {
+import { chat, type ChatEnv } from "./chat";
+
+export interface Env extends ChatEnv {
   ASSETS: Fetcher;
   KEYS: KVNamespace; // sha256(api key) -> {"customer": "...", "plan": "free"|"pro", "daily": n}
   USAGE: KVNamespace; // "u:<customer>:<yyyy-mm-dd>" -> count
@@ -20,6 +22,7 @@ const BASIS: Record<string, string> = {
   copy: "parsed from lexifina/india-law's copy of India Code; sections checked, not yet compared with India Code's own PDF",
   "repealed-act": "a repealed central Act, as India Code records it; its text is not held",
   repealed: "repealed code, kept so that old citations can be read and mapped",
+  state: "a State or Union territory Act, sections as found in the State's published text (scanned prints may carry misreadings); not checked by proof",
   read: "successor read by hand against both texts",
   "text-match": "successor proposed by comparing the two texts; not yet read by hand",
 };
@@ -37,7 +40,7 @@ async function load(env: Env, path: string): Promise<any> {
 }
 
 type ActEntry = { id: string; name: string; year: number | null; basis: string; in_force: boolean; sections: number;
-  aliases: string[]; repealed_by?: string; repealed_on?: string; as_on?: string };
+  aliases: string[]; repealed_by?: string; repealed_on?: string; as_on?: string; state?: string };
 
 const norm = (s: string) =>
   s.toLowerCase().replace(/\bthe\b/g, " ").replace(/[^a-z0-9]+/g, " ").replace(/\s+/g, " ").trim();
@@ -53,14 +56,19 @@ async function resolveAct(env: Env, q: string): Promise<ActEntry | null> {
   // without the year, or with words in a slightly different order
   const words = new Set(n.split(" "));
   let best: [number, ActEntry | null] = [0, null];
+  const namesState = (a: ActEntry) => !!a.state && norm(a.state).split(" ").filter((w) => w.length > 3).every((w) => words.has(w));
   for (const a of idx) {
+    if (a.state && !namesState(a)) continue;
     if (year && a.year && String(a.year) !== year) continue; // a cited year must match: the 1961 Act is not the 2025 one
     const aw = norm(a.name).split(" ");
     const hit = aw.filter((w) => words.has(w)).length;
     const score = hit / Math.max(aw.length, words.size);
     if (score > best[0]) best = [score, a];
   }
-  return best[0] >= 0.75 ? best[1] : null;
+  if (best[0] >= 0.75) return best[1];
+  // a State Act named without its State: only if exactly one State Act fits
+  const st = idx.filter((a) => a.state && (() => { const aw = norm(a.name).split(" "); return aw.filter((w) => words.has(w)).length / Math.max(aw.length, words.size) >= 0.75; })());
+  return st.length === 1 ? st[0] : null;
 }
 
 const secKey = (s: string) => String(s).trim().replace(/^(section|sec\.?|s\.|article|art\.?)\s*/i, "").replace(/\s+/g, "").toUpperCase();
@@ -102,7 +110,7 @@ async function getProvision(env: Env, args: any) {
   const s = await getSection(env, act, String(args.section ?? ""));
   if (!s) return { found: false, act: act.name, reason: `${act.name} has no section or article ${args.section}.`, basis: BASIS[act.basis] };
   const out: any = { found: true, act: act.name, act_id: act.id, section: s.num, heading: s.heading, omitted: !!s.omitted,
-    text: s.text, basis: BASIS[act.basis] };
+    text: s.text, basis: BASIS[act.basis], state: act.state };
   const part = pickSubs(s, String(args.section ?? ""));
   if (part && part.length) { out.subsection = subPath(String(args.section)); out.subsection_text = part; out.text = undefined;
     out.full_section_text_available = "ask without the sub-section for the whole section"; }
@@ -279,7 +287,8 @@ async function searchLaw(env: Env, args: any) {
   const H: [string, string, string][] = await load(env, "headings.json");
   const nq = norm(raw);
   const acts = idx.filter((a) => nq.length > 2 && (norm(a.name).includes(nq) || a.aliases.some((x) => norm(x) === nq)))
-    .slice(0, 5).map((a) => ({ act: a.name, act_id: a.id, in_force: a.in_force, sections: a.sections }));
+    .filter((a) => !args.scope || args.scope === "all" || (args.scope === "state") === !!a.state)
+    .slice(0, 5).map((a) => ({ act: a.name, act_id: a.id, in_force: a.in_force, sections: a.sections, state: a.state }));
   const score = new Map<number, number>();
   for (const w of words) {
     const shard = await load(env, `search/${w.slice(0, 2)}.json`);
@@ -289,11 +298,75 @@ async function searchLaw(env: Env, args: any) {
     for (const i of ids) score.set(i, (score.get(i) || 0) + idf + (norm(H[i][2]).includes(w) ? idf : 0));
   }
   const want = Math.min(Number(args.limit) || 15, 50);
+  if (args.scope === "central" || args.scope === "state")
+    for (const i of [...score.keys()]) if (!!byId.get(H[i][0])?.state !== (args.scope === "state")) score.delete(i);
   const ranked = [...score.entries()].sort((x, y) => y[1] - x[1] ||
     (byId.get(H[y[0]][0])?.in_force ? 1 : 0) - (byId.get(H[x[0]][0])?.in_force ? 1 : 0)).slice(0, want);
   return { query: raw, matched_also: ALSO[raw] ? ALSO[raw] : undefined, acts,
     sections: ranked.map(([i]) => ({ act: byId.get(H[i][0])?.name, act_id: H[i][0], section: H[i][1], heading: H[i][2],
-      in_force: byId.get(H[i][0])?.in_force })) };
+      in_force: byId.get(H[i][0])?.in_force, state: byId.get(H[i][0])?.state })) };
+}
+
+
+// ---------- connected law: cross-references and Bills
+
+async function relatedProvisions(env: Env, args: any) {
+  const act = await resolveAct(env, String(args.act ?? ""));
+  if (!act) return { found: false, reason: `No Act matches "${args.act}". Try search_law.` };
+  const sec = baseSec(String(args.section ?? ""));
+  const idx: ActEntry[] = await load(env, "index.json");
+  const nameOf = new Map(idx.map((a) => [a.id, a.name]));
+  const r = (await load(env, `refs/${act.id}.json`)) || { out: {}, in: {} };
+  const out = (r.out[sec] || []).map((x: any) => ({ in_part: x.from_path || undefined, words: x.raw,
+    points_to: x.to_act ? { act: nameOf.get(x.to_act) || x.to_act, act_id: x.to_act, section: x.to_section, part: x.to_path || undefined } : { act: x.to_act_name, held: false, section: x.to_section },
+    exists: x.ok === true ? true : x.ok === false ? false : undefined }));
+  const inc = (r.in[sec] || []);
+  const lim = Math.min(Number(args.limit) || 60, 200);
+  const incoming = inc.slice(0, lim).map((x: any) => ({ act: nameOf.get(x.from_act) || x.from_act, act_id: x.from_act, section: x.from_section,
+    part: x.from_path || undefined, to_part: x.to_path || undefined, words: x.raw }));
+  // the definitions section of the same Act, for terms the section uses
+  let definitions: any;
+  const d = act.id !== "constitution" ? await load(env, `act/${act.id}.json`) : null;
+  if (d) {
+    const defs = d.sections.find((s: any) => /definition|interpretation/i.test(s.heading || "")) ?? d.sections.find((s: any) => s.num === "2");
+    const me = d.sections.find((s: any) => secKey(s.num) === sec);
+    if (defs && me && defs.num !== me.num) {
+      const terms = [...String(defs.text).matchAll(/["“]([^"”]{2,60})["”]\s+(?:means|includes|shall)/g)].map((m) => m[1]);
+      const low = String(me.text).toLowerCase();
+      const used = [...new Set(terms.filter((t) => low.includes(t.toLowerCase())))].slice(0, 25);
+      definitions = { section: defs.num, heading: defs.heading, terms_used_here: used };
+    }
+  }
+  return { found: true, act: act.name, act_id: act.id, section: sec,
+    refers_to: out, refers_to_count: out.length,
+    referred_to_by: incoming, referred_to_by_count: inc.length, referred_to_by_shown: incoming.length,
+    definitions,
+    note: "From the parsed text: each reference was checked against the Act it points to ('exists'). A reference to an Act Pramana does not hold is listed with held: false. Read the connected sections before relying on one alone.",
+    basis: BASIS[act.basis] };
+}
+
+async function billsAffecting(env: Env, args: any) {
+  const b = await load(env, "bills.json");
+  if (!b) return { found: false, reason: "No Bill data is loaded." };
+  const actQ = String(args.act ?? "").trim();
+  const sec = args.section ? baseSec(String(args.section)) : "";
+  if (!actQ || /^constitution$/i.test(actQ)) {
+    const rows = b.constitution.filter((x: any) => !sec || (x.arts || []).includes(sec));
+    return { found: rows.length > 0, act: "Constitution of India", article: sec || undefined,
+      bills: rows.map((x: any) => ({ bill: `Constitution (${x.n}) Amendment Bill`, title: x.title, status: x.status, articles: x.arts,
+        rules_it_would_break: (x.broken || []).map((y: any) => Array.isArray(y) ? y[1] : y) })),
+      note: "Constitution Amendment Bills applied word for word to the Constitution; 'rules_it_would_break' are statements proved true today and false after the Bill.",
+      basis: "Bill text from sansad.in applied by tools/bill_apply.py; the breaks are proved in Lean" };
+  }
+  const act = await resolveAct(env, actQ);
+  if (!act) return { found: false, reason: `No Act matches "${args.act}". Try search_law.` };
+  const list = (b.amending[act.id] || []).map((x: any) => ({ ...x,
+    instructions: x.instructions.filter((i: any) => !sec || baseSec(String(i.sec || "")) === sec) }))
+    .filter((x: any) => !sec || x.instructions.length);
+  return { found: list.length > 0, act: act.name, section: sec || undefined, bills: list,
+    note: list.length ? "Each instruction is checked against today's India Code text: 'new words stand' means the change is in the text; 'old words missing' or 'old words stand' may mean it was never made, or was changed again later."
+      : `No amending Bill read so far touches ${sec ? "this section of " : ""}this Act. Pramana has read ${Object.keys(b.amending).length ? "a sample" : "none"} of the ${b.listed || "listed"} Bills since 1952, so this does not mean there is none.`,
+    basis: "Bill text from sansad.in, instructions read by tools/bill_check.py against India Code" };
 }
 
 // ---------- GST: notifications, circulars, chain of authority, 2017 rates
@@ -542,7 +615,7 @@ async function about(env: Env) {
 }
 
 const TOOLS = [
-  { name: "get_provision", description: "Text of a section of a central Act, or an article of the Constitution, with where the text comes from. For the Constitution, give a date to get the article as it stood that day. For the repealed IPC, CrPC or Evidence Act, also returns the successor in the BNS, BNSS or BSA.",
+  { name: "get_provision", description: "Text of a section of a central Act or a State Act (name the State, e.g. 'Assam Excise Act'), or an article of the Constitution, with where the text comes from. For the Constitution, give a date to get the article as it stood that day. For the repealed IPC, CrPC or Evidence Act, also returns the successor in the BNS, BNSS or BSA.",
     inputSchema: { type: "object", properties: { act: { type: "string", description: "Act name, short name (IPC, BNS, CrPC, CGST Act) or 'Constitution'" },
       section: { type: "string", description: "Section or article number, e.g. 302, 21A, 16(4)" }, date: { type: "string", description: "Optional YYYY-MM-DD (Constitution only)" } }, required: ["act", "section"] }, run: getProvision },
   { name: "check_citations", description: "Find every citation of a section or article in a document (petition, judgment, contract, notice) and check each: does the Act exist, does the section exist, is it omitted, was the code repealed (with its successor), was the article in force on the date.",
@@ -554,8 +627,8 @@ const TOOLS = [
     inputSchema: { type: "object", properties: { act: { type: "string", description: "BNS, BNSS or BSA" }, section: { type: "string" } }, required: ["act", "section"] }, run: newToOld },
   { name: "offence_classification", description: "For a BNS section: whether the offence is cognizable, bailable, and which court tries it, from the BNSS First Schedule.",
     inputSchema: { type: "object", properties: { section: { type: "string", description: "BNS section, e.g. 103 or 303(2)" } }, required: ["section"] }, run: offenceClass },
-  { name: "search_law", description: "Find central Acts and sections by words in their names and headings.",
-    inputSchema: { type: "object", properties: { query: { type: "string" }, limit: { type: "number" } }, required: ["query"] }, run: searchLaw },
+  { name: "search_law", description: "Find Acts and sections by words in their names, headings and text: central Acts, and State and Union territory Acts (Andaman and Nicobar Islands, Andhra Pradesh, Arunachal Pradesh, Assam, Bihar).",
+    inputSchema: { type: "object", properties: { query: { type: "string" }, scope: { type: "string", enum: ["all", "central", "state"], description: "default all" }, limit: { type: "number" } }, required: ["query"] }, run: searchLaw },
   { name: "get_gst_notification", description: "A GST notification by number (e.g. 13/2017-Central Tax (Rate)): date, subject, the provisions it is issued under (resolved against the Acts and Rules), what it amends or rescinds, what later amended or rescinded it, and its text.",
     inputSchema: { type: "object", properties: { notification: { type: "string" }, include_text: { type: "boolean" } }, required: ["notification"] }, run: getNotification },
   { name: "gst_chain_of_authority", description: "For a GST notification: the chain of legal authority behind it, from the notification to the section or rule it is issued under, to the Act, to the articles of the Constitution.",
@@ -574,6 +647,10 @@ const TOOLS = [
       kind: { type: "string", enum: ["demand", "erroneous_refund"] }, refund_date: { type: "string", description: "YYYY-MM-DD, for an erroneous refund" },
       state: { type: "string", description: "State of the principal place of business (matters for 2017-18 and 2022-23)" }, district: { type: "string" },
       notice_date: { type: "string", description: "YYYY-MM-DD, to check" }, order_date: { type: "string", description: "YYYY-MM-DD, to check" } }, required: [] }, run: noticeTimeLimit },
+  { name: "related_provisions", description: "The law connected to a section: every section it refers to (in the same Act or another Act, each checked to exist), every section in any Act that refers to it, and the terms it uses that the Act's definitions section defines. Use it to find provisos, exceptions, penalties, procedure and definitions that bear on a section.",
+    inputSchema: { type: "object", properties: { act: { type: "string" }, section: { type: "string" }, limit: { type: "number", description: "max incoming references to list, default 60" } }, required: ["act", "section"] }, run: relatedProvisions },
+  { name: "bills_affecting", description: "Bills that would change, or did change, a section: amending Bills read instruction by instruction against the Act, and Constitution Amendment Bills (act 'Constitution', with an article) with the rules each would break.",
+    inputSchema: { type: "object", properties: { act: { type: "string", description: "Act name, or 'Constitution'" }, section: { type: "string", description: "optional section or article" } }, required: ["act"] }, run: billsAffecting },
   { name: "about_pramana", description: "What the data covers, how each kind of text is checked, and its dates.",
     inputSchema: { type: "object", properties: {} }, run: (env: Env) => about(env) },
 ];
@@ -646,6 +723,10 @@ async function handle(msg: any, env: Env, who: { customer: string; plan: string 
 export default {
   async fetch(req: Request, env: Env): Promise<Response> {
     const url = new URL(req.url);
+    if (url.pathname === "/chat") {
+      if (req.method !== "POST") return new Response("Method not allowed", { status: 405, headers: { allow: "POST" } });
+      return chat(req, env, TOOLS as any);
+    }
     const cors = { "access-control-allow-origin": "*", "access-control-allow-headers": "authorization, content-type, mcp-protocol-version, mcp-session-id",
       "access-control-allow-methods": "POST, GET, OPTIONS" };
     if (req.method === "OPTIONS") return new Response(null, { headers: cors });
