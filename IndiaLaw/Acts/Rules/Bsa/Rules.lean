@@ -1,7 +1,7 @@
 import IndiaLaw.Acts.Rules.Bsa.Rules.R1
 import IndiaLaw.Acts.Rules.Bsa.Rules.R2
 
-/-! The rules of the Constitution, read by pattern (tools/rules.py). Every one is checked: its words stand in the text, and its kind follows from its modal phrase. The counts below are of these readings. -/
+/-! The rules of Bsa, read by pattern (tools/rules.py). Every one is checked: its words stand in the text, and its kind follows from its modal phrase. The counts below are of these readings. -/
 namespace IndiaLaw.Acts.Rules.Bsa
 
 def all : List Rule := rulesR1 ++ rulesR2

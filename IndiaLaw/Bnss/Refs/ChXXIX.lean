@@ -3,7 +3,7 @@ import IndiaLaw.Index
 namespace IndiaLaw.Bnss.Refs
 open IndiaLaw
 
-/-- The references made in chapter XXIX (40). -/
+/-- The references made in chapter XXIX (36). -/
 def chXXIX : List Ref := [
   ⟨⟨"bnss", 392, "(2)"⟩, ⟨"bnss", 392, "(1)(a)"⟩, "clause (a) of sub-section (1)"⟩,
   ⟨⟨"bnss", 392, "(3)"⟩, ⟨"bnss", 392, "(1)(b)"⟩, "clause (b) or clause (c) of sub-section (1)"⟩,
@@ -31,10 +31,6 @@ def chXXIX : List Ref := [
   ⟨⟨"bnss", 397, ""⟩, ⟨"bns", 70, ""⟩, "section 64, section 65, section 66, section 67, section 68, section 70, section 71"⟩,
   ⟨⟨"bnss", 397, ""⟩, ⟨"bns", 71, ""⟩, "section 64, section 65, section 66, section 67, section 68, section 70, section 71"⟩,
   ⟨⟨"bnss", 397, ""⟩, ⟨"bns", 124, "(1)"⟩, "sub-section (1) of section 124 of the Bharatiya Nyaya Sanhita, 2023"⟩,
-  ⟨⟨"bnss", 397, ""⟩, ⟨"bnss", 4, ""⟩, "sections 4, 6, 8 or section 10"⟩,
-  ⟨⟨"bnss", 397, ""⟩, ⟨"bnss", 6, ""⟩, "sections 4, 6, 8 or section 10"⟩,
-  ⟨⟨"bnss", 397, ""⟩, ⟨"bnss", 8, ""⟩, "sections 4, 6, 8 or section 10"⟩,
-  ⟨⟨"bnss", 397, ""⟩, ⟨"bnss", 10, ""⟩, "sections 4, 6, 8 or section 10"⟩,
   ⟨⟨"bnss", 401, "(1)/proviso"⟩, ⟨"bnss", 401, "(2)"⟩, "sub-section (2)"⟩,
   ⟨⟨"bnss", 401, "(2)"⟩, ⟨"bnss", 401, "(1)"⟩, "sub-section (1)"⟩,
   ⟨⟨"bnss", 401, "(6)"⟩, ⟨"bnss", 140, ""⟩, "sections 140, 143 and 414"⟩,

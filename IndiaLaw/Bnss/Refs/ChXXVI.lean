@@ -3,7 +3,7 @@ import IndiaLaw.Index
 namespace IndiaLaw.Bnss.Refs
 open IndiaLaw
 
-/-- The references made in chapter XXVI (71). -/
+/-- The references made in chapter XXVI (67). -/
 def chXXVI : List Ref := [
   ⟨⟨"bnss", 337, "(1)"⟩, ⟨"bnss", 244, "(1)"⟩, "sub-section (1) of section 244"⟩,
   ⟨⟨"bnss", 337, "(1)"⟩, ⟨"bnss", 244, "(2)"⟩, "sub-section (2) thereof"⟩,
@@ -22,8 +22,8 @@ def chXXVI : List Ref := [
   ⟨⟨"bnss", 343, "(5)"⟩, ⟨"bnss", 343, "(4)"⟩, "sub-section (4)"⟩,
   ⟨⟨"bnss", 345, "(1)"⟩, ⟨"bnss", 343, ""⟩, "section 343 or section 344"⟩,
   ⟨⟨"bnss", 345, "(1)"⟩, ⟨"bnss", 344, ""⟩, "section 343 or section 344"⟩,
-  ⟨⟨"bnss", 345, "(1)/proviso/proviso"⟩, ⟨"bnss", 215, ""⟩, "section 215 or section 379"⟩,
-  ⟨⟨"bnss", 345, "(1)/proviso/proviso"⟩, ⟨"bnss", 379, ""⟩, "section 215 or section 379"⟩,
+  ⟨⟨"bnss", 345, "(1)/proviso"⟩, ⟨"bnss", 215, ""⟩, "section 215 or section 379"⟩,
+  ⟨⟨"bnss", 345, "(1)/proviso"⟩, ⟨"bnss", 379, ""⟩, "section 215 or section 379"⟩,
   ⟨⟨"bnss", 345, "(2)"⟩, ⟨"bnss", 183, ""⟩, "section 183"⟩,
   ⟨⟨"bnss", 345, "(2)"⟩, ⟨"bnss", 343, "(4)"⟩, "sub-section (4) of section 343"⟩,
   ⟨⟨"bnss", 346, "(1)/proviso"⟩, ⟨"bns", 64, ""⟩, "section 64, section 65, section 66, section 67, section 68, section 70 or section 71 of the Bharatiya Nyaya Sanhita, 2023"⟩,
@@ -71,10 +71,6 @@ def chXXVI : List Ref := [
   ⟨⟨"bnss", 366, "(2)"⟩, ⟨"bns", 68, ""⟩, "section 64, section 65, section 66, section 67, section 68, section 70 or section 71 of the Bharatiya Nyaya Sanhita, 2023"⟩,
   ⟨⟨"bnss", 366, "(2)"⟩, ⟨"bns", 70, ""⟩, "section 64, section 65, section 66, section 67, section 68, section 70 or section 71 of the Bharatiya Nyaya Sanhita, 2023"⟩,
   ⟨⟨"bnss", 366, "(2)"⟩, ⟨"bns", 71, ""⟩, "section 64, section 65, section 66, section 67, section 68, section 70 or section 71 of the Bharatiya Nyaya Sanhita, 2023"⟩,
-  ⟨⟨"bnss", 366, "(2)"⟩, ⟨"bnss", 4, ""⟩, "sections 4, 6, 8 or section 10"⟩,
-  ⟨⟨"bnss", 366, "(2)"⟩, ⟨"bnss", 6, ""⟩, "sections 4, 6, 8 or section 10"⟩,
-  ⟨⟨"bnss", 366, "(2)"⟩, ⟨"bnss", 8, ""⟩, "sections 4, 6, 8 or section 10"⟩,
-  ⟨⟨"bnss", 366, "(2)"⟩, ⟨"bnss", 10, ""⟩, "sections 4, 6, 8 or section 10"⟩,
   ⟨⟨"bnss", 366, "(3)"⟩, ⟨"bnss", 366, "(2)"⟩, "sub-section (2)"⟩]
 
 theorem chXXVI_resolve : chXXVI.all (Ref.resolves IndiaLaw.index) = true := by decide +kernel

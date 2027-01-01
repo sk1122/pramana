@@ -8,6 +8,7 @@ t0=$(date +%s)
 python3 tools/refs.py build/acts build/refs.json | head -1
 python3 tools/check.py build/acts build/refs.json build/faults.json | head -1
 python3 tools/verify_quotes.py
+python3 -m unittest discover -s tests
 # official India Code text of central Acts: small fines, old names, repealed laws named
 if ls sources/indiacode/*.pdf >/dev/null 2>&1; then
   mkdir -p build/indiacode-txt build/indiacode

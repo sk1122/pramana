@@ -3,7 +3,7 @@ import IndiaLaw.Acts.Rules.Bns.Rules.R2
 import IndiaLaw.Acts.Rules.Bns.Rules.R3
 import IndiaLaw.Acts.Rules.Bns.Rules.R4
 
-/-! The rules of the Constitution, read by pattern (tools/rules.py). Every one is checked: its words stand in the text, and its kind follows from its modal phrase. The counts below are of these readings. -/
+/-! The rules of Bns, read by pattern (tools/rules.py). Every one is checked: its words stand in the text, and its kind follows from its modal phrase. The counts below are of these readings. -/
 namespace IndiaLaw.Acts.Rules.Bns
 
 def all : List Rule := rulesR1 ++ rulesR2 ++ rulesR3 ++ rulesR4

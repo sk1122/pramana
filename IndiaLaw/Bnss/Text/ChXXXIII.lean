@@ -44,6 +44,6 @@ def chXXXIII : List SectionText := [
       ⟨"(a)", .clause, "make over, for disposal, any proceeding which has been started before him, to any Magistrate subordinate to him;"⟩,
       ⟨"(b)", .clause, "withdraw any case from, or recall any case which he has made over to, any Magistrate subordinate to him, and dispose of such proceeding himself or refer it for disposal to any other Magistrate."⟩] },
   { num := 452, heading := "Reasons to be recorded.", subs := [
-      ⟨"", .body, "A Sessions Judge or Magistrate making an order under section 448, section 449, section 450 or section 451 shall record his reasons for making it. A.—Death sentences"⟩] }]
+      ⟨"", .body, "A Sessions Judge or Magistrate making an order under section 448, section 449, section 450 or section 451 shall record his reasons for making it."⟩] }]
 
 end IndiaLaw.Bnss.Text

@@ -8,7 +8,7 @@ import IndiaLaw.Acts.Rules.Bnss.Rules.R7
 import IndiaLaw.Acts.Rules.Bnss.Rules.R8
 import IndiaLaw.Acts.Rules.Bnss.Rules.R9
 
-/-! The rules of the Constitution, read by pattern (tools/rules.py). Every one is checked: its words stand in the text, and its kind follows from its modal phrase. The counts below are of these readings. -/
+/-! The rules of Bnss, read by pattern (tools/rules.py). Every one is checked: its words stand in the text, and its kind follows from its modal phrase. The counts below are of these readings. -/
 namespace IndiaLaw.Acts.Rules.Bnss
 
 def all : List Rule := rulesR1 ++ rulesR2 ++ rulesR3 ++ rulesR4 ++ rulesR5 ++ rulesR6 ++ rulesR7 ++ rulesR8 ++ rulesR9
@@ -32,6 +32,6 @@ theorem powers_highCourt : powersOf all .highCourt = 25 := by decide +kernel
 theorem powers_accused : powersOf all .accused = 25 := by decide +kernel
 
 /-- Rules that name both who acts and whom it acts on. -/
-theorem both_sides : ((all.filter (fun r => r.actor != .nobody && r.target != .nobody)).foldl (· + ·.items) 0) = 634 := by decide +kernel
+theorem both_sides : ((all.filter (fun r => r.actor != .nobody && r.target != .nobody)).foldl (· + ·.items) 0) = 633 := by decide +kernel
 
 end IndiaLaw.Acts.Rules.Bnss

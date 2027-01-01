@@ -54,7 +54,7 @@ def words : List (Nat × String × T) := [
   (260, "(6)", txt!"No person who has been directed to pay compensation under sub-section (4) shall, by reason of such order, be exempted from any civil or criminal liability in respect of the complaint made under this section:"),
   (260, "(6)/proviso", txt!"Provided that any amount paid to an accused person under this section shall be taken into account in awarding compensation to such person in any subsequent civil suit relating to the same matter."),
   (260, "(7)", txt!"The person who has been ordered under sub-section (4) to pay compensation may appeal from the order, in so far as it relates to the payment of compensation, to the High Court."),
-  (260, "(8)", txt!"When an order for payment of compensation to an accused person is made, the compensation shall not be paid to him before the period allowed for the presentation of the appeal has elapsed, or, if an appeal is presented, before the appeal has been decided. A.—Cases instituted on a police report")]
+  (260, "(8)", txt!"When an order for payment of compensation to an accused person is made, the compensation shall not be paid to him before the period allowed for the presentation of the appeal has elapsed, or, if an appeal is presented, before the appeal has been decided.")]
 
 /-- The same words as strings: `words` is these, each encoded by `txt!` while the file is read. -/
 def strings : List (Nat × String × String) := [
@@ -104,7 +104,7 @@ def strings : List (Nat × String × String) := [
   (260, "(6)", "No person who has been directed to pay compensation under sub-section (4) shall, by reason of such order, be exempted from any civil or criminal liability in respect of the complaint made under this section:"),
   (260, "(6)/proviso", "Provided that any amount paid to an accused person under this section shall be taken into account in awarding compensation to such person in any subsequent civil suit relating to the same matter."),
   (260, "(7)", "The person who has been ordered under sub-section (4) to pay compensation may appeal from the order, in so far as it relates to the payment of compensation, to the High Court."),
-  (260, "(8)", "When an order for payment of compensation to an accused person is made, the compensation shall not be paid to him before the period allowed for the presentation of the appeal has elapsed, or, if an appeal is presented, before the appeal has been decided. A.—Cases instituted on a police report")]
+  (260, "(8)", "When an order for payment of compensation to an accused person is made, the compensation shall not be paid to him before the period allowed for the presentation of the appeal has elapsed, or, if an appeal is presented, before the appeal has been decided.")]
 
 /-- These are the words of the official text Lean holds (`IndiaLaw.Bnss.Text.chXIX`), heading and subdivisions in order. -/
 theorem faithful : (Bnss.Text.chXIX.flatMap fun s => (s.num, "heading", s.heading) :: s.subs.map fun x => (s.num, x.path, x.text)) = strings := by decide +kernel

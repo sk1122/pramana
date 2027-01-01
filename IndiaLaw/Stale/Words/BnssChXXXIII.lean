@@ -47,7 +47,7 @@ def words : List (Nat × String × T) := [
   (451, "(a)", txt!"make over, for disposal, any proceeding which has been started before him, to any Magistrate subordinate to him;"),
   (451, "(b)", txt!"withdraw any case from, or recall any case which he has made over to, any Magistrate subordinate to him, and dispose of such proceeding himself or refer it for disposal to any other Magistrate."),
   (452, "heading", txt!"Reasons to be recorded."),
-  (452, "", txt!"A Sessions Judge or Magistrate making an order under section 448, section 449, section 450 or section 451 shall record his reasons for making it. A.—Death sentences")]
+  (452, "", txt!"A Sessions Judge or Magistrate making an order under section 448, section 449, section 450 or section 451 shall record his reasons for making it.")]
 
 /-- The same words as strings: `words` is these, each encoded by `txt!` while the file is read. -/
 def strings : List (Nat × String × String) := [
@@ -90,7 +90,7 @@ def strings : List (Nat × String × String) := [
   (451, "(a)", "make over, for disposal, any proceeding which has been started before him, to any Magistrate subordinate to him;"),
   (451, "(b)", "withdraw any case from, or recall any case which he has made over to, any Magistrate subordinate to him, and dispose of such proceeding himself or refer it for disposal to any other Magistrate."),
   (452, "heading", "Reasons to be recorded."),
-  (452, "", "A Sessions Judge or Magistrate making an order under section 448, section 449, section 450 or section 451 shall record his reasons for making it. A.—Death sentences")]
+  (452, "", "A Sessions Judge or Magistrate making an order under section 448, section 449, section 450 or section 451 shall record his reasons for making it.")]
 
 /-- These are the words of the official text Lean holds (`IndiaLaw.Bnss.Text.chXXXIII`), heading and subdivisions in order. -/
 theorem faithful : (Bnss.Text.chXXXIII.flatMap fun s => (s.num, "heading", s.heading) :: s.subs.map fun x => (s.num, x.path, x.text)) = strings := by decide +kernel

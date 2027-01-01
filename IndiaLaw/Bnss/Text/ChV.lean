@@ -111,7 +111,7 @@ def chV : List SectionText := [
   { num := 53, heading := "Examination of arrested person by medical officer.", subs := [
       ⟨"(1)", .subsection, "When any person is arrested, he shall be examined by a medical officer in the service of the Central Government or a State Government, and in case the medical officer is not available, by a registered medical practitioner soon after the arrest is made:"⟩,
       ⟨"(1)/proviso", .proviso, "Provided that if the medical officer or the registered medical practitioner is of the opinion that one more examination of such person is necessary, he may do so:"⟩,
-      ⟨"(1)/proviso/proviso", .proviso, "Provided further that where the arrested person is a female, the examination of the body shall be made only by or under the supervision of a female medical officer, and in case the female medical officer is not available, by a female registered medical practitioner."⟩,
+      ⟨"(1)/proviso#2", .proviso, "Provided further that where the arrested person is a female, the examination of the body shall be made only by or under the supervision of a female medical officer, and in case the female medical officer is not available, by a female registered medical practitioner."⟩,
       ⟨"(2)", .subsection, "The medical officer or a registered medical practitioner so examining the arrested person shall prepare the record of such examination, mentioning therein any injuries or marks of violence upon the person arrested, and the approximate time when such injuries or marks may have been inflicted."⟩,
       ⟨"(3)", .subsection, "Where an examination is made under sub-section (1), a copy of the report of such examination shall be furnished by the medical officer or registered medical practitioner, as the case may be, to the arrested person or the person nominated by such arrested person."⟩] },
   { num := 54, heading := "Identification of person arrested.", subs := [
@@ -134,6 +134,6 @@ def chV : List SectionText := [
       ⟨"(1)", .subsection, "If a person in lawful custody escapes or is rescued, the person from whose custody he escaped or was rescued may immediately pursue and arrest him in any place in India."⟩,
       ⟨"(2)", .subsection, "The provisions of section 44 shall apply to arrests under sub-section (1) although the person making any such arrest is not acting under a warrant and is not a police officer having authority to arrest."⟩] },
   { num := 62, heading := "Arrest to be made strictly according to Sanhita.", subs := [
-      ⟨"", .body, "No arrest shall be made except in accordance with the provisions of this Sanhita or any other law for the time being in force providing for arrest. A.—Summons"⟩] }]
+      ⟨"", .body, "No arrest shall be made except in accordance with the provisions of this Sanhita or any other law for the time being in force providing for arrest."⟩] }]
 
 end IndiaLaw.Bnss.Text

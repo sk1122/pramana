@@ -51,6 +51,6 @@ def chXIX : List SectionText := [
       ⟨"(6)", .subsection, "No person who has been directed to pay compensation under sub-section (4) shall, by reason of such order, be exempted from any civil or criminal liability in respect of the complaint made under this section:"⟩,
       ⟨"(6)/proviso", .proviso, "Provided that any amount paid to an accused person under this section shall be taken into account in awarding compensation to such person in any subsequent civil suit relating to the same matter."⟩,
       ⟨"(7)", .subsection, "The person who has been ordered under sub-section (4) to pay compensation may appeal from the order, in so far as it relates to the payment of compensation, to the High Court."⟩,
-      ⟨"(8)", .subsection, "When an order for payment of compensation to an accused person is made, the compensation shall not be paid to him before the period allowed for the presentation of the appeal has elapsed, or, if an appeal is presented, before the appeal has been decided. A.—Cases instituted on a police report"⟩] }]
+      ⟨"(8)", .subsection, "When an order for payment of compensation to an accused person is made, the compensation shall not be paid to him before the period allowed for the presentation of the appeal has elapsed, or, if an appeal is presented, before the appeal has been decided."⟩] }]
 
 end IndiaLaw.Bnss.Text

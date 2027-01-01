@@ -46,6 +46,7 @@ the generator are the same for every Act printed in the Gazette.
 | Read every cross-reference and resolve it against every parsed Act | `tools/refs.py` |
 | Fixed checks: numbering, words run together, repeated words, repealed Acts named, references | `tools/check.py` |
 | Check the readings' quotes word for word | `tools/verify_quotes.py` |
+| Test the Gazette parser | `tests/` |
 | Generate Lean | `tools/gen_lean.py` |
 | Prove | `lake build` (Lean 4.36, core only; no `sorry`, `native_decide` or axioms) |
 

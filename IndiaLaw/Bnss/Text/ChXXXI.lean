@@ -99,7 +99,7 @@ def chXXXI : List SectionText := [
       ⟨"(d)", .clause, "in an appeal from any other order, alter or reverse such order;"⟩,
       ⟨"(e)", .clause, "make any amendment or any consequential or incidental order that may be just or proper:"⟩,
       ⟨"(e)/proviso", .proviso, "Provided that the sentence shall not be enhanced unless the accused has had an opportunity of showing cause against such enhancement:"⟩,
-      ⟨"(e)/proviso/proviso", .proviso, "Provided further that the Appellate Court shall not inflict greater punishment for the offence which in its opinion the accused has committed, than might have been inflicted for that offence by the Court passing the order or sentence under appeal."⟩] },
+      ⟨"(e)/proviso#2", .proviso, "Provided further that the Appellate Court shall not inflict greater punishment for the offence which in its opinion the accused has committed, than might have been inflicted for that offence by the Court passing the order or sentence under appeal."⟩] },
   { num := 428, heading := "Judgments of subordinate Appellate Court.", subs := [
       ⟨"", .body, "The rules contained in Chapter XXIX as to the judgment of a Criminal Court of original jurisdiction shall apply, so far as may be practicable, to the judgment in appeal of a Court of Session or Chief Judicial Magistrate:"⟩,
       ⟨"/proviso", .proviso, "Provided that, unless the Appellate Court otherwise directs, the accused shall not be brought up, or required to attend, to hear judgment delivered."⟩] },
@@ -109,7 +109,7 @@ def chXXXI : List SectionText := [
   { num := 430, heading := "Suspension of sentence pending appeal; release of appellant on bail.", subs := [
       ⟨"(1)", .subsection, "Pending any appeal by a convicted person, the Appellate Court may, for reasons to be recorded by it in writing, order that the execution of the sentence or order appealed against be suspended and, also, if he is in confinement, that he be released on bail, or on his own bond or bail bond:"⟩,
       ⟨"(1)/proviso", .proviso, "Provided that the Appellate Court shall, before releasing on his own bond or bail bond a convicted person who is convicted of an offence punishable with death or imprisonment for life or imprisonment for a term of not less than ten years, shall give opportunity to the Public Prosecutor for showing cause in writing against such release:"⟩,
-      ⟨"(1)/proviso/proviso", .proviso, "Provided further that in cases where a convicted person is released on bail it shall be open to the Public Prosecutor to file an application for the cancellation of the bail."⟩,
+      ⟨"(1)/proviso#2", .proviso, "Provided further that in cases where a convicted person is released on bail it shall be open to the Public Prosecutor to file an application for the cancellation of the bail."⟩,
       ⟨"(2)", .subsection, "The power conferred by this section on an Appellate Court may be exercised also by the High Court in the case of an appeal by a convicted person to a Court subordinate thereto."⟩,
       ⟨"(3)", .subsection, "Where the convicted person satisfies the Court by which he is convicted that he intends to present an appeal, the Court shall,—"⟩,
       ⟨"(3)(i)", .subclause, "where such person, being on bail, is sentenced to imprisonment for a term not exceeding three years; or"⟩,

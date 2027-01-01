@@ -54,7 +54,7 @@ def words : List (Nat × String × T) := [
   (317, "heading", txt!"Interpreter to be bound to interpret truthfully."),
   (317, "", txt!"When the services of an interpreter are required by any Criminal Court for the interpretation of any evidence or statement, he shall be bound to state the true interpretation of such evidence or statement."),
   (318, "heading", txt!"Record in High Court."),
-  (318, "", txt!"Every High Court may, by general rule, prescribe the manner in which the evidence of witnesses and the examination of the accused shall be taken down in cases coming before it, and such evidence and examination shall be taken down in accordance with such rule. B.—Commissions for the examination of witnesses"),
+  (318, "", txt!"Every High Court may, by general rule, prescribe the manner in which the evidence of witnesses and the examination of the accused shall be taken down in cases coming before it, and such evidence and examination shall be taken down in accordance with such rule."),
   (319, "heading", txt!"When attendance of witness may be dispensed with and commission issued."),
   (319, "(1)", txt!"Whenever, in the course of any inquiry, trial or other proceeding under this Sanhita, it appears to a Court or Magistrate that the examination of a witness is necessary for the ends of justice, and that the attendance of such witness cannot be procured without an amount of delay, expense or inconvenience which, under the circumstances of the case, would be unreasonable, the Court or Magistrate may dispense with such attendance and may issue a commission for the examination of the witness in accordance with the provisions of this Chapter:"),
   (319, "(1)/proviso", txt!"Provided that where the examination of the President or the Vice-President of India or the Governor of a State or the Administrator of a Union territory as a witness is necessary for the ends of justice, a commission shall be issued for the examination of such a witness."),
@@ -107,7 +107,7 @@ def words : List (Nat × String × T) := [
   (330, "heading", txt!"No formal proof of certain documents."),
   (330, "(1)", txt!"Where any document is filed before any Court by the prosecution or the accused, the particulars of every such document shall be included in a list and the prosecution or the accused or the advocate for the prosecution or the accused, if any, shall be called upon to admit or deny the genuineness of each such document soon after supply of such documents and in no case later than thirty days after such supply:"),
   (330, "(1)/proviso", txt!"Provided that the Court may, in its discretion, relax the time limit with reasons to be recorded in writing:"),
-  (330, "(1)/proviso/proviso", txt!"Provided further that no expert shall be called to appear before the Court unless the report of such expert is disputed by any of the parties to the trial."),
+  (330, "(1)/proviso#2", txt!"Provided further that no expert shall be called to appear before the Court unless the report of such expert is disputed by any of the parties to the trial."),
   (330, "(2)", txt!"The list of documents shall be in such form as the State Government may, by rules, provide."),
   (330, "(3)", txt!"Where the genuineness of any document is not disputed, such document may be read in evidence in any inquiry, trial or other proceeding under this Sanhita without proof of the signature of the person by whom it purports to be signed:"),
   (330, "(3)/proviso", txt!"Provided that the Court may, in its discretion, require such signature to be proved."),
@@ -136,7 +136,7 @@ def words : List (Nat × String × T) := [
   (336, "(ii)", txt!"such public servant, expert or officer cannot be found or is incapable of giving deposition; or"),
   (336, "(iii)", txt!"securing presence of such public servant, expert or officer is likely to cause delay in holding the inquiry, trial or other proceeding, the Court shall secure presence of successor officer of such public servant, expert, or officer who is holding that post at the time of such deposition to give deposition on such document or report:"),
   (336, "(iii)/proviso", txt!"Provided that no public servant, scientific expert or medical officer shall be called to appear before the Court unless the report of such public servant, scientific expert or medical officer is disputed by any of the parties of the trial or other proceedings:"),
-  (336, "(iii)/proviso/proviso", txt!"Provided further that the deposition of such successor public servant, expert or officer may be allowed through audio-video electronic means.")]
+  (336, "(iii)/proviso#2", txt!"Provided further that the deposition of such successor public servant, expert or officer may be allowed through audio-video electronic means.")]
 
 /-- The same words as strings: `words` is these, each encoded by `txt!` while the file is read. -/
 def strings : List (Nat × String × String) := [
@@ -186,7 +186,7 @@ def strings : List (Nat × String × String) := [
   (317, "heading", "Interpreter to be bound to interpret truthfully."),
   (317, "", "When the services of an interpreter are required by any Criminal Court for the interpretation of any evidence or statement, he shall be bound to state the true interpretation of such evidence or statement."),
   (318, "heading", "Record in High Court."),
-  (318, "", "Every High Court may, by general rule, prescribe the manner in which the evidence of witnesses and the examination of the accused shall be taken down in cases coming before it, and such evidence and examination shall be taken down in accordance with such rule. B.—Commissions for the examination of witnesses"),
+  (318, "", "Every High Court may, by general rule, prescribe the manner in which the evidence of witnesses and the examination of the accused shall be taken down in cases coming before it, and such evidence and examination shall be taken down in accordance with such rule."),
   (319, "heading", "When attendance of witness may be dispensed with and commission issued."),
   (319, "(1)", "Whenever, in the course of any inquiry, trial or other proceeding under this Sanhita, it appears to a Court or Magistrate that the examination of a witness is necessary for the ends of justice, and that the attendance of such witness cannot be procured without an amount of delay, expense or inconvenience which, under the circumstances of the case, would be unreasonable, the Court or Magistrate may dispense with such attendance and may issue a commission for the examination of the witness in accordance with the provisions of this Chapter:"),
   (319, "(1)/proviso", "Provided that where the examination of the President or the Vice-President of India or the Governor of a State or the Administrator of a Union territory as a witness is necessary for the ends of justice, a commission shall be issued for the examination of such a witness."),
@@ -239,7 +239,7 @@ def strings : List (Nat × String × String) := [
   (330, "heading", "No formal proof of certain documents."),
   (330, "(1)", "Where any document is filed before any Court by the prosecution or the accused, the particulars of every such document shall be included in a list and the prosecution or the accused or the advocate for the prosecution or the accused, if any, shall be called upon to admit or deny the genuineness of each such document soon after supply of such documents and in no case later than thirty days after such supply:"),
   (330, "(1)/proviso", "Provided that the Court may, in its discretion, relax the time limit with reasons to be recorded in writing:"),
-  (330, "(1)/proviso/proviso", "Provided further that no expert shall be called to appear before the Court unless the report of such expert is disputed by any of the parties to the trial."),
+  (330, "(1)/proviso#2", "Provided further that no expert shall be called to appear before the Court unless the report of such expert is disputed by any of the parties to the trial."),
   (330, "(2)", "The list of documents shall be in such form as the State Government may, by rules, provide."),
   (330, "(3)", "Where the genuineness of any document is not disputed, such document may be read in evidence in any inquiry, trial or other proceeding under this Sanhita without proof of the signature of the person by whom it purports to be signed:"),
   (330, "(3)/proviso", "Provided that the Court may, in its discretion, require such signature to be proved."),
@@ -268,7 +268,7 @@ def strings : List (Nat × String × String) := [
   (336, "(ii)", "such public servant, expert or officer cannot be found or is incapable of giving deposition; or"),
   (336, "(iii)", "securing presence of such public servant, expert or officer is likely to cause delay in holding the inquiry, trial or other proceeding, the Court shall secure presence of successor officer of such public servant, expert, or officer who is holding that post at the time of such deposition to give deposition on such document or report:"),
   (336, "(iii)/proviso", "Provided that no public servant, scientific expert or medical officer shall be called to appear before the Court unless the report of such public servant, scientific expert or medical officer is disputed by any of the parties of the trial or other proceedings:"),
-  (336, "(iii)/proviso/proviso", "Provided further that the deposition of such successor public servant, expert or officer may be allowed through audio-video electronic means.")]
+  (336, "(iii)/proviso#2", "Provided further that the deposition of such successor public servant, expert or officer may be allowed through audio-video electronic means.")]
 
 /-- These are the words of the official text Lean holds (`IndiaLaw.Bnss.Text.chXXV`), heading and subdivisions in order. -/
 theorem faithful : (Bnss.Text.chXXV.flatMap fun s => (s.num, "heading", s.heading) :: s.subs.map fun x => (s.num, x.path, x.text)) = strings := by decide +kernel

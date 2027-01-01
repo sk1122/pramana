@@ -114,7 +114,7 @@ def words : List (Nat × String × T) := [
   (53, "heading", txt!"Examination of arrested person by medical officer."),
   (53, "(1)", txt!"When any person is arrested, he shall be examined by a medical officer in the service of the Central Government or a State Government, and in case the medical officer is not available, by a registered medical practitioner soon after the arrest is made:"),
   (53, "(1)/proviso", txt!"Provided that if the medical officer or the registered medical practitioner is of the opinion that one more examination of such person is necessary, he may do so:"),
-  (53, "(1)/proviso/proviso", txt!"Provided further that where the arrested person is a female, the examination of the body shall be made only by or under the supervision of a female medical officer, and in case the female medical officer is not available, by a female registered medical practitioner."),
+  (53, "(1)/proviso#2", txt!"Provided further that where the arrested person is a female, the examination of the body shall be made only by or under the supervision of a female medical officer, and in case the female medical officer is not available, by a female registered medical practitioner."),
   (53, "(2)", txt!"The medical officer or a registered medical practitioner so examining the arrested person shall prepare the record of such examination, mentioning therein any injuries or marks of violence upon the person arrested, and the approximate time when such injuries or marks may have been inflicted."),
   (53, "(3)", txt!"Where an examination is made under sub-section (1), a copy of the report of such examination shall be furnished by the medical officer or registered medical practitioner, as the case may be, to the arrested person or the person nominated by such arrested person."),
   (54, "heading", txt!"Identification of person arrested."),
@@ -137,7 +137,7 @@ def words : List (Nat × String × T) := [
   (61, "(1)", txt!"If a person in lawful custody escapes or is rescued, the person from whose custody he escaped or was rescued may immediately pursue and arrest him in any place in India."),
   (61, "(2)", txt!"The provisions of section 44 shall apply to arrests under sub-section (1) although the person making any such arrest is not acting under a warrant and is not a police officer having authority to arrest."),
   (62, "heading", txt!"Arrest to be made strictly according to Sanhita."),
-  (62, "", txt!"No arrest shall be made except in accordance with the provisions of this Sanhita or any other law for the time being in force providing for arrest. A.—Summons")]
+  (62, "", txt!"No arrest shall be made except in accordance with the provisions of this Sanhita or any other law for the time being in force providing for arrest.")]
 
 /-- The same words as strings: `words` is these, each encoded by `txt!` while the file is read. -/
 def strings : List (Nat × String × String) := [
@@ -247,7 +247,7 @@ def strings : List (Nat × String × String) := [
   (53, "heading", "Examination of arrested person by medical officer."),
   (53, "(1)", "When any person is arrested, he shall be examined by a medical officer in the service of the Central Government or a State Government, and in case the medical officer is not available, by a registered medical practitioner soon after the arrest is made:"),
   (53, "(1)/proviso", "Provided that if the medical officer or the registered medical practitioner is of the opinion that one more examination of such person is necessary, he may do so:"),
-  (53, "(1)/proviso/proviso", "Provided further that where the arrested person is a female, the examination of the body shall be made only by or under the supervision of a female medical officer, and in case the female medical officer is not available, by a female registered medical practitioner."),
+  (53, "(1)/proviso#2", "Provided further that where the arrested person is a female, the examination of the body shall be made only by or under the supervision of a female medical officer, and in case the female medical officer is not available, by a female registered medical practitioner."),
   (53, "(2)", "The medical officer or a registered medical practitioner so examining the arrested person shall prepare the record of such examination, mentioning therein any injuries or marks of violence upon the person arrested, and the approximate time when such injuries or marks may have been inflicted."),
   (53, "(3)", "Where an examination is made under sub-section (1), a copy of the report of such examination shall be furnished by the medical officer or registered medical practitioner, as the case may be, to the arrested person or the person nominated by such arrested person."),
   (54, "heading", "Identification of person arrested."),
@@ -270,7 +270,7 @@ def strings : List (Nat × String × String) := [
   (61, "(1)", "If a person in lawful custody escapes or is rescued, the person from whose custody he escaped or was rescued may immediately pursue and arrest him in any place in India."),
   (61, "(2)", "The provisions of section 44 shall apply to arrests under sub-section (1) although the person making any such arrest is not acting under a warrant and is not a police officer having authority to arrest."),
   (62, "heading", "Arrest to be made strictly according to Sanhita."),
-  (62, "", "No arrest shall be made except in accordance with the provisions of this Sanhita or any other law for the time being in force providing for arrest. A.—Summons")]
+  (62, "", "No arrest shall be made except in accordance with the provisions of this Sanhita or any other law for the time being in force providing for arrest.")]
 
 /-- These are the words of the official text Lean holds (`IndiaLaw.Bnss.Text.chV`), heading and subdivisions in order. -/
 theorem faithful : (Bnss.Text.chV.flatMap fun s => (s.num, "heading", s.heading) :: s.subs.map fun x => (s.num, x.path, x.text)) = strings := by decide +kernel

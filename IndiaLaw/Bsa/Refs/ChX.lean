@@ -21,18 +21,18 @@ def chX : List Ref := [
   ⟨⟨"bsa", 161, ""⟩, ⟨"bsa", 27, ""⟩, "section 26 or 27"⟩,
   ⟨⟨"bsa", 163, ""⟩, ⟨"bsa", 162, ""⟩, "section 162"⟩,
   ⟨⟨"bsa", 165, "(3)"⟩, ⟨"bns", 198, ""⟩, "section 198 of the Bharatiya Nyaya Sanhita, 2023"⟩,
-  ⟨⟨"bsa", 168, "/proviso/proviso"⟩, ⟨"bsa", 127, ""⟩, "sections 127 to 136"⟩,
-  ⟨⟨"bsa", 168, "/proviso/proviso"⟩, ⟨"bsa", 128, ""⟩, "sections 127 to 136"⟩,
-  ⟨⟨"bsa", 168, "/proviso/proviso"⟩, ⟨"bsa", 129, ""⟩, "sections 127 to 136"⟩,
-  ⟨⟨"bsa", 168, "/proviso/proviso"⟩, ⟨"bsa", 130, ""⟩, "sections 127 to 136"⟩,
-  ⟨⟨"bsa", 168, "/proviso/proviso"⟩, ⟨"bsa", 131, ""⟩, "sections 127 to 136"⟩,
-  ⟨⟨"bsa", 168, "/proviso/proviso"⟩, ⟨"bsa", 132, ""⟩, "sections 127 to 136"⟩,
-  ⟨⟨"bsa", 168, "/proviso/proviso"⟩, ⟨"bsa", 133, ""⟩, "sections 127 to 136"⟩,
-  ⟨⟨"bsa", 168, "/proviso/proviso"⟩, ⟨"bsa", 134, ""⟩, "sections 127 to 136"⟩,
-  ⟨⟨"bsa", 168, "/proviso/proviso"⟩, ⟨"bsa", 135, ""⟩, "sections 127 to 136"⟩,
-  ⟨⟨"bsa", 168, "/proviso/proviso"⟩, ⟨"bsa", 136, ""⟩, "sections 127 to 136"⟩,
-  ⟨⟨"bsa", 168, "/proviso/proviso"⟩, ⟨"bsa", 151, ""⟩, "section 151 or 152"⟩,
-  ⟨⟨"bsa", 168, "/proviso/proviso"⟩, ⟨"bsa", 152, ""⟩, "section 151 or 152"⟩]
+  ⟨⟨"bsa", 168, "/proviso"⟩, ⟨"bsa", 127, ""⟩, "sections 127 to 136"⟩,
+  ⟨⟨"bsa", 168, "/proviso"⟩, ⟨"bsa", 128, ""⟩, "sections 127 to 136"⟩,
+  ⟨⟨"bsa", 168, "/proviso"⟩, ⟨"bsa", 129, ""⟩, "sections 127 to 136"⟩,
+  ⟨⟨"bsa", 168, "/proviso"⟩, ⟨"bsa", 130, ""⟩, "sections 127 to 136"⟩,
+  ⟨⟨"bsa", 168, "/proviso"⟩, ⟨"bsa", 131, ""⟩, "sections 127 to 136"⟩,
+  ⟨⟨"bsa", 168, "/proviso"⟩, ⟨"bsa", 132, ""⟩, "sections 127 to 136"⟩,
+  ⟨⟨"bsa", 168, "/proviso"⟩, ⟨"bsa", 133, ""⟩, "sections 127 to 136"⟩,
+  ⟨⟨"bsa", 168, "/proviso"⟩, ⟨"bsa", 134, ""⟩, "sections 127 to 136"⟩,
+  ⟨⟨"bsa", 168, "/proviso"⟩, ⟨"bsa", 135, ""⟩, "sections 127 to 136"⟩,
+  ⟨⟨"bsa", 168, "/proviso"⟩, ⟨"bsa", 136, ""⟩, "sections 127 to 136"⟩,
+  ⟨⟨"bsa", 168, "/proviso"⟩, ⟨"bsa", 151, ""⟩, "section 151 or 152"⟩,
+  ⟨⟨"bsa", 168, "/proviso"⟩, ⟨"bsa", 152, ""⟩, "section 151 or 152"⟩]
 
 theorem chX_resolve : chX.all (Ref.resolves IndiaLaw.index) = true := by decide +kernel
 

@@ -47,7 +47,7 @@ def chXVIII : List SectionText := [
   { num := 240, heading := "Recall of witnesses when charge altered.", subs := [
       ⟨"", .body, "Whenever a charge is altered or added to by the Court after the commencement of the trial, the prosecutor and the accused shall be allowed—"⟩,
       ⟨"(a)", .clause, "to recall or re-summon, and examine with reference to such alteration or addition, any witness who may have been examined, unless the Court, for reasons to be recorded in writing, considers that the prosecutor or the accused, as the case may be, desires to recall or re-examine such witness for the purpose of vexation or delay or for defeating the ends of justice;"⟩,
-      ⟨"(b)", .clause, "also to call any further witness whom the Court may think to be material. B.—Joinder of charges"⟩] },
+      ⟨"(b)", .clause, "also to call any further witness whom the Court may think to be material."⟩] },
   { num := 241, heading := "Separate charges for distinct offences.", subs := [
       ⟨"(1)", .subsection, "For every distinct offence of which any person is accused there shall be a separate charge, and every such charge shall be tried separately:"⟩,
       ⟨"(1)/proviso", .proviso, "Provided that where the accused person, by an application in writing, so desires and the Magistrate is of opinion that such person is not likely to be prejudiced thereby, the Magistrate may try together all or any number of the charges framed against such person."⟩,
